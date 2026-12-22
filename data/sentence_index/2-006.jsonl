@@ -1,0 +1,26 @@
+{"sid": "2-006-001-s1", "pn": "2-006", "seq": 1, "type": "sent", "text": "英文名：Etude No. 2 (Allegro moderato)；作曲家：R.", "len": 41}
+{"sid": "2-006-001-s2", "pn": "2-006", "seq": 2, "type": "sent", "text": "Kreutzer；调性：C；拍号：C。", "len": 19}
+{"sid": "2-006-002-s1", "pn": "2-006", "seq": 1, "type": "sent", "text": "来源版本：B.", "len": 7}
+{"sid": "2-006-002-s2", "pn": "2-006", "seq": 2, "type": "sent", "text": "Wood Music Co., Boston, 1908 (rev. C. Grün), Edition Wood No. 507, printed there as No. 1; archive.org fortytwoetudesor00kreuuoft", "len": 129}
+{"sid": "2-006-002-s3", "pn": "2-006", "seq": 3, "type": "sent", "text": "- 许可证：公有领域（Public Domain）", "len": 25}
+{"sid": "2-006-002-s4", "pn": "2-006", "seq": 4, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "2-006-C001-L1", "pn": "2-006", "seq": 1, "type": "code_line", "text": "% en: Kreutzer: Etude No. 2", "len": 27}
+{"sid": "2-006-C001-L2", "pn": "2-006", "seq": 2, "type": "code_line", "text": "% zh: 克莱采尔：练习曲第2首", "len": 17}
+{"sid": "2-006-C001-L3", "pn": "2-006", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "2-006-C001-L4", "pn": "2-006", "seq": 4, "type": "code_line", "text": "T:Etude No. 2 (Allegro moderato)", "len": 32}
+{"sid": "2-006-C001-L5", "pn": "2-006", "seq": 5, "type": "code_line", "text": "C:R. Kreutzer", "len": 13}
+{"sid": "2-006-C001-L6", "pn": "2-006", "seq": 6, "type": "code_line", "text": "S:B. F. Wood Music Co., Boston, 1908 (rev. C. Grün), Edition Wood No. 507, printed there as No. 1; archive.org fortytwoetudesor00kreuuoft", "len": 137}
+{"sid": "2-006-C001-L7", "pn": "2-006", "seq": 7, "type": "code_line", "text": "M:C", "len": 3}
+{"sid": "2-006-C001-L8", "pn": "2-006", "seq": 8, "type": "code_line", "text": "L:1/16", "len": 6}
+{"sid": "2-006-C001-L9", "pn": "2-006", "seq": 9, "type": "code_line", "text": "Q:1/4=100", "len": 9}
+{"sid": "2-006-C001-L10", "pn": "2-006", "seq": 10, "type": "code_line", "text": "K:C", "len": 3}
+{"sid": "2-006-C001-L11", "pn": "2-006", "seq": 11, "type": "code_line", "text": "cegf efde cegf efde | cegf efde cded cdBc | Aced cdBc Aced cdBc |", "len": 65}
+{"sid": "2-006-C001-L12", "pn": "2-006", "seq": 12, "type": "code_line", "text": "Aced cdBc ABcB ABGA | FAc_B ABGA FAdc =BcAB | GBdc BcAB GBed cdBc |", "len": 67}
+{"sid": "2-006-C001-L13", "pn": "2-006", "seq": 13, "type": "code_line", "text": "Aced cdBc Acfe decd | Bdfe decd Bdgf efde | cegf efge aABc defd |", "len": 65}
+{"sid": "2-006-C001-L14", "pn": "2-006", "seq": 14, "type": "code_line", "text": "gGAB cdec fFGA BcdB | eEFG ABcA dDEF GABG | cCDE FABc dDEF GBcd |", "len": 65}
+{"sid": "2-006-C001-L15", "pn": "2-006", "seq": 15, "type": "code_line", "text": "eEFG Acde fFGA Bdef | gGAB cefg aABc dfga | bBcd egab c'cde fabc' |", "len": 67}
+{"sid": "2-006-C001-L16", "pn": "2-006", "seq": 16, "type": "code_line", "text": "d'def gGgf ecde fFfe | dBcd eEed cABc dDdc | BGAB cdec fdef gGAB |", "len": 66}
+{"sid": "2-006-C001-L17", "pn": "2-006", "seq": 17, "type": "code_line", "text": "cg^fg egdg cede ceBe | Aa^ga =faea dfef dfcf | Bb^ab =gbfb eg^fg egdg |", "len": 71}
+{"sid": "2-006-C001-L18", "pn": "2-006", "seq": 18, "type": "code_line", "text": "cE=FG ADEF Ggec BGFD | CFEA GBcf egec BGFD | CEGB (ce)gc' c8 |]", "len": 63}
+{"sid": "2-006-003-s1", "pn": "2-006", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "2-006-003-s2", "pn": "2-006", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}

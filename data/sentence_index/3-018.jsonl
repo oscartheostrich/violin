@@ -1,0 +1,21 @@
+{"sid": "3-018-001-s1", "pn": "3-018", "seq": 1, "type": "sent", "text": "英文名：Shenandoah；作曲家：American sea shanty, coll.", "len": 45}
+{"sid": "3-018-001-s2", "pn": "3-018", "seq": 2, "type": "sent", "text": "Terry；调性：D；拍号：4/4。", "len": 18}
+{"sid": "3-018-002-s1", "pn": "3-018", "seq": 1, "type": "sent", "text": "来源版本：R.", "len": 7}
+{"sid": "3-018-002-s2", "pn": "3-018", "seq": 2, "type": "sent", "text": "Terry, Shenandoah (J. Curwen & Sons, London, 1921, plate 2254; from The Shanty Book, Part I), voice part; IMSLP #254921.", "len": 120}
+{"sid": "3-018-002-s3", "pn": "3-018", "seq": 3, "type": "sent", "text": "Transposed from E-flat to D.", "len": 28}
+{"sid": "3-018-002-s4", "pn": "3-018", "seq": 4, "type": "sent", "text": "- 许可证：公有领域（Public Domain）", "len": 25}
+{"sid": "3-018-002-s5", "pn": "3-018", "seq": 5, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "3-018-C001-L1", "pn": "3-018", "seq": 1, "type": "code_line", "text": "% en: Shenandoah", "len": 16}
+{"sid": "3-018-C001-L2", "pn": "3-018", "seq": 2, "type": "code_line", "text": "% zh: 谢南多厄河", "len": 11}
+{"sid": "3-018-C001-L3", "pn": "3-018", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "3-018-C001-L4", "pn": "3-018", "seq": 4, "type": "code_line", "text": "T:Shenandoah", "len": 12}
+{"sid": "3-018-C001-L5", "pn": "3-018", "seq": 5, "type": "code_line", "text": "C:American sea shanty, coll. R. R. Terry", "len": 40}
+{"sid": "3-018-C001-L6", "pn": "3-018", "seq": 6, "type": "code_line", "text": "S:R. R. Terry, Shenandoah (J. Curwen & Sons, London, 1921, plate 2254; from The Shanty Book, Part I), voice part; IMSLP #254921. Transposed from E-flat to D.", "len": 157}
+{"sid": "3-018-C001-L7", "pn": "3-018", "seq": 7, "type": "code_line", "text": "M:4/4", "len": 5}
+{"sid": "3-018-C001-L8", "pn": "3-018", "seq": 8, "type": "code_line", "text": "L:1/8", "len": 5}
+{"sid": "3-018-C001-L9", "pn": "3-018", "seq": 9, "type": "code_line", "text": "Q:1/4=50", "len": 8}
+{"sid": "3-018-C001-L10", "pn": "3-018", "seq": 10, "type": "code_line", "text": "K:D", "len": 3}
+{"sid": "3-018-C001-L11", "pn": "3-018", "seq": 11, "type": "code_line", "text": "A,2 |: DD D3 EFG | [M:3/4] B A3 dc | B3 ABA | F A3 A2 | [M:4/4] BB B3 FAF | [M:3/4] E D3 E2 |", "len": 93}
+{"sid": "3-018-C001-L12", "pn": "3-018", "seq": 12, "type": "code_line", "text": "F3 D F>B | A6 | D>E F3 E |[1 E2 !fermata!D2 A,2 :|[2 E2 !fermata!D4 |]", "len": 70}
+{"sid": "3-018-003-s1", "pn": "3-018", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "3-018-003-s2", "pn": "3-018", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}

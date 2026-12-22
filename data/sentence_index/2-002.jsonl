@@ -1,0 +1,22 @@
+{"sid": "2-002-001-s1", "pn": "2-002", "seq": 1, "type": "sent", "text": "英文名：Etude Op. 20 No. 2 (Andante, quasi Adagio)；作曲家：H.", "len": 53}
+{"sid": "2-002-001-s2", "pn": "2-002", "seq": 2, "type": "sent", "text": "Kayser；调性：F；拍号：C。", "len": 17}
+{"sid": "2-002-002-s1", "pn": "2-002", "seq": 1, "type": "sent", "text": "来源版本：G.", "len": 7}
+{"sid": "2-002-002-s2", "pn": "2-002", "seq": 2, "type": "sent", "text": "Schirmer, New York, 1915 (ed. L. Svecenski), Book I, p. 2; archive.org imslp-violin-studies-op20-kayser-heinrich-ernst (IMSLP PMLP73098)", "len": 136}
+{"sid": "2-002-002-s3", "pn": "2-002", "seq": 3, "type": "sent", "text": "- 许可证：公有领域（Public Domain）", "len": 25}
+{"sid": "2-002-002-s4", "pn": "2-002", "seq": 4, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "2-002-C001-L1", "pn": "2-002", "seq": 1, "type": "code_line", "text": "% en: Kayser: Etude Op. 20 No. 2", "len": 32}
+{"sid": "2-002-C001-L2", "pn": "2-002", "seq": 2, "type": "code_line", "text": "% zh: 开塞：练习曲 Op.20 第2首", "len": 22}
+{"sid": "2-002-C001-L3", "pn": "2-002", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "2-002-C001-L4", "pn": "2-002", "seq": 4, "type": "code_line", "text": "T:Etude Op. 20 No. 2 (Andante, quasi Adagio)", "len": 44}
+{"sid": "2-002-C001-L5", "pn": "2-002", "seq": 5, "type": "code_line", "text": "C:H. E. Kayser", "len": 14}
+{"sid": "2-002-C001-L6", "pn": "2-002", "seq": 6, "type": "code_line", "text": "S:G. Schirmer, New York, 1915 (ed. L. Svecenski), Book I, p. 2; archive.org imslp-violin-studies-op20-kayser-heinrich-ernst (IMSLP PMLP73098)", "len": 141}
+{"sid": "2-002-C001-L7", "pn": "2-002", "seq": 7, "type": "code_line", "text": "M:C", "len": 3}
+{"sid": "2-002-C001-L8", "pn": "2-002", "seq": 8, "type": "code_line", "text": "L:1/8", "len": 5}
+{"sid": "2-002-C001-L9", "pn": "2-002", "seq": 9, "type": "code_line", "text": "Q:1/4=60", "len": 8}
+{"sid": "2-002-C001-L10", "pn": "2-002", "seq": 10, "type": "code_line", "text": "K:F", "len": 3}
+{"sid": "2-002-C001-L11", "pn": "2-002", "seq": 11, "type": "code_line", "text": "F8 | G8 | (A6 F2) | (F4 E4) | (c6- c^c) | (d3 =c B3 A) | (G4 A3 G) | (B4 E4) | F8 |", "len": 83}
+{"sid": "2-002-C001-L12", "pn": "2-002", "seq": 12, "type": "code_line", "text": "(f4 =B4) | (c2 d3/2e/2 c2 =B2) | (d4 c4) | (b6 e2) | (g6 f2) | (e2d2c2B2) | (A4 G3 ^G) | (Acf=g afcA) |", "len": 103}
+{"sid": "2-002-C001-L13", "pn": "2-002", "seq": 13, "type": "code_line", "text": "(Bceg bgfe) | (fedc dcBA) | (GAB=B cdcB) | (Acfg agfe) | (gef^f gabg) |", "len": 71}
+{"sid": "2-002-C001-L14", "pn": "2-002", "seq": 14, "type": "code_line", "text": "(g=fef a3 g) | (g4 f2) z A | (c3 e) (g3 A) | (c3 E) (F3 A) | (F3 A) (F2F2) | F6 z2 |]", "len": 85}
+{"sid": "2-002-003-s1", "pn": "2-002", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "2-002-003-s2", "pn": "2-002", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}

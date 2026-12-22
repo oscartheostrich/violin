@@ -1,0 +1,39 @@
+{"sid": "1-012-001-s1", "pn": "1-012", "seq": 1, "type": "sent", "text": "英文名：Spring (La primavera) RV 269, I.", "len": 36}
+{"sid": "1-012-001-s2", "pn": "1-012", "seq": 2, "type": "sent", "text": "Allegro (Violino principale)；作曲家：A.", "len": 35}
+{"sid": "1-012-001-s3", "pn": "1-012", "seq": 3, "type": "sent", "text": "Vivaldi；调性：E；拍号：4/4。", "len": 20}
+{"sid": "1-012-002-s1", "pn": "1-012", "seq": 1, "type": "sent", "text": "来源版本：Op. 8 No. 1, Le Cène, Amsterdam c.1725 (facsimile), via Mutopia (CC BY-SA 3.0)", "len": 83}
+{"sid": "1-012-002-s2", "pn": "1-012", "seq": 2, "type": "sent", "text": "- 许可证：CC BY-SA 3.0/4.0（Mutopia 编码，署名—相同方式共享；乐谱本身公有领域）", "len": 53}
+{"sid": "1-012-002-s3", "pn": "1-012", "seq": 3, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "1-012-C001-L1", "pn": "1-012", "seq": 1, "type": "code_line", "text": "% en: Vivaldi: Spring (La primavera), I. Allegro", "len": 48}
+{"sid": "1-012-C001-L2", "pn": "1-012", "seq": 2, "type": "code_line", "text": "% zh: 维瓦尔第：《四季·春》第一乐章 快板", "len": 24}
+{"sid": "1-012-C001-L3", "pn": "1-012", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "1-012-C001-L4", "pn": "1-012", "seq": 4, "type": "code_line", "text": "T:Spring (La primavera) RV 269, I. Allegro (Violino principale)", "len": 63}
+{"sid": "1-012-C001-L5", "pn": "1-012", "seq": 5, "type": "code_line", "text": "C:A. Vivaldi", "len": 12}
+{"sid": "1-012-C001-L6", "pn": "1-012", "seq": 6, "type": "code_line", "text": "S:Op. 8 No. 1, Le Cène, Amsterdam c.1725 (facsimile), via Mutopia (CC BY-SA 3.0)", "len": 80}
+{"sid": "1-012-C001-L7", "pn": "1-012", "seq": 7, "type": "code_line", "text": "M:4/4", "len": 5}
+{"sid": "1-012-C001-L8", "pn": "1-012", "seq": 8, "type": "code_line", "text": "L:1/16", "len": 6}
+{"sid": "1-012-C001-L9", "pn": "1-012", "seq": 9, "type": "code_line", "text": "Q:1/4=100", "len": 9}
+{"sid": "1-012-C001-L10", "pn": "1-012", "seq": 10, "type": "code_line", "text": "K:E", "len": 3}
+{"sid": "1-012-C001-L11", "pn": "1-012", "seq": 11, "type": "code_line", "text": "e2 | g2 g2 g2 f e b6 b a | g2 g2 g2 f e b6 b a | g2 a b a2 g2 f2 d2 B2 e2 |", "len": 75}
+{"sid": "1-012-C001-L12", "pn": "1-012", "seq": 12, "type": "code_line", "text": "g2 g2 g2 f e b6 b a | g2 g2 g2 f e b6 b a | g2 a b a2 g2 f4 z2 e2 | b2 a g a2 b2 c'2 b4 e2 |", "len": 92}
+{"sid": "1-012-C001-L13", "pn": "1-012", "seq": 13, "type": "code_line", "text": "b2 a g a2 b2 c'2 b4 e2 | c'2 b4 a2 g2 f e !trill!f4 | e4 z2 e2 b2 a g a2 b2 | c'2 b4 e2 b2 a g a2 b2 |", "len": 102}
+{"sid": "1-012-C001-L14", "pn": "1-012", "seq": 14, "type": "code_line", "text": "c'2 b4 e2 c'2 b4 a2 | g2 f e !trill!f4 b4 b4 | b4 b4 b4 b4 | b2 b2 b2 b2 b2 b2 b2 b2 |", "len": 86}
+{"sid": "1-012-C001-L15", "pn": "1-012", "seq": 15, "type": "code_line", "text": "b2 b2 b2 b2 b2 b2 b2 c' d' | (e' d' c' b a g f e) z8 | z16 | z4 z2 e'2 e'2 e'2 e'2 e'2 |", "len": 88}
+{"sid": "1-012-C001-L16", "pn": "1-012", "seq": 16, "type": "code_line", "text": "!trill!e6 e'2 e'2 e'2 e'2 e'2 | !trill!e4 z4 b4- (b e') (b c') | b4- (b e') (b c') (b e') (b c') (b e') (b c') | (b e') (b c') (b e') (b c') b2 e2 !trill!g4 |", "len": 158}
+{"sid": "1-012-C001-L17", "pn": "1-012", "seq": 17, "type": "code_line", "text": "z4 !trill!g4 z4 !trill!g4 | z4 !trill!g4 (e'4 e'4) | !trill!e'8 (e'4 e'4) | !trill!e'8 z4 z2 e2 |", "len": 97}
+{"sid": "1-012-C001-L18", "pn": "1-012", "seq": 18, "type": "code_line", "text": "b2 a g a2 b2 c'2 b4 e2 | b2 a g a2 b2 c'2 b4 e2 | c'2 b4 a2 g2 f e !trill!f4 | e2 (G A) (B A) (B A) (G A) (G A) (B A) (B A) |", "len": 125}
+{"sid": "1-012-C001-L19", "pn": "1-012", "seq": 19, "type": "code_line", "text": "(G A) (G A) (B A) (B A) (G A) (G A) (B c) (B c) | (d e) (d e) (f e) (f e) (d e) (d e) (f e) (f e) | (d e) (d e) (f g) (f g) (a g) (a g) (f a) (g f) | g2 (f e) (d c) (B A) (G A) (G A) (B A) (B A) |", "len": 196}
+{"sid": "1-012-C001-L20", "pn": "1-012", "seq": 20, "type": "code_line", "text": "(G A) (G A) (B A) (B A) (G A) (G A) (B A) (B A) | G4 z2 g2 a8 | g8 f8 | g8 a8 |", "len": 79}
+{"sid": "1-012-C001-L21", "pn": "1-012", "seq": 21, "type": "code_line", "text": "g8 f4 z2 B2 | f2 e d e2 f2 g2 f4 B2 | f2 e d e2 f2 g2 f4 B2 | g2 f4 e2 d2 c B !trill!c4 |", "len": 89}
+{"sid": "1-012-C001-L22", "pn": "1-012", "seq": 22, "type": "code_line", "text": "B B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ | (B/ c/ d/ e/ f/ g/ a/ b/) z4 (B/ c/ d/ e/ f/ g/ a/ b/) z4 | B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ B,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ A,/ | (3b g b (3e' b e' (3b g b (3e' b e' (3b g b (3d' b d' (3b g b (3d' b d' |", "len": 387}
+{"sid": "1-012-C001-L23", "pn": "1-012", "seq": 23, "type": "code_line", "text": "c'4 z4 (3c' ^a c' (3f' c' f' (3c' a c' (3f' c' f' | (3c' ^a c' (3e' c' e' (3c' a c' (3e' c' e' d'4 z4 | (3d' ^b d' (3g' d' g' (3d' b d' (3g' d' g' (3d' b d' (3f' d' f' (3d' b d' (3f' d' f' | e'4 z4 (3e' c' e' (3g' e' g' (3e' c' e' (3g' e' g' |", "len": 243}
+{"sid": "1-012-C001-L24", "pn": "1-012", "seq": 24, "type": "code_line", "text": "(3d' b d' (3g' d' g' (3d' b d' (3g' d' g' (3c' a c' (3f' c' f' (3c' a c' (3f' c' f' | (3b g b (3e' b e' (3b g b (3e' b e' (3a f a (3d' a d' (3a f a (3d' a d' | (3g e g (3c' g c' (3g e g (3c' g c' (3g d g (3c' g c' (3g d g (3c' g c' | (3g d g (3^b g b (3g d g (3b g b c'4 z2 c2 |", "len": 278}
+{"sid": "1-012-C001-L25", "pn": "1-012", "seq": 25, "type": "code_line", "text": "g2 f e f2 g2 a2 g4 c2 | g2 f e f2 g2 a2 g4 c2 | a2 g4 f2 e2 d c !trill!d4 | (c2 g2 g2 g2 g2 g2 g2 g2) |", "len": 103}
+{"sid": "1-012-C001-L26", "pn": "1-012", "seq": 26, "type": "code_line", "text": "(a2 a2 ^a2 a2 b2 b2 ^b2 b2) | !trill!c'16- | c'16 | (c' d') (c' d') c'4 (c' d') (c' d') c'4- |", "len": 94}
+{"sid": "1-012-C001-L27", "pn": "1-012", "seq": 27, "type": "code_line", "text": "(c' d') (c' d') (c' d') (c' d') !trill!c'8- | (c'/ d'/) (c'/ d'/) (c'/ d'/) (c'/ d'/) (c'/ d'/) (c'/ d'/) (c'/ d'/) (c'/ d'/) !trill!c'8 | g2 g2 g2 f g a6 a g | f2 f2 f2 e f g6 g a |", "len": 182}
+{"sid": "1-012-C001-L28", "pn": "1-012", "seq": 28, "type": "code_line", "text": "b2 b2 b2 b a g2 g2 g2 g a | b2 b2 b2 b a g2 g2 g2 g a | b2 b2 b2 a g (f B) (c B) (d c) (e d) | (f e) (g f) (a g) (b a) (B A) (c B) (d c) (e d) |", "len": 144}
+{"sid": "1-012-C001-L29", "pn": "1-012", "seq": 29, "type": "code_line", "text": "(f e) (g f) (a g) (b a) (g e) (f e) (g e) (f e) | (a e) (f e) (a e) (f e) (b e) (f e) (b e) (f e) | (c'2 d'2) e'4 (e' b) (e' b) (c' b) (e' b) | (c' b) (e' b) (c' b) (e' b) e'2 e2 !trill!f4 |", "len": 190}
+{"sid": "1-012-C001-L30", "pn": "1-012", "seq": 30, "type": "code_line", "text": "e3 g a2 b2 c'2 b4 e2 | b2 a g a2 b2 c'2 b4 e2 | c'2 b4 a2 g2 f e !trill!f4 | e4 z2 e2 b2 a g a2 b2 |", "len": 100}
+{"sid": "1-012-C001-L31", "pn": "1-012", "seq": 31, "type": "code_line", "text": "c'2 b4 e2 b2 a g a2 b2 | c'2 b4 e2 c'2 b4 a2 | g2 f e !trill!f4 !fermata!e8 ||", "len": 78}
+{"sid": "1-012-003-s1", "pn": "1-012", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "1-012-003-s2", "pn": "1-012", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}

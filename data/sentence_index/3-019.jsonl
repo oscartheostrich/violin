@@ -1,0 +1,20 @@
+{"sid": "3-019-001-s1", "pn": "3-019", "seq": 1, "type": "sent", "text": "英文名：Silent Night；作曲家：F.", "len": 23}
+{"sid": "3-019-001-s2", "pn": "3-019", "seq": 2, "type": "sent", "text": "Gruber；调性：C；拍号：6/8。", "len": 19}
+{"sid": "3-019-002-s1", "pn": "3-019", "seq": 1, "type": "sent", "text": "来源版本：The Golden Book of Favorite Songs (Hall & McCreary, Chicago, 1923), p. 65; archive.org goldenbookoffavo00beat_0", "len": 116}
+{"sid": "3-019-002-s2", "pn": "3-019", "seq": 2, "type": "sent", "text": "- 许可证：公有领域（Public Domain）", "len": 25}
+{"sid": "3-019-002-s3", "pn": "3-019", "seq": 3, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "3-019-C001-L1", "pn": "3-019", "seq": 1, "type": "code_line", "text": "% en: Silent Night", "len": 18}
+{"sid": "3-019-C001-L2", "pn": "3-019", "seq": 2, "type": "code_line", "text": "% zh: 平安夜", "len": 9}
+{"sid": "3-019-C001-L3", "pn": "3-019", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "3-019-C001-L4", "pn": "3-019", "seq": 4, "type": "code_line", "text": "T:Silent Night", "len": 14}
+{"sid": "3-019-C001-L5", "pn": "3-019", "seq": 5, "type": "code_line", "text": "C:F. X. Gruber", "len": 14}
+{"sid": "3-019-C001-L6", "pn": "3-019", "seq": 6, "type": "code_line", "text": "S:The Golden Book of Favorite Songs (Hall & McCreary, Chicago, 1923), p. 65; archive.org goldenbookoffavo00beat_0", "len": 113}
+{"sid": "3-019-C001-L7", "pn": "3-019", "seq": 7, "type": "code_line", "text": "M:6/8", "len": 5}
+{"sid": "3-019-C001-L8", "pn": "3-019", "seq": 8, "type": "code_line", "text": "L:1/8", "len": 5}
+{"sid": "3-019-C001-L9", "pn": "3-019", "seq": 9, "type": "code_line", "text": "Q:3/8=50", "len": 8}
+{"sid": "3-019-C001-L10", "pn": "3-019", "seq": 10, "type": "code_line", "text": "K:C", "len": 3}
+{"sid": "3-019-C001-L11", "pn": "3-019", "seq": 11, "type": "code_line", "text": "G>AG E3 | G>AG E3 | d2 d B3 | c2 c G3 |", "len": 39}
+{"sid": "3-019-C001-L12", "pn": "3-019", "seq": 12, "type": "code_line", "text": "A2 A c>BA | G>AG E3 | A2 A c>BA | G>AG E2 z |", "len": 45}
+{"sid": "3-019-C001-L13", "pn": "3-019", "seq": 13, "type": "code_line", "text": "d2 d f>dB | c3 e2 z | c>GE G>FD | C6 |]", "len": 39}
+{"sid": "3-019-003-s1", "pn": "3-019", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "3-019-003-s2", "pn": "3-019", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}

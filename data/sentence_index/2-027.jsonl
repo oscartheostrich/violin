@@ -1,0 +1,29 @@
+{"sid": "2-027-001-s1", "pn": "2-027", "seq": 1, "type": "sent", "text": "英文名：Etude Op. 45 No. 20 (Allegro)；作曲家：F.", "len": 40}
+{"sid": "2-027-001-s2", "pn": "2-027", "seq": 2, "type": "sent", "text": "Wohlfahrt；调性：Gm；拍号：3/4。", "len": 23}
+{"sid": "2-027-002-s1", "pn": "2-027", "seq": 1, "type": "sent", "text": "来源版本：G.", "len": 7}
+{"sid": "2-027-002-s2", "pn": "2-027", "seq": 2, "type": "sent", "text": "Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562", "len": 76}
+{"sid": "2-027-002-s3", "pn": "2-027", "seq": 3, "type": "sent", "text": "- 许可证：公有领域（Public Domain）", "len": 25}
+{"sid": "2-027-002-s4", "pn": "2-027", "seq": 4, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "2-027-C001-L1", "pn": "2-027", "seq": 1, "type": "code_line", "text": "% en: Wohlfahrt: Etude Op. 45 No. 20", "len": 36}
+{"sid": "2-027-C001-L2", "pn": "2-027", "seq": 2, "type": "code_line", "text": "% zh: 沃尔法特：练习曲 Op.45 第20首", "len": 25}
+{"sid": "2-027-C001-L3", "pn": "2-027", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "2-027-C001-L4", "pn": "2-027", "seq": 4, "type": "code_line", "text": "T:Etude Op. 45 No. 20 (Allegro)", "len": 31}
+{"sid": "2-027-C001-L5", "pn": "2-027", "seq": 5, "type": "code_line", "text": "C:F. Wohlfahrt", "len": 14}
+{"sid": "2-027-C001-L6", "pn": "2-027", "seq": 6, "type": "code_line", "text": "S:G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562", "len": 81}
+{"sid": "2-027-C001-L7", "pn": "2-027", "seq": 7, "type": "code_line", "text": "M:3/4", "len": 5}
+{"sid": "2-027-C001-L8", "pn": "2-027", "seq": 8, "type": "code_line", "text": "L:1/8", "len": 5}
+{"sid": "2-027-C001-L9", "pn": "2-027", "seq": 9, "type": "code_line", "text": "Q:1/4=112", "len": 9}
+{"sid": "2-027-C001-L10", "pn": "2-027", "seq": 10, "type": "code_line", "text": "K:Gm", "len": 4}
+{"sid": "2-027-C001-L11", "pn": "2-027", "seq": 11, "type": "code_line", "text": "(d^cd | e3) (d^cd | e3) (d^cd | e3) (dBG | ^F3) (d^cd | e3) (d^cd | e3) (d^cd |", "len": 79}
+{"sid": "2-027-C001-L12", "pn": "2-027", "seq": 12, "type": "code_line", "text": "e3) (d=cA | B3) (dgb | a3) (Ace | d3) (BGD | C3) (A,DC | B,3) (GBe |", "len": 68}
+{"sid": "2-027-C001-L13", "pn": "2-027", "seq": 13, "type": "code_line", "text": "d3) (^fga | b3) (age | d3) (cBA | B3) (Bdg | =f3) (cde | d3) (Bdg | f3) (cde |", "len": 78}
+{"sid": "2-027-C001-L14", "pn": "2-027", "seq": 14, "type": "code_line", "text": "d3) (DEF | G3) (G^FG | B3) (ABc | d3) (^fga | b3) (dBG | ^F3) (D=EF | G3) (G,B,C |", "len": 82}
+{"sid": "2-027-C001-L15", "pn": "2-027", "seq": 15, "type": "code_line", "text": "D3) (D=E^F | G3) (^FGB | d3) (ed^c | d3) (ed^c | d6-) | d3 (d^cd | e3) (d^cd | e3) (d^cd | e3) (dBG |", "len": 101}
+{"sid": "2-027-C001-L16", "pn": "2-027", "seq": 16, "type": "code_line", "text": "^F3) (DFG | A3) (^FAB | c3) (Acd | e3) (d^cd | b3) (d^cd | e3) (d^cd | e3) (d^cd |", "len": 82}
+{"sid": "2-027-C001-L17", "pn": "2-027", "seq": 17, "type": "code_line", "text": "e3) (dBG | ^F3) (DFG | A3) (^FAB | c3) (Acd | e3) (d^cd | b3) (bag | f3) (gfg |", "len": 79}
+{"sid": "2-027-C001-L18", "pn": "2-027", "seq": 18, "type": "code_line", "text": "f3) (bag | f3) (gfg | f3) (dcB | A3) (GFE | G3) (FED | F3) (EG,A, | B,3) (A,B,C |", "len": 81}
+{"sid": "2-027-C001-L19", "pn": "2-027", "seq": 19, "type": "code_line", "text": "D3) (D^FA | d3) (DGB | d3) (ed^c | d3) (d^cd | e3) (d^cd | e3) (d^cd | e3) (dBG |", "len": 81}
+{"sid": "2-027-C001-L20", "pn": "2-027", "seq": 20, "type": "code_line", "text": "^F3) (d^cd | e3) (d^cd | e3) (d^cd | e3) (d=cA | G3) (BAB | d3) (g^fg | b3) (BAB |", "len": 82}
+{"sid": "2-027-C001-L21", "pn": "2-027", "seq": 21, "type": "code_line", "text": "d3) (g^fg | b3) (g^fg | b3) (BAB | d3) (DED | G6-) | G3 (B,DB, | G,6-) | G,2 z2 z2 |]", "len": 85}
+{"sid": "2-027-003-s1", "pn": "2-027", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "2-027-003-s2", "pn": "2-027", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}

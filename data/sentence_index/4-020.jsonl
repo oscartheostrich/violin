@@ -1,0 +1,23 @@
+{"sid": "4-020-001-s1", "pn": "4-020", "seq": 1, "type": "sent", "text": "英文名：The Mason's Apron；作曲家：Trad.；调性：A；拍号：C|。", "len": 43}
+{"sid": "4-020-002-s1", "pn": "4-020", "seq": 1, "type": "sent", "text": "曲式类别：Reel。", "len": 10}
+{"sid": "4-020-003-s1", "pn": "4-020", "seq": 1, "type": "sent", "text": "来源版本：O'Neill's Music of Ireland, No. 1343", "len": 41}
+{"sid": "4-020-003-s2", "pn": "4-020", "seq": 2, "type": "sent", "text": "- 记谱整理：Trish O'Neil", "len": 19}
+{"sid": "4-020-003-s3", "pn": "4-020", "seq": 3, "type": "sent", "text": "- 许可证：公有领域（Public Domain）", "len": 25}
+{"sid": "4-020-003-s4", "pn": "4-020", "seq": 4, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "4-020-C001-L1", "pn": "4-020", "seq": 1, "type": "code_line", "text": "% en: The Mason's Apron", "len": 23}
+{"sid": "4-020-C001-L2", "pn": "4-020", "seq": 2, "type": "code_line", "text": "% zh: 石匠的围裙", "len": 11}
+{"sid": "4-020-C001-L3", "pn": "4-020", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "4-020-C001-L4", "pn": "4-020", "seq": 4, "type": "code_line", "text": "T:The Mason's Apron", "len": 19}
+{"sid": "4-020-C001-L5", "pn": "4-020", "seq": 5, "type": "code_line", "text": "C:Trad.", "len": 7}
+{"sid": "4-020-C001-L6", "pn": "4-020", "seq": 6, "type": "code_line", "text": "S:O'Neill's Music of Ireland, No. 1343", "len": 38}
+{"sid": "4-020-C001-L7", "pn": "4-020", "seq": 7, "type": "code_line", "text": "Z:Trish O'Neil", "len": 14}
+{"sid": "4-020-C001-L8", "pn": "4-020", "seq": 8, "type": "code_line", "text": "M:C|", "len": 4}
+{"sid": "4-020-C001-L9", "pn": "4-020", "seq": 9, "type": "code_line", "text": "L:1/8", "len": 5}
+{"sid": "4-020-C001-L10", "pn": "4-020", "seq": 10, "type": "code_line", "text": "R:Reel", "len": 6}
+{"sid": "4-020-C001-L11", "pn": "4-020", "seq": 11, "type": "code_line", "text": "K:A", "len": 3}
+{"sid": "4-020-C001-L12", "pn": "4-020", "seq": 12, "type": "code_line", "text": "(ed)|c>A (3AAA ABAF|EFAc dcBA|d>B (3BBB BcBA|Bcde fefg|", "len": 55}
+{"sid": "4-020-C001-L13", "pn": "4-020", "seq": 13, "type": "code_line", "text": "a>A (3AAA ABAF|EFAc dcBA|Bcde fefa|(3AAA cBA2||", "len": 47}
+{"sid": "4-020-C001-L14", "pn": "4-020", "seq": 14, "type": "code_line", "text": "e2|cAeA fAeA|cAeA fedc|dBfB bBfB|defg afed|", "len": 43}
+{"sid": "4-020-C001-L15", "pn": "4-020", "seq": 15, "type": "code_line", "text": "(3cBA eA fAeA|EFAc dcBA|Bcde fefa|(3AAA cBA2|]", "len": 46}
+{"sid": "4-020-004-s1", "pn": "4-020", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "4-020-004-s2", "pn": "4-020", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}

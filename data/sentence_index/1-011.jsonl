@@ -1,0 +1,32 @@
+{"sid": "1-011-001-s1", "pn": "1-011", "seq": 1, "type": "sent", "text": "英文名：Le Cygne (Le Carnaval des animaux, No. 13), transcription pour violon ou flûte；作曲家：C.", "len": 89}
+{"sid": "1-011-001-s2", "pn": "1-011", "seq": 2, "type": "sent", "text": "Saint-Saëns；调性：G；拍号：6/4。", "len": 24}
+{"sid": "1-011-002-s1", "pn": "1-011", "seq": 1, "type": "sent", "text": "来源版本：Paris: Durand & Schoenewerk, n.d. [1888], plate D.S. 3891 (IMSLP #27110); checked against the MIDI by M.", "len": 109}
+{"sid": "1-011-002-s2", "pn": "1-011", "seq": 2, "type": "sent", "text": "Packham (IMSLP #183790)", "len": 23}
+{"sid": "1-011-002-s3", "pn": "1-011", "seq": 3, "type": "sent", "text": "- 许可证：公有领域（Public Domain）", "len": 25}
+{"sid": "1-011-002-s4", "pn": "1-011", "seq": 4, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "1-011-C001-L1", "pn": "1-011", "seq": 1, "type": "code_line", "text": "% en: Saint-Saëns: The Swan (violin version)", "len": 44}
+{"sid": "1-011-C001-L2", "pn": "1-011", "seq": 2, "type": "code_line", "text": "% zh: 圣桑《天鹅》（小提琴版）", "len": 18}
+{"sid": "1-011-C001-L3", "pn": "1-011", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "1-011-C001-L4", "pn": "1-011", "seq": 4, "type": "code_line", "text": "T:Le Cygne (Le Carnaval des animaux, No. 13), transcription pour violon ou flûte", "len": 80}
+{"sid": "1-011-C001-L5", "pn": "1-011", "seq": 5, "type": "code_line", "text": "C:C. Saint-Saëns", "len": 16}
+{"sid": "1-011-C001-L6", "pn": "1-011", "seq": 6, "type": "code_line", "text": "S:Paris: Durand & Schoenewerk, n.d. [1888], plate D.S. 3891 (IMSLP #27110); checked against the MIDI by M. Packham (IMSLP #183790)", "len": 130}
+{"sid": "1-011-C001-L7", "pn": "1-011", "seq": 7, "type": "code_line", "text": "M:6/4", "len": 5}
+{"sid": "1-011-C001-L8", "pn": "1-011", "seq": 8, "type": "code_line", "text": "L:1/4", "len": 5}
+{"sid": "1-011-C001-L9", "pn": "1-011", "seq": 9, "type": "code_line", "text": "Q:1/4=66", "len": 8}
+{"sid": "1-011-C001-L10", "pn": "1-011", "seq": 10, "type": "code_line", "text": "K:G", "len": 3}
+{"sid": "1-011-C001-L11", "pn": "1-011", "seq": 11, "type": "code_line", "text": "% bar 1", "len": 7}
+{"sid": "1-011-C001-L12", "pn": "1-011", "seq": 12, "type": "code_line", "text": "z6 | (g f B) (e d G) | (A2- A/ B/) c2 z | (E2 F/G/A/B/ c/d/e/f/) |", "len": 66}
+{"sid": "1-011-C001-L13", "pn": "1-011", "seq": 13, "type": "code_line", "text": "% bar 5", "len": 7}
+{"sid": "1-011-C001-L14", "pn": "1-011", "seq": 14, "type": "code_line", "text": "(b3- b/) z/ z z | (g f B) (e d G) | (^A2- A/ =B/) ^c3 | (F3/2 ^G/ ^A/ B/ ^c/ d/ e/ ^f/ ^g/ ^a/) |", "len": 97}
+{"sid": "1-011-C001-L15", "pn": "1-011", "seq": 15, "type": "code_line", "text": "% bar 9", "len": 7}
+{"sid": "1-011-C001-L16", "pn": "1-011", "seq": 16, "type": "code_line", "text": "(d'3- d'/) z/ z z | (d' b g) (e f g) | (d2- d/ e/) f2 z | (c' a =f) (d e f) |", "len": 77}
+{"sid": "1-011-C001-L17", "pn": "1-011", "seq": 17, "type": "code_line", "text": "% bar 13", "len": 8}
+{"sid": "1-011-C001-L18", "pn": "1-011", "seq": 18, "type": "code_line", "text": "(c2- c/ d/) e2 z | (e A B) c2 d/e/ | (^f3 e2) z | (e A B) ^c2 d/e/ |", "len": 68}
+{"sid": "1-011-C001-L19", "pn": "1-011", "seq": 19, "type": "code_line", "text": "% bar 17", "len": 8}
+{"sid": "1-011-C001-L20", "pn": "1-011", "seq": 20, "type": "code_line", "text": "(=f3 ^f3) | (g f B) (e d G) | (A2- A/ B/) c2 z | (E2 F/G/A/B/ c/d/e/f/) |", "len": 73}
+{"sid": "1-011-C001-L21", "pn": "1-011", "seq": 21, "type": "code_line", "text": "% bar 21", "len": 8}
+{"sid": "1-011-C001-L22", "pn": "1-011", "seq": 22, "type": "code_line", "text": "b6 | (b a e) (g f c) | (e d G) (A B G) | B3 (c d B) |", "len": 53}
+{"sid": "1-011-C001-L23", "pn": "1-011", "seq": 23, "type": "code_line", "text": "% bar 25", "len": 8}
+{"sid": "1-011-C001-L24", "pn": "1-011", "seq": 24, "type": "code_line", "text": "e3 (e f d) | g6- | g3- g/ z/ z z | z3 !fermata!z3 |]", "len": 52}
+{"sid": "1-011-003-s1", "pn": "1-011", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "1-011-003-s2", "pn": "1-011", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}

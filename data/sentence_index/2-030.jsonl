@@ -1,0 +1,31 @@
+{"sid": "2-030-001-s1", "pn": "2-030", "seq": 1, "type": "sent", "text": "英文名：Etude Op. 45 No. 23 (Moderato)；作曲家：F.", "len": 41}
+{"sid": "2-030-001-s2", "pn": "2-030", "seq": 2, "type": "sent", "text": "Wohlfahrt；调性：F；拍号：3/4。", "len": 22}
+{"sid": "2-030-002-s1", "pn": "2-030", "seq": 1, "type": "sent", "text": "来源版本：G.", "len": 7}
+{"sid": "2-030-002-s2", "pn": "2-030", "seq": 2, "type": "sent", "text": "Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562", "len": 76}
+{"sid": "2-030-002-s3", "pn": "2-030", "seq": 3, "type": "sent", "text": "- 许可证：公有领域（Public Domain）", "len": 25}
+{"sid": "2-030-002-s4", "pn": "2-030", "seq": 4, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "2-030-C001-L1", "pn": "2-030", "seq": 1, "type": "code_line", "text": "% en: Wohlfahrt: Etude Op. 45 No. 23", "len": 36}
+{"sid": "2-030-C001-L2", "pn": "2-030", "seq": 2, "type": "code_line", "text": "% zh: 沃尔法特：练习曲 Op.45 第23首", "len": 25}
+{"sid": "2-030-C001-L3", "pn": "2-030", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "2-030-C001-L4", "pn": "2-030", "seq": 4, "type": "code_line", "text": "T:Etude Op. 45 No. 23 (Moderato)", "len": 32}
+{"sid": "2-030-C001-L5", "pn": "2-030", "seq": 5, "type": "code_line", "text": "C:F. Wohlfahrt", "len": 14}
+{"sid": "2-030-C001-L6", "pn": "2-030", "seq": 6, "type": "code_line", "text": "S:G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562", "len": 81}
+{"sid": "2-030-C001-L7", "pn": "2-030", "seq": 7, "type": "code_line", "text": "M:3/4", "len": 5}
+{"sid": "2-030-C001-L8", "pn": "2-030", "seq": 8, "type": "code_line", "text": "L:1/8", "len": 5}
+{"sid": "2-030-C001-L9", "pn": "2-030", "seq": 9, "type": "code_line", "text": "Q:1/4=96", "len": 8}
+{"sid": "2-030-C001-L10", "pn": "2-030", "seq": 10, "type": "code_line", "text": "K:F", "len": 3}
+{"sid": "2-030-C001-L11", "pn": "2-030", "seq": 11, "type": "code_line", "text": "c=B cA (_B=B | c)a gf ed | c=B cA (_B=B | c)a gf ed | c=B dc (AF |", "len": 66}
+{"sid": "2-030-C001-L12", "pn": "2-030", "seq": 12, "type": "code_line", "text": "E)D CD EF | GA Bc (ed | c)b gf ed | c=B cA (_B=B | c)a gf ef |", "len": 62}
+{"sid": "2-030-C001-L13", "pn": "2-030", "seq": 13, "type": "code_line", "text": "d^c dB (=c^c | d)b ag fd | ca gf ed | cB GE CE | FC A,C FA |", "len": 60}
+{"sid": "2-030-C001-L14", "pn": "2-030", "seq": 14, "type": "code_line", "text": "FC =B,C _B,C | A,A GA FA | EA ^CA DA | Fd ^cd Bd | Ad ^Fd Gd |", "len": 62}
+{"sid": "2-030-C001-L15", "pn": "2-030", "seq": 15, "type": "code_line", "text": "BA Gb ag | fe da fd | ^cB AG FE | DF BA FE | DF BA FD |", "len": 55}
+{"sid": "2-030-C001-L16", "pn": "2-030", "seq": 16, "type": "code_line", "text": "^CA DA EA | GA FA EA | Dd cd Bd | Ad ^Fd Gd | BA BG B^c |", "len": 57}
+{"sid": "2-030-C001-L17", "pn": "2-030", "seq": 17, "type": "code_line", "text": "b^c ac gc | df ba fe | df ba fd | ^ca ga fa | ea fa ga |", "len": 56}
+{"sid": "2-030-C001-L18", "pn": "2-030", "seq": 18, "type": "code_line", "text": "df ba fe | df ba fd | ^ca ga fa | ea fa ga | df ba fe |", "len": 55}
+{"sid": "2-030-C001-L19", "pn": "2-030", "seq": 19, "type": "code_line", "text": "df ba fd | ca gf ef | ca gf ef | Be ag ec | Be ag eB |", "len": 54}
+{"sid": "2-030-C001-L20", "pn": "2-030", "seq": 20, "type": "code_line", "text": "Aa fd cB | Aa fd cB | Aa gf ed | cf ed cB | Ac fe dc |", "len": 54}
+{"sid": "2-030-C001-L21", "pn": "2-030", "seq": 21, "type": "code_line", "text": "dc BA GF | ED CD EF | GF EF GA | BA GA Bc | dc Bc de |", "len": 54}
+{"sid": "2-030-C001-L22", "pn": "2-030", "seq": 22, "type": "code_line", "text": "fe fA (_B=B | c)a gf ef | g^f gB (c^c | d)b ag =fd | ca gf ed |", "len": 63}
+{"sid": "2-030-C001-L23", "pn": "2-030", "seq": 23, "type": "code_line", "text": "cB GE CB, | A,C FA ca | f2 z2 z2 |]", "len": 35}
+{"sid": "2-030-003-s1", "pn": "2-030", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "2-030-003-s2", "pn": "2-030", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}

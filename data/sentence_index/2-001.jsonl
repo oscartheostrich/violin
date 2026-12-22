@@ -1,0 +1,26 @@
+{"sid": "2-001-001-s1", "pn": "2-001", "seq": 1, "type": "sent", "text": "英文名：Etude Op. 20 No. 1 (Allegro moderato)；作曲家：H.", "len": 48}
+{"sid": "2-001-001-s2", "pn": "2-001", "seq": 2, "type": "sent", "text": "Kayser；调性：C；拍号：C。", "len": 17}
+{"sid": "2-001-002-s1", "pn": "2-001", "seq": 1, "type": "sent", "text": "来源版本：G.", "len": 7}
+{"sid": "2-001-002-s2", "pn": "2-001", "seq": 2, "type": "sent", "text": "Schirmer, New York, 1915 (ed. L. Svecenski), Book I, p. 2; archive.org imslp-violin-studies-op20-kayser-heinrich-ernst (IMSLP PMLP73098)", "len": 136}
+{"sid": "2-001-002-s3", "pn": "2-001", "seq": 3, "type": "sent", "text": "- 许可证：公有领域（Public Domain）", "len": 25}
+{"sid": "2-001-002-s4", "pn": "2-001", "seq": 4, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "2-001-C001-L1", "pn": "2-001", "seq": 1, "type": "code_line", "text": "% en: Kayser: Etude Op. 20 No. 1", "len": 32}
+{"sid": "2-001-C001-L2", "pn": "2-001", "seq": 2, "type": "code_line", "text": "% zh: 开塞：练习曲 Op.20 第1首", "len": 22}
+{"sid": "2-001-C001-L3", "pn": "2-001", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "2-001-C001-L4", "pn": "2-001", "seq": 4, "type": "code_line", "text": "T:Etude Op. 20 No. 1 (Allegro moderato)", "len": 39}
+{"sid": "2-001-C001-L5", "pn": "2-001", "seq": 5, "type": "code_line", "text": "C:H. E. Kayser", "len": 14}
+{"sid": "2-001-C001-L6", "pn": "2-001", "seq": 6, "type": "code_line", "text": "S:G. Schirmer, New York, 1915 (ed. L. Svecenski), Book I, p. 2; archive.org imslp-violin-studies-op20-kayser-heinrich-ernst (IMSLP PMLP73098)", "len": 141}
+{"sid": "2-001-C001-L7", "pn": "2-001", "seq": 7, "type": "code_line", "text": "M:C", "len": 3}
+{"sid": "2-001-C001-L8", "pn": "2-001", "seq": 8, "type": "code_line", "text": "L:1/8", "len": 5}
+{"sid": "2-001-C001-L9", "pn": "2-001", "seq": 9, "type": "code_line", "text": "Q:1/4=100", "len": 9}
+{"sid": "2-001-C001-L10", "pn": "2-001", "seq": 10, "type": "code_line", "text": "K:C", "len": 3}
+{"sid": "2-001-C001-L11", "pn": "2-001", "seq": 11, "type": "code_line", "text": "egec BdBG | cBAG FEDC | B,DGB dcA^F | GABc de=fg | egec BdBG |", "len": 62}
+{"sid": "2-001-C001-L12", "pn": "2-001", "seq": 12, "type": "code_line", "text": "cBAG FEDC | EAcf edB^G | AABc de^f^g | aba=g ^fagf | gbg^f eged |", "len": 65}
+{"sid": "2-001-C001-L13", "pn": "2-001", "seq": 13, "type": "code_line", "text": "cecB AcAG | ^FAFE DFGA | Bdgb a^fdA | GBeg ^fdB^F | EGce dBGD |", "len": 63}
+{"sid": "2-001-C001-L14", "pn": "2-001", "seq": 14, "type": "code_line", "text": "cABG ^FGA^A | Bdgb =a^f^d=A | GBeg =f=dB=F | EGce DAc^f | agdB GBcd |", "len": 69}
+{"sid": "2-001-C001-L15", "pn": "2-001", "seq": 15, "type": "code_line", "text": "egec BdBG | cBAG FEDC | B,DGB dcA^F | GABc de=fg | egec BdBG | cBAG FEDC |", "len": 74}
+{"sid": "2-001-C001-L16", "pn": "2-001", "seq": 16, "type": "code_line", "text": "A,B,CD E^F^GA | DE=F=G AB^cd | GAB=c de^fg | cde=f gabc' |", "len": 58}
+{"sid": "2-001-C001-L17", "pn": "2-001", "seq": 17, "type": "code_line", "text": "abag fedc | BAGA Bcde | fgfe dcBA | GFEF GABc | ABcd efga |", "len": 59}
+{"sid": "2-001-C001-L18", "pn": "2-001", "seq": 18, "type": "code_line", "text": "gfed cBAG | ecBA GFED | C6 z2 |]", "len": 32}
+{"sid": "2-001-003-s1", "pn": "2-001", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "2-001-003-s2", "pn": "2-001", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}

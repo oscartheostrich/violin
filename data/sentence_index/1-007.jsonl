@@ -1,0 +1,47 @@
+{"sid": "1-007-001-s1", "pn": "1-007", "seq": 1, "type": "sent", "text": "英文名：Méditation (Thaïs), transcription for violin and piano by M.", "len": 64}
+{"sid": "1-007-001-s2", "pn": "1-007", "seq": 2, "type": "sent", "text": "Marsick；作曲家：J.", "len": 14}
+{"sid": "1-007-001-s3", "pn": "1-007", "seq": 3, "type": "sent", "text": "Massenet；调性：D；拍号：C。", "len": 19}
+{"sid": "1-007-002-s1", "pn": "1-007", "seq": 1, "type": "sent", "text": "来源版本：Violin part, Paris: Heugel 1894, plate H. et Cie 9625 (IMSLP #935755); checked against the MIDI by P.", "len": 106}
+{"sid": "1-007-002-s2", "pn": "1-007", "seq": 2, "type": "sent", "text": "Gouin (IMSLP #284218)", "len": 21}
+{"sid": "1-007-002-s3", "pn": "1-007", "seq": 3, "type": "sent", "text": "- 许可证：公有领域（Public Domain）", "len": 25}
+{"sid": "1-007-002-s4", "pn": "1-007", "seq": 4, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "1-007-C001-L1", "pn": "1-007", "seq": 1, "type": "code_line", "text": "% en: Massenet: Méditation from Thaïs", "len": 37}
+{"sid": "1-007-C001-L2", "pn": "1-007", "seq": 2, "type": "code_line", "text": "% zh: 马斯涅《沉思》（选自歌剧《泰伊斯》）", "len": 24}
+{"sid": "1-007-C001-L3", "pn": "1-007", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "1-007-C001-L4", "pn": "1-007", "seq": 4, "type": "code_line", "text": "T:Méditation (Thaïs), transcription for violin and piano by M. P. Marsick", "len": 73}
+{"sid": "1-007-C001-L5", "pn": "1-007", "seq": 5, "type": "code_line", "text": "C:J. Massenet", "len": 13}
+{"sid": "1-007-C001-L6", "pn": "1-007", "seq": 6, "type": "code_line", "text": "S:Violin part, Paris: Heugel 1894, plate H. et Cie 9625 (IMSLP #935755); checked against the MIDI by P. Gouin (IMSLP #284218)", "len": 125}
+{"sid": "1-007-C001-L7", "pn": "1-007", "seq": 7, "type": "code_line", "text": "M:C", "len": 3}
+{"sid": "1-007-C001-L8", "pn": "1-007", "seq": 8, "type": "code_line", "text": "L:1/8", "len": 5}
+{"sid": "1-007-C001-L9", "pn": "1-007", "seq": 9, "type": "code_line", "text": "Q:1/4=52", "len": 8}
+{"sid": "1-007-C001-L10", "pn": "1-007", "seq": 10, "type": "code_line", "text": "K:D", "len": 3}
+{"sid": "1-007-C001-L11", "pn": "1-007", "seq": 11, "type": "code_line", "text": "% bar 1", "len": 7}
+{"sid": "1-007-C001-L12", "pn": "1-007", "seq": 12, "type": "code_line", "text": "Z2 | f4- f d (3Adf | b4 (c'2 d'2) | d3 (e (5:4:5f/g/f/e/f/ a) A |", "len": 65}
+{"sid": "1-007-C001-L13", "pn": "1-007", "seq": 13, "type": "code_line", "text": "% bar 6", "len": 7}
+{"sid": "1-007-C001-L14", "pn": "1-007", "seq": 14, "type": "code_line", "text": "B6 (c d) | (f e g4) (^d e) | (f g a b) b2 B2 | c4 =d2 (e/d/c/d/) | e4 =f4 |", "len": 75}
+{"sid": "1-007-C001-L15", "pn": "1-007", "seq": 15, "type": "code_line", "text": "% bar 11", "len": 8}
+{"sid": "1-007-C001-L16", "pn": "1-007", "seq": 16, "type": "code_line", "text": "^f4- f d (3Adf | b4 (c'2 d'2) | f4- f3/2 d/ (A/d/f/a/) | =c'4 (d'2 e'2) | f'4- f' ^d' (3bf^d |", "len": 94}
+{"sid": "1-007-C001-L17", "pn": "1-007", "seq": 17, "type": "code_line", "text": "% bar 16", "len": 8}
+{"sid": "1-007-C001-L18", "pn": "1-007", "seq": 18, "type": "code_line", "text": "(3:2:2a2g (3eBG (3:2:2f2e (3BGE | (3:2:2=d2A (3FDA, B,2 C D | E4 F2 G2 | E2 F2 B,2 E2 | D4 C4 |", "len": 95}
+{"sid": "1-007-C001-L19", "pn": "1-007", "seq": 19, "type": "code_line", "text": "% bar 21", "len": 8}
+{"sid": "1-007-C001-L20", "pn": "1-007", "seq": 20, "type": "code_line", "text": "D8 | =c4- c G A E | G2 F4 (3^A^ce | e4- e B c G | B2 A4 (3ceg |", "len": 63}
+{"sid": "1-007-C001-L21", "pn": "1-007", "seq": 21, "type": "code_line", "text": "% bar 26", "len": 8}
+{"sid": "1-007-C001-L22", "pn": "1-007", "seq": 22, "type": "code_line", "text": "g3 a b f d B | e3/2 f/ (5:4:5e/^d/e/f/g/ g e =c G | _B4 A2 G2 | a2 g =f e2 d =c | d'3 =c' a3 c' |", "len": 97}
+{"sid": "1-007-C001-L23", "pn": "1-007", "seq": 23, "type": "code_line", "text": "% bar 31", "len": 8}
+{"sid": "1-007-C001-L24", "pn": "1-007", "seq": 24, "type": "code_line", "text": "e'3 d' =c'2 a c' | =f'3 e' g' f' =c' _a | =f e g f2 =c _A =F | =F7/4 E/4 E3 F2 F | =F7/4 E/4 E3 F2 F |", "len": 102}
+{"sid": "1-007-C001-L25", "pn": "1-007", "seq": 25, "type": "code_line", "text": "% bar 36", "len": 8}
+{"sid": "1-007-C001-L26", "pn": "1-007", "seq": 26, "type": "code_line", "text": "=F7/4 E/4 E3 G2 _B | _B3/2 G/ E/G/_B/^c/ e =f ^f g | g ^f =f e g a _b =b | b3 g2 e2 c |", "len": 87}
+{"sid": "1-007-C001-L27", "pn": "1-007", "seq": 27, "type": "code_line", "text": "% bar 40", "len": 8}
+{"sid": "1-007-C001-L28", "pn": "1-007", "seq": 28, "type": "code_line", "text": "f4- f d (3Adf | b4 (c'2 d'2) | d3 (e (5:4:5f/g/f/e/f/ a) A | B6 (c d) | (f e g4) (^d e) |", "len": 89}
+{"sid": "1-007-C001-L29", "pn": "1-007", "seq": 29, "type": "code_line", "text": "% bar 45", "len": 8}
+{"sid": "1-007-C001-L30", "pn": "1-007", "seq": 30, "type": "code_line", "text": "(f g a b) b2 B2 | c4 =d2 (e/d/c/d/) | e4 =f4 | ^f4- f d (3Adf | b4 (c'2 d'2) |", "len": 78}
+{"sid": "1-007-C001-L31", "pn": "1-007", "seq": 31, "type": "code_line", "text": "% bar 50", "len": 8}
+{"sid": "1-007-C001-L32", "pn": "1-007", "seq": 32, "type": "code_line", "text": "f4- f3/2 d/ (A/d/f/a/) | =c'4 (d'2 e'2) | f'4- f' ^d' (3bf^d | (3:2:2a2g (3eBG (3:2:2f2e (3BGE | (3:2:2=d2A (3FDA, B,2 C D |", "len": 124}
+{"sid": "1-007-C001-L33", "pn": "1-007", "seq": 33, "type": "code_line", "text": "% bar 55", "len": 8}
+{"sid": "1-007-C001-L34", "pn": "1-007", "seq": 34, "type": "code_line", "text": "E4 F2 G2 | E2 F2 B,2 E2 | D4 C4 | D4- D3/2 F/ (A/d/f/a/) | b6 c'2 |", "len": 67}
+{"sid": "1-007-C001-L35", "pn": "1-007", "seq": 35, "type": "code_line", "text": "% bar 60", "len": 8}
+{"sid": "1-007-C001-L36", "pn": "1-007", "seq": 36, "type": "code_line", "text": "f'3 d' a f d A | =G2 _B4 C2 | C (3C/D/E/ D4 F2 | A2 d2 f2 a2 | a'8- |", "len": 69}
+{"sid": "1-007-C001-L37", "pn": "1-007", "seq": 37, "type": "code_line", "text": "% bar 65", "len": 8}
+{"sid": "1-007-C001-L38", "pn": "1-007", "seq": 38, "type": "code_line", "text": "a'4 D4 | E3 F F4 | F4 E4 | D6 (3CDE | D6 (3CDE | D4 a4 | !fermata!a8 |]", "len": 71}
+{"sid": "1-007-003-s1", "pn": "1-007", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "1-007-003-s2", "pn": "1-007", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}

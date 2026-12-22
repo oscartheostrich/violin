@@ -1,0 +1,29 @@
+{"sid": "4-019-001-s1", "pn": "4-019", "seq": 1, "type": "sent", "text": "英文名：The Londonderry Hornpipe；作曲家：Trad.；调性：D；拍号：C|。", "len": 50}
+{"sid": "4-019-002-s1", "pn": "4-019", "seq": 1, "type": "sent", "text": "曲式类别：Hornpipe。", "len": 14}
+{"sid": "4-019-003-s1", "pn": "4-019", "seq": 1, "type": "sent", "text": "来源版本：O'Neill's Music of Ireland, No. 1753", "len": 41}
+{"sid": "4-019-003-s2", "pn": "4-019", "seq": 2, "type": "sent", "text": "- 许可证：公有领域（Public Domain）", "len": 25}
+{"sid": "4-019-003-s3", "pn": "4-019", "seq": 3, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "4-019-C001-L1", "pn": "4-019", "seq": 1, "type": "code_line", "text": "% en: The Londonderry Hornpipe", "len": 30}
+{"sid": "4-019-C001-L2", "pn": "4-019", "seq": 2, "type": "code_line", "text": "% zh: 伦敦德里角笛舞", "len": 13}
+{"sid": "4-019-C001-L3", "pn": "4-019", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "4-019-C001-L4", "pn": "4-019", "seq": 4, "type": "code_line", "text": "T:The Londonderry Hornpipe", "len": 26}
+{"sid": "4-019-C001-L5", "pn": "4-019", "seq": 5, "type": "code_line", "text": "C:Trad.", "len": 7}
+{"sid": "4-019-C001-L6", "pn": "4-019", "seq": 6, "type": "code_line", "text": "S:O'Neill's Music of Ireland, No. 1753", "len": 38}
+{"sid": "4-019-C001-L7", "pn": "4-019", "seq": 7, "type": "code_line", "text": "M:C|", "len": 4}
+{"sid": "4-019-C001-L8", "pn": "4-019", "seq": 8, "type": "code_line", "text": "L:1/8", "len": 5}
+{"sid": "4-019-C001-L9", "pn": "4-019", "seq": 9, "type": "code_line", "text": "R:Hornpipe", "len": 10}
+{"sid": "4-019-C001-L10", "pn": "4-019", "seq": 10, "type": "code_line", "text": "K:D", "len": 3}
+{"sid": "4-019-C001-L11", "pn": "4-019", "seq": 11, "type": "code_line", "text": "   (A>G) | F2 A>d f>dA>F | G2 B>d g>dB>G | F2 A>d f>dA>F | E2 G>B e>cA>G |", "len": 74}
+{"sid": "4-019-C001-L12", "pn": "4-019", "seq": 12, "type": "code_line", "text": "           F2 A>d f>dA>F | G2 B>d g2 a>g | f>af>d B>ge>c | d2  f2  d2   :|", "len": 74}
+{"sid": "4-019-C001-L13", "pn": "4-019", "seq": 13, "type": "code_line", "text": "|: (f>g) | a2 f>d A>df>a | g2 e>c A>ce>g | a2 f>d A>dg>f | (3efd (3cdB A2 f>g |", "len": 79}
+{"sid": "4-019-C001-L14", "pn": "4-019", "seq": 14, "type": "code_line", "text": "           a2 f>d A>df>a | g>ec>e g2 a>g | f>af>d B>ge>c | d2  f2  d2   :|", "len": 74}
+{"sid": "4-019-C001-L15", "pn": "4-019", "seq": 15, "type": "code_line", "text": "|: (A>G) | (3FED A>D B>DA>D | d>cd>f e>cA>G | (3FED A>D B>DA>D | E>GF>A G>BA>G |", "len": 80}
+{"sid": "4-019-C001-L16", "pn": "4-019", "seq": 16, "type": "code_line", "text": "      (3FED A>D B>DA>C | d>cd>f e>ce>g | (3fgf d>f {a}g>ec>e | d>f ((3edc) d2 :|", "len": 80}
+{"sid": "4-019-C001-L17", "pn": "4-019", "seq": 17, "type": "code_line", "text": "|:((3efg)|a>^ga>b a>fd>f |g>fg>a g>ec>e |a>^ga>b a>fd>f |(3efd (3cdB A2 ((3efg) |", "len": 81}
+{"sid": "4-019-C001-L18", "pn": "4-019", "seq": 18, "type": "code_line", "text": "      a>^ga>b a>fd>f | g>fe>f g>ba>g | (3fgf d>f {a}g>ec>e | d>f ((3edc) d2 :|", "len": 78}
+{"sid": "4-019-C001-L19", "pn": "4-019", "seq": 19, "type": "code_line", "text": "|: f>g | (3.a.a.a f>d A>df>d |(3.g.g.g e>c A>ce>c |f>dg>e a>fb>g |e>cd>B A2 f>g|", "len": 80}
+{"sid": "4-019-C001-L20", "pn": "4-019", "seq": 20, "type": "code_line", "text": "         (3.a.a.a f>d A>df>d |(3.g.g.g e>c A2 a>g |f>dA>F E>ge>c | d2 f2 d2 :|", "len": 78}
+{"sid": "4-019-C001-L21", "pn": "4-019", "seq": 21, "type": "code_line", "text": "|: (F>G) | A>FA>d f>ed>c | B.GB>e g>fe>d | c>Ac>e a>gf>e | f>cd>B A2 F>G |", "len": 74}
+{"sid": "4-019-C001-L22", "pn": "4-019", "seq": 22, "type": "code_line", "text": "           A>FA>d f>ed>c | B>GB>d g2 a>g | f>af>d B>ge>c | d2 f2 d2 :|", "len": 70}
+{"sid": "4-019-004-s1", "pn": "4-019", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "4-019-004-s2", "pn": "4-019", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}

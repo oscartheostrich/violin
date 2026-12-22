@@ -1,0 +1,28 @@
+{"sid": "1-006-001-s1", "pn": "1-006", "seq": 1, "type": "sent", "text": "英文名：Ave Maria (Méditation sur le 1er Prélude de J. S. Bach), violin part；作曲家：Ch.", "len": 80}
+{"sid": "1-006-001-s2", "pn": "1-006", "seq": 2, "type": "sent", "text": "Gounod / J.", "len": 11}
+{"sid": "1-006-001-s3", "pn": "1-006", "seq": 3, "type": "sent", "text": "Bach；调性：C；拍号：4/4。", "len": 17}
+{"sid": "1-006-002-s1", "pn": "1-006", "seq": 1, "type": "sent", "text": "来源版本：Heugel, Paris 1856 (Gallica btv1b54000086f), via Mutopia #2167 (public domain); checked against the Mutopia part and score PDFs", "len": 132}
+{"sid": "1-006-002-s2", "pn": "1-006", "seq": 2, "type": "sent", "text": "- 许可证：公有领域（Public Domain）", "len": 25}
+{"sid": "1-006-002-s3", "pn": "1-006", "seq": 3, "type": "sent", "text": "- 原始 ABC 文件：", "len": 12}
+{"sid": "1-006-C001-L1", "pn": "1-006", "seq": 1, "type": "code_line", "text": "% en: Bach/Gounod: Ave Maria (violin)", "len": 37}
+{"sid": "1-006-C001-L2", "pn": "1-006", "seq": 2, "type": "code_line", "text": "% zh: 巴赫/古诺《圣母颂》（小提琴）", "len": 21}
+{"sid": "1-006-C001-L3", "pn": "1-006", "seq": 3, "type": "code_line", "text": "X:1", "len": 3}
+{"sid": "1-006-C001-L4", "pn": "1-006", "seq": 4, "type": "code_line", "text": "T:Ave Maria (Méditation sur le 1er Prélude de J. S. Bach), violin part", "len": 70}
+{"sid": "1-006-C001-L5", "pn": "1-006", "seq": 5, "type": "code_line", "text": "C:Ch. Gounod / J. S. Bach", "len": 25}
+{"sid": "1-006-C001-L6", "pn": "1-006", "seq": 6, "type": "code_line", "text": "S:Heugel, Paris 1856 (Gallica btv1b54000086f), via Mutopia #2167 (public domain); checked against the Mutopia part and score PDFs", "len": 129}
+{"sid": "1-006-C001-L7", "pn": "1-006", "seq": 7, "type": "code_line", "text": "M:4/4", "len": 5}
+{"sid": "1-006-C001-L8", "pn": "1-006", "seq": 8, "type": "code_line", "text": "L:1/8", "len": 5}
+{"sid": "1-006-C001-L9", "pn": "1-006", "seq": 9, "type": "code_line", "text": "Q:1/4=66", "len": 8}
+{"sid": "1-006-C001-L10", "pn": "1-006", "seq": 10, "type": "code_line", "text": "K:C", "len": 3}
+{"sid": "1-006-C001-L11", "pn": "1-006", "seq": 11, "type": "code_line", "text": "z8 | z8 | z8 | z8 |: e8 | f8 | g6 d2 |", "len": 38}
+{"sid": "1-006-C001-L12", "pn": "1-006", "seq": 12, "type": "code_line", "text": "e6 z2 | a4- a (A B c | d7/2 e/ d2) z2 | g4- g (G A B |", "len": 54}
+{"sid": "1-006-C001-L13", "pn": "1-006", "seq": 13, "type": "code_line", "text": "c7/2 d/ c2) z2 | c'4- c' (c d e | ^f3 e d2) (A2 | B4-) B z (d2 |", "len": 64}
+{"sid": "1-006-C001-L14", "pn": "1-006", "seq": 14, "type": "code_line", "text": "e4-) e (e f g | a4 A2) z2 | d4- d (d e f | g4 G2) z2 |", "len": 54}
+{"sid": "1-006-C001-L15", "pn": "1-006", "seq": 15, "type": "code_line", "text": "c4- c (c d e | f4-) f (f g a | b3 a g2) (d2 | e4-) e2 z3/2 e/ |", "len": 63}
+{"sid": "1-006-C001-L16", "pn": "1-006", "seq": 16, "type": "code_line", "text": "(g4 e2) z3/2 e/ | (a4 A2) z3/2 a/ | (a4 c2) z3/2 a/ | (c'4 _e2) z3/2 c'/ |", "len": 74}
+{"sid": "1-006-C001-L17", "pn": "1-006", "seq": 17, "type": "code_line", "text": "(c'4 d2) z3/2 d/ | d4- d (d c B | g3 e c2) z2 | f4- f (f e d |", "len": 62}
+{"sid": "1-006-C001-L18", "pn": "1-006", "seq": 18, "type": "code_line", "text": "d'3 b g4) | a4- a (a b c' | e'4-) (e' c' g e | d4-) d (a b a) |", "len": 63}
+{"sid": "1-006-C001-L19", "pn": "1-006", "seq": 19, "type": "code_line", "text": "(a g f d B G F D) |[1 C4- C z3 :|[2 C8- | C8 |", "len": 46}
+{"sid": "1-006-C001-L20", "pn": "1-006", "seq": 20, "type": "code_line", "text": "G,8- | G,8- | G,2 z2 z4 |]", "len": 26}
+{"sid": "1-006-003-s1", "pn": "1-006", "seq": 1, "type": "sent", "text": "本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。", "len": 53}
+{"sid": "1-006-003-s2", "pn": "1-006", "seq": 2, "type": "sent", "text": "若来源标注 Creative Commons，则编码部分按该许可署名共享。", "len": 37}
