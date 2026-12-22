@@ -1,0 +1,66 @@
+---
+id: 沃尔法特：练习曲 Op.45 第6首
+type: chapter
+label: 沃尔法特：练习曲 Op.45 第6首
+aliases:
+- Etude Op. 45 No. 6 (Moderato)
+tags:
+- chapter
+- work
+- abc
+description: 沃尔法特：练习曲 Op.45 第6首（Etude Op. 45 No. 6 (Moderato)）— F. Wohlfahrt；ABC 谱与版本信息
+chapter: 13
+vol_seq: 2
+vol_id: '2'
+vol_title: 练习曲与教程
+order: 26
+work_id: wohlfahrt-45-06
+en_name: Etude Op. 45 No. 6 (Moderato)
+composer: F. Wohlfahrt
+opus: ''
+key: F
+meter: 2/4
+rhythm: ''
+source: G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+transcriber: ''
+license: 公有领域（Public Domain）
+format: ABC
+abc: data/abc/wohlfahrt-45-06.abc
+---
+
+# 沃尔法特：练习曲 Op.45 第6首
+
+英文名：Etude Op. 45 No. 6 (Moderato)；作曲家：F. Wohlfahrt；调性：F；拍号：2/4。
+
+## 版本与来源
+
+- 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+- 许可证：公有领域（Public Domain）
+- 原始 ABC 文件：`corpus/raw/wohlfahrt-45-06.abc`
+
+## 乐谱（ABC）
+
+```abc
+% en: Wohlfahrt: Etude Op. 45 No. 6
+% zh: 沃尔法特：练习曲 Op.45 第6首
+X:1
+T:Etude Op. 45 No. 6 (Moderato)
+C:F. Wohlfahrt
+S:G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+M:2/4
+L:1/16
+Q:1/4=72
+K:F
+(c=B)cc (d^c)dd | (=c=B)cc (fg)af | (c=B)cc (d^c)dd | (=c=B)cc (fg)af |
+(ba)bb (ba)bb | (ba)gf (ef)ga | (ba)bb (ba)bb | (ba)gf (ed)Bd |
+(c=B)cc (d^c)dd | (=c=B)cc (fg)af | (c=B)cc (d^c)dd | (=c=B)cc (fg)af |
+(d^c)dd (ga)c'g | (a^g)af (=c=B)dc | (BA)BB (d^c)dE | (FE)FA (G^F)G=B |
+(c=B)cG (ED)EC | (FE)FA (c=B)ca | (ba)bg (a^g)af | (=g^f)g=f (e^d)e=d |
+(c=B)ce (g^f)g_b | (a^g)a=f (fe)fd | (e^d)ec (=d^c)d=B | (=c=B)cc (e^d)e=d |
+(c=B)cc (d^c)dd | (=c=B)cc (fg)af | (d^c)dd (e^d)ee | (d^c)dd (ga)bg |
+(a^g)af (c=B)cf | (a^g)af (=g^f)ge | (=fe)fg (af)cA | F4- F2 z2 |]
+```
+
+## 版权说明
+
+本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

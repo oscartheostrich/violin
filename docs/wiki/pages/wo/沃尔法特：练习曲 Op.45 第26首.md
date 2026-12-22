@@ -1,0 +1,67 @@
+---
+id: 沃尔法特：练习曲 Op.45 第26首
+type: chapter
+label: 沃尔法特：练习曲 Op.45 第26首
+aliases:
+- Etude Op. 45 No. 26 (Allegro)
+tags:
+- chapter
+- work
+- abc
+description: 沃尔法特：练习曲 Op.45 第26首（Etude Op. 45 No. 26 (Allegro)）— F. Wohlfahrt；ABC
+  谱与版本信息
+chapter: 33
+vol_seq: 2
+vol_id: '2'
+vol_title: 练习曲与教程
+order: 46
+work_id: wohlfahrt-45-26
+en_name: Etude Op. 45 No. 26 (Allegro)
+composer: F. Wohlfahrt
+opus: ''
+key: G
+meter: C
+rhythm: ''
+source: G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+transcriber: ''
+license: 公有领域（Public Domain）
+format: ABC
+abc: data/abc/wohlfahrt-45-26.abc
+---
+
+# 沃尔法特：练习曲 Op.45 第26首
+
+英文名：Etude Op. 45 No. 26 (Allegro)；作曲家：F. Wohlfahrt；调性：G；拍号：C。
+
+## 版本与来源
+
+- 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+- 许可证：公有领域（Public Domain）
+- 原始 ABC 文件：`corpus/raw/wohlfahrt-45-26.abc`
+
+## 乐谱（ABC）
+
+```abc
+% en: Wohlfahrt: Etude Op. 45 No. 26
+% zh: 沃尔法特：练习曲 Op.45 第26首
+X:1
+T:Etude Op. 45 No. 26 (Allegro)
+C:F. Wohlfahrt
+S:G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+M:C
+L:1/8
+Q:1/4=112
+K:G
+z(dBc dbge | d)(BGA Bdce | d)(BGB dbge | d)(BGA Bdce |
+d)(BGA BGDC | B,)(DCE DGBe | d)(BGA BGDC | B,)(DCE DGBe |
+d)(BGA BGDe | d)(Bge dBge | d)(BGA BGDe | d)(Bge dBga |
+g)(dBa gdBa | g)(dBa gdBa | g)(dBc dBGe | d)(BGA BGDc |
+B)(GDc BGDc | B)(GDF GDB,C | D)(B,G,A, B,DGA | G)(DB,C DGBc |
+B)(GDF GBde | d)(BGA Bdga | g)(dBa gdBa | g)(dBa gdBb |
+g)(dBc dBGe | d)(BGA BGDe | d)(BGB dBge | d)(BGB dBgb |
+g)(dBg dBGe | d)(BGA BGDC) | B,8- | B,2 z2 z4 |]
+```
+
+## 版权说明
+
+本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

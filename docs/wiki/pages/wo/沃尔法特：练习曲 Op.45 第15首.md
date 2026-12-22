@@ -1,0 +1,68 @@
+---
+id: 沃尔法特：练习曲 Op.45 第15首
+type: chapter
+label: 沃尔法特：练习曲 Op.45 第15首
+aliases:
+- Etude Op. 45 No. 15 (Allegro)
+tags:
+- chapter
+- work
+- abc
+description: 沃尔法特：练习曲 Op.45 第15首（Etude Op. 45 No. 15 (Allegro)）— F. Wohlfahrt；ABC
+  谱与版本信息
+chapter: 22
+vol_seq: 2
+vol_id: '2'
+vol_title: 练习曲与教程
+order: 35
+work_id: wohlfahrt-45-15
+en_name: Etude Op. 45 No. 15 (Allegro)
+composer: F. Wohlfahrt
+opus: ''
+key: C
+meter: C
+rhythm: ''
+source: G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+transcriber: ''
+license: 公有领域（Public Domain）
+format: ABC
+abc: data/abc/wohlfahrt-45-15.abc
+---
+
+# 沃尔法特：练习曲 Op.45 第15首
+
+英文名：Etude Op. 45 No. 15 (Allegro)；作曲家：F. Wohlfahrt；调性：C；拍号：C。
+
+## 版本与来源
+
+- 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+- 许可证：公有领域（Public Domain）
+- 原始 ABC 文件：`corpus/raw/wohlfahrt-45-15.abc`
+
+## 乐谱（ABC）
+
+```abc
+% en: Wohlfahrt: Etude Op. 45 No. 15
+% zh: 沃尔法特：练习曲 Op.45 第15首
+X:1
+T:Etude Op. 45 No. 15 (Allegro)
+C:F. Wohlfahrt
+S:G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+N:Printed as eighth notes with a tremolo stroke (each note played twice); written out here as sixteenths.
+M:C
+L:1/16
+Q:1/4=100
+K:C
+CCB,B,A,A,G,G, CCEEGGAA | GGEECCDD EECCB,B,A,A, | G,G,B,B,DDCC B,B,DDFFEE | DDFFBBAA GGFFEEDD |
+CCEEGGAA GGcceeaa | ggeeccdd eeccBBAA | GGBBddcc BBddffee | ddffbbaa ggffeedd |
+cceeggaa ggeeccdd | eeddccBB AAGGFFEE | AAcceeff eeccAABB | ccAAFFEE DDCCB,B,A,A, |
+AAFFEEDD ddeeffdd | AAFFEEDD ddeeffdd | AAFFEEDD AAFFEEDD | BBFFEEDD BBGGFFDD |
+CCB,B,A,A,G,G, A,A,B,B,CCDD | EEDDCCB,B, CCDDEEFF | GGAABBcc ddeeffgg | aaffddBB GGFFA,A,B,B, |
+CCB,B,A,A,G,G, A,A,B,B,CCDD | EEDDCCB,B, CCDDEEFF | GGAABBcc ddeeffgg | aaffddBB bbggffdd |
+ccBBAAGG cceeggff | eeffddee ccddBBGG | ccBBAAGG cceeggff | eeffddee ccddBBGG |
+ccddeedd ccBBAAGG | FFGGAAGG FFEEDDCC | B,B,CCDDCC B,B,G,G,A,A,B,B, | CCG,G, B,B,G,G, C2 z2 z4 |]
+```
+
+## 版权说明
+
+本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

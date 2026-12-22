@@ -1,0 +1,64 @@
+---
+id: 沃尔法特：练习曲 Op.45 第24首
+type: chapter
+label: 沃尔法特：练习曲 Op.45 第24首
+aliases:
+- Etude Op. 45 No. 24 (Moderato assai)
+tags:
+- chapter
+- work
+- abc
+description: 沃尔法特：练习曲 Op.45 第24首（Etude Op. 45 No. 24 (Moderato assai)）— F. Wohlfahrt；ABC
+  谱与版本信息
+chapter: 31
+vol_seq: 2
+vol_id: '2'
+vol_title: 练习曲与教程
+order: 44
+work_id: wohlfahrt-45-24
+en_name: Etude Op. 45 No. 24 (Moderato assai)
+composer: F. Wohlfahrt
+opus: ''
+key: C
+meter: 3/4
+rhythm: ''
+source: G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+transcriber: ''
+license: 公有领域（Public Domain）
+format: ABC
+abc: data/abc/wohlfahrt-45-24.abc
+---
+
+# 沃尔法特：练习曲 Op.45 第24首
+
+英文名：Etude Op. 45 No. 24 (Moderato assai)；作曲家：F. Wohlfahrt；调性：C；拍号：3/4。
+
+## 版本与来源
+
+- 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+- 许可证：公有领域（Public Domain）
+- 原始 ABC 文件：`corpus/raw/wohlfahrt-45-24.abc`
+
+## 乐谱（ABC）
+
+```abc
+% en: Wohlfahrt: Etude Op. 45 No. 24
+% zh: 沃尔法特：练习曲 Op.45 第24首
+X:1
+T:Etude Op. 45 No. 24 (Moderato assai)
+C:F. Wohlfahrt
+S:G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+M:3/4
+L:1/16
+Q:1/4=76
+K:C
+G8 (GGGG | G2) (e2c2E2) G4 | G8 (GGGG | G2) (e2c2E2) G4 | F4 (FFFF F2) z2 | E2(G2A2G2B,2C2) |
+D8 (G,G,G,G, | G,2) z2 z4 z4 | G8 (GGGG | G2) (e2c2E2) G4 | A8 (AAAA | A2)(^c2d2e2) f4 | a4 (aaaa a2)(B2 |
+d2B2e2) (E2F2G2) | (B3A) G2F2 (A,2B,2) | C4 z4 z4 | a8 (aaaa | a2)(^g2b2a2f2d2) | (B8- Bdce) |
+d6 (B2d2f2) | a8 (aaaa | a2)(^g2b2a2f2d2) | (^c8- c2de) | d6 (B2A3G) | G8 (GGGG |
+G2) (e2c2E2) G4 | A8 (AAAA | A2)(G2F2A,2) D4 | G,4 (G,G,G,G, G,2) z2 | z2 (G,2_A,2=A,2_B,2=B,2) | (D12 | C4) z4 z4 |]
+```
+
+## 版权说明
+
+本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

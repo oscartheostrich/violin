@@ -1,0 +1,68 @@
+---
+id: 巴赫·威廉密《G弦上的咏叹调》
+type: chapter
+label: 巴赫/威廉密《G弦上的咏叹调》
+aliases:
+- Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)
+tags:
+- chapter
+- work
+- abc
+description: 巴赫/威廉密《G弦上的咏叹调》（Air on the G String (Air from Orchestral Suite No. 3,
+  BWV 1068, arr. Wilhelmj)）— J. S. Bach, arr. A. Wilhelmj；ABC 谱与版本信息
+chapter: 1
+vol_seq: 1
+vol_id: '1'
+vol_title: 古典名曲
+order: 1
+work_id: bach-air-g-string
+en_name: Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)
+composer: J. S. Bach, arr. A. Wilhelmj
+opus: ''
+key: C
+meter: 4/4
+rhythm: ''
+source: 'Bach-Gesellschaft violin I line via Mutopia (J. Covey, CC BY-SA 3.0), transposed
+  down a ninth to C as in Wilhelmj (Raabe & Plothow, IMSLP #67269), compared with
+  that score'
+transcriber: ''
+license: CC BY-SA 3.0/4.0（Mutopia 编码，署名—相同方式共享；乐谱本身公有领域）
+format: ABC
+abc: data/abc/bach-air-g-string.abc
+---
+
+# 巴赫/威廉密《G弦上的咏叹调》
+
+英文名：Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)；作曲家：J. S. Bach, arr. A. Wilhelmj；调性：C；拍号：4/4。
+
+## 版本与来源
+
+- 来源版本：Bach-Gesellschaft violin I line via Mutopia (J. Covey, CC BY-SA 3.0), transposed down a ninth to C as in Wilhelmj (Raabe & Plothow, IMSLP #67269), compared with that score
+- 许可证：CC BY-SA 3.0/4.0（Mutopia 编码，署名—相同方式共享；乐谱本身公有领域）
+- 原始 ABC 文件：`corpus/raw/bach-air-g-string.abc`
+
+## 乐谱（ABC）
+
+```abc
+% en: Bach/Wilhelmj: Air on the G String
+% zh: 巴赫/威廉密《G弦上的咏叹调》
+X:1
+T:Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)
+C:J. S. Bach, arr. A. Wilhelmj
+S:Bach-Gesellschaft violin I line via Mutopia (J. Covey, CC BY-SA 3.0), transposed down a ninth to C as in Wilhelmj (Raabe & Plothow, IMSLP #67269), compared with that score
+M:4/4
+L:1/16
+Q:1/4=50
+K:C
+|: E16- | E2 A F {E2}D C B, C B,4 {A,2}G,4 | G8- G E (_B, A,) (D ^C) (G F) |
+F8- F D (A, G,) (C B,) (F E) | E6 (^F G) C2 C/ D/ E- E D (D C) |[1 B, A, A,/ B,/ C- C2 B, A, G,8 :|
+[2 B, A, A,/ B,/ C- C2 B, A, G,8 |: B,4- B, C/ B,/ A,/ B,/ G, G6 _B,2 | A,2 A2- A G F E F4- F/ (E/ D/ C/) B, A, |
+^G, A, B,2- B, C D2- D E F2- F2 E2 | D C B, A, (B, C/ D/) C2 A,8 | C4- C E D C A4- A2 G ^F |
+{E2}D G G,2 (A,3 B,/ C/) B,3 A, G,4 | C6 (E D) D6 (F E) | E6 (G F) F8 |
+G,4- G, B, D F F D E2- E2- E F/ G/ | C4- C E G _B A6 C2 | B, D F4 A,2 G,2 D E/ F/- F E2 D |
+C/ B,/ A,2 B, (C2 !trill!B,) C !fermata!C8 :|
+```
+
+## 版权说明
+
+本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

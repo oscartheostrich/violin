@@ -28,8 +28,13 @@ export const FIELD_LABELS = {
   format: '格式',
   difficulty: '难度',
   teacher: '作者/编者',
+  meter: '拍号',
+  rhythm: '曲式类别',
+  transcriber: '记谱整理',
+  work_id: '谱目 ID',
+  vol_title: '分卷',
 };
-export const INFOBOX_SKIP = new Set(['id', 'type', 'quality', 'tags', 'coords', 'aliases']);
+export const INFOBOX_SKIP = new Set(['id', 'type', 'quality', 'tags', 'coords', 'aliases', 'chapter', 'vol_seq', 'vol_id', 'order']);
 export const FIELD_GROUPS = [
   { label: '基本信息', fields: ['label', 'description', 'en_name', 'composer', 'opus', 'catalog', 'year', 'genre'] },
   { label: '作曲家', fields: ['composer_en', 'born', 'died', 'nationality', 'era'] },

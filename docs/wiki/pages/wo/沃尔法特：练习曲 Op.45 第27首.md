@@ -1,0 +1,73 @@
+---
+id: 沃尔法特：练习曲 Op.45 第27首
+type: chapter
+label: 沃尔法特：练习曲 Op.45 第27首
+aliases:
+- Etude Op. 45 No. 27 (Allegro)
+tags:
+- chapter
+- work
+- abc
+description: 沃尔法特：练习曲 Op.45 第27首（Etude Op. 45 No. 27 (Allegro)）— F. Wohlfahrt；ABC
+  谱与版本信息
+chapter: 34
+vol_seq: 2
+vol_id: '2'
+vol_title: 练习曲与教程
+order: 47
+work_id: wohlfahrt-45-27
+en_name: Etude Op. 45 No. 27 (Allegro)
+composer: F. Wohlfahrt
+opus: ''
+key: G
+meter: 3/4
+rhythm: ''
+source: G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+transcriber: ''
+license: 公有领域（Public Domain）
+format: ABC
+abc: data/abc/wohlfahrt-45-27.abc
+---
+
+# 沃尔法特：练习曲 Op.45 第27首
+
+英文名：Etude Op. 45 No. 27 (Allegro)；作曲家：F. Wohlfahrt；调性：G；拍号：3/4。
+
+## 版本与来源
+
+- 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+- 许可证：公有领域（Public Domain）
+- 原始 ABC 文件：`corpus/raw/wohlfahrt-45-27.abc`
+
+## 乐谱（ABC）
+
+```abc
+% en: Wohlfahrt: Etude Op. 45 No. 27
+% zh: 沃尔法特：练习曲 Op.45 第27首
+X:1
+T:Etude Op. 45 No. 27 (Allegro)
+C:F. Wohlfahrt
+S:G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+M:3/4
+L:1/8
+Q:1/4=120
+K:G
+(gfg) G eE | dD BB, GG, | (e^de) E cC | AA, cC eE | (d^ce) E dD |
+cD [ca]D [ca]D | (d^ce) E dD | BG, [Bb]G, [Bb]G, | (bag) G eE | dD BB, GG, |
+(e^de) E cC | AA, cC eE | (d^ce) E dD | (a^gb) =c ac | (gfg) B dD |
+G z [G,DBg] z z2 | (gfg) G eE | BB, eE gG | (fga) A fF | aA gG gG |
+(e^de) E BB, | GG, BB, eE | (cde) E cC | cC BB, BB, | BB, eE gG |
+fF eE eE | (dfb) B aA | aA gG gG | BB, eE gG | fF eE eE |
+(dfb) B aA | aA gG gG | bB aA gG | fF eE dD | aA gG fF | eE dD c(C |
+gG fF eE | dD cC BB, | eE dD c(C | B,)B Cc B,B | G,b gb fb | eb db d(b |
+G,b Gb Fb | Eb Db D(b | agf) F eE | dD fF aA | (agf) F eE | dD fF a(A, |
+G,)b gb fb | eb db d(b | G,b Gb Fb | Eb Db D(b | agf) F eE | dD fF aA |
+(agf) F eE | dD fF aA | (agf) F fF | (agf) F fF | (agf) D gD | ^gD aD ^aD |
+(b=ag) G eE | dD BB, GG, | (e^de) E cC | AA, cC eE | (d^ce) E dD |
+cD [ca]D [ca]D | (d^ce) E dD | BG, [Bb]G, [Bb]G, | (bag) G eE | dD BB, GG, |
+(e^de) E cC | AA, cC eE | (d^ce) E dD | (a^gb) =c ac | (gfg) B dD | G z [G,DBg] z z2 |]
+```
+
+## 版权说明
+
+本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

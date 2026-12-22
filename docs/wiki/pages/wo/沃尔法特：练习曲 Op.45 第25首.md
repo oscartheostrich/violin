@@ -1,0 +1,66 @@
+---
+id: 沃尔法特：练习曲 Op.45 第25首
+type: chapter
+label: 沃尔法特：练习曲 Op.45 第25首
+aliases:
+- Etude Op. 45 No. 25 (Allegro)
+tags:
+- chapter
+- work
+- abc
+description: 沃尔法特：练习曲 Op.45 第25首（Etude Op. 45 No. 25 (Allegro)）— F. Wohlfahrt；ABC
+  谱与版本信息
+chapter: 32
+vol_seq: 2
+vol_id: '2'
+vol_title: 练习曲与教程
+order: 45
+work_id: wohlfahrt-45-25
+en_name: Etude Op. 45 No. 25 (Allegro)
+composer: F. Wohlfahrt
+opus: ''
+key: D
+meter: 3/4
+rhythm: ''
+source: G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+transcriber: ''
+license: 公有领域（Public Domain）
+format: ABC
+abc: data/abc/wohlfahrt-45-25.abc
+---
+
+# 沃尔法特：练习曲 Op.45 第25首
+
+英文名：Etude Op. 45 No. 25 (Allegro)；作曲家：F. Wohlfahrt；调性：D；拍号：3/4。
+
+## 版本与来源
+
+- 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+- 许可证：公有领域（Public Domain）
+- 原始 ABC 文件：`corpus/raw/wohlfahrt-45-25.abc`
+
+## 乐谱（ABC）
+
+```abc
+% en: Wohlfahrt: Etude Op. 45 No. 25
+% zh: 沃尔法特：练习曲 Op.45 第25首
+X:1
+T:Etude Op. 45 No. 25 (Allegro)
+C:F. Wohlfahrt
+S:G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+M:3/4
+L:1/16
+Q:1/4=100
+K:D
+A4 | A(FDF) A,(FDF) A(FDF) | B(FDF) A,(FDF) A(FDF) | A(FDF) A,(FDF) d(FDF) | A(FDF) A,(FDF) A(FDF) |
+A(GEG) A,(GEG) A(GEG) | c(GEG) A,(GEG) B(GEG) | A(GEG) A,(GEG) e(GEG) | A(GEG) A,(GEG) A(GEG) |
+f(AFA) D(AFA) d(AFA) | d(AFA) D(AFA) c(AFA) | c(GEG) B,(GEG) B(GEG) | B(GDG) G,(GDG) B(GDG) |
+A(FDF) A,(FDF) d(FDF) | c(GEG) A,(GEG) e(GEG) | d(FDF) A,(FDF) B(FDF) | A(FDF) A,(FDF) A(FDF) |
+f(AFA) D(AFA) d(AFA) | d(AFA) D(AFA) c(AFA) | c(GEG) B,(GEG) B(GEG) | B(GDG) G,(GDG) B(GDG) |
+A(FDF) A,(FDF) A(FDF) | A(=FDF) A,(FDF) A(FDF) | B(=FDF) ^G,(FDF) B(FDF) | B(=FDF) ^G,(FDF) B(FDF) |
+A(^FDF) A,(FDF) d(FDF) | c(GEG) A,(GEG) e(GE)c | d(faf) d(AFA) G(ECA,) | D4 z4 z4 |]
+```
+
+## 版权说明
+
+本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

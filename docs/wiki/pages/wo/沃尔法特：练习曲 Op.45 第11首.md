@@ -1,0 +1,66 @@
+---
+id: 沃尔法特：练习曲 Op.45 第11首
+type: chapter
+label: 沃尔法特：练习曲 Op.45 第11首
+aliases:
+- Etude Op. 45 No. 11 (Moderato)
+tags:
+- chapter
+- work
+- abc
+description: 沃尔法特：练习曲 Op.45 第11首（Etude Op. 45 No. 11 (Moderato)）— F. Wohlfahrt；ABC
+  谱与版本信息
+chapter: 18
+vol_seq: 2
+vol_id: '2'
+vol_title: 练习曲与教程
+order: 31
+work_id: wohlfahrt-45-11
+en_name: Etude Op. 45 No. 11 (Moderato)
+composer: F. Wohlfahrt
+opus: ''
+key: Eb
+meter: 2/4
+rhythm: ''
+source: G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+transcriber: ''
+license: 公有领域（Public Domain）
+format: ABC
+abc: data/abc/wohlfahrt-45-11.abc
+---
+
+# 沃尔法特：练习曲 Op.45 第11首
+
+英文名：Etude Op. 45 No. 11 (Moderato)；作曲家：F. Wohlfahrt；调性：Eb；拍号：2/4。
+
+## 版本与来源
+
+- 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+- 许可证：公有领域（Public Domain）
+- 原始 ABC 文件：`corpus/raw/wohlfahrt-45-11.abc`
+
+## 乐谱（ABC）
+
+```abc
+% en: Wohlfahrt: Etude Op. 45 No. 11
+% zh: 沃尔法特：练习曲 Op.45 第11首
+X:1
+T:Etude Op. 45 No. 11 (Moderato)
+C:F. Wohlfahrt
+S:G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+M:2/4
+L:1/16
+Q:1/4=66
+K:Eb
+(3EDC (3B,A,G, (3A,B,C (3DEF | (3GFE (3DEF (3GFG (3AGA | (3BGE (3GBe (3cAE (3Ace |
+(3BGE (3GBe (3gba (3gfe | (3dfe (3dcB (3=AcB (3AGF | (3EGF (3EDC (3DFE (3DCB, |
+(3AcB (3AGF (3GBA (3GFE | (3DGF (3EDC (3B,DF (3AGF | (3EDC (3B,A,G, (3A,B,C (3DEF |
+(3GFE (3DEF (3GFG (3AGA | (3BGE (3GBe (3cAE (3Ace | (3BGE (3GBe (3gba (3gfe |
+(3dfe (3dcB (3gba (3gfe | (3dfe (3dcB (3gba (3gfe | (3cfa (3gfe (3dcB (3AGF |
+(3EGB (3egb (3afd (3BAF | (3EGB (3egb (3afd (3BAF | (3EFG (3B,CD (3EFG (3B,CD |
+(3EGB (3eBG E2 z2 |]
+```
+
+## 版权说明
+
+本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

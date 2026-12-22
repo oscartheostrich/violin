@@ -38,7 +38,7 @@ export const SKIP_TYPES = new Set(['chapter', 'list', 'meta', 'overview']);
 
 // Page ids for the home page's preface and appendix areas. Fill in as needed;
 // an empty list means the area is not rendered.
-export const PREFACE_IDS = [];
+export const PREFACE_IDS = ['_TOC_'];
 export const APPENDIX_IDS = [];
 
 // Pages to push to the home page (a display intent, not a quality claim).
