@@ -985,6 +985,14 @@
       "vol_id": "3",
       "vol_seq": 3
     },
+    "_TOC_": {
+      "id": "_TOC_",
+      "type": "overview",
+      "label": "Book Contents",
+      "aliases": [],
+      "tags": [],
+      "path": "to/_TOC_.md"
+    },
     "桶后吻姑娘": {
       "id": "桶后吻姑娘",
       "type": "chapter",
@@ -1783,6 +1791,8 @@
     "The Mason's Apron": "石匠的围裙",
     "舒尔茨：来吧，孩子们": "舒尔茨：来吧，孩子们",
     "O Come, Little Children (Ihr Kinderlein, kommet)": "舒尔茨：来吧，孩子们",
+    "_TOC_": "_TOC_",
+    "Book Contents": "_TOC_",
     "桶后吻姑娘": "桶后吻姑娘",
     "Kiss the Maid Behind the Barrel": "桶后吻姑娘",
     "托宾的最爱": "托宾的最爱",
@@ -1868,12 +1878,12 @@
     "装饰大厅": "装饰大厅",
     "Deck the Hall": "装饰大厅"
   },
-  "page_count": 104,
-  "generated": "2026-12-22T11:12:47Z",
+  "page_count": 105,
+  "generated": "2026-12-22T11:13:04Z",
   "provenance": {
     "sources": [
       "docs/wiki/pages/**/*.md"
     ],
-    "source_generated": "2026-12-22T11:12:47Z"
+    "source_generated": "2026-12-22T11:13:01Z"
   }
 }

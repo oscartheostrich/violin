@@ -1,20 +1,25 @@
 {
   "metric_version": 2,
-  "K": 0,
-  "k_basis": "quality_score",
-  "page_score_k": null,
+  "K": 10.3,
+  "k_basis": "page_score",
+  "page_score_k": 50.0,
   "covered_pn": null,
   "corpus_pn": null,
-  "page_count": 104,
-  "total_bytes": 218549,
+  "page_count": 105,
+  "total_bytes": 227392,
   "link_hit_rate": 1.0,
-  "top10_pages": [],
-  "generated": "2026-12-22T11:12:08Z",
+  "top10_pages": [
+    {
+      "pid": "_TOC_",
+      "k": 10.3
+    }
+  ],
+  "generated": "2026-12-22T11:13:04Z",
   "provenance": {
     "sources": [
       "pages.json",
       "docs/wiki/pages/**/*.md"
     ],
-    "source_generated": "2026-12-22T11:11:14Z"
+    "source_generated": "2026-12-22T11:13:04Z"
   }
 }
