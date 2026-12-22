@@ -1,13 +1,13 @@
 {
   "metric_version": 2,
-  "K": 14.4,
+  "K": 44.3,
   "k_basis": "page_score",
   "page_score_k": 50.0,
-  "covered_pn": 4,
+  "covered_pn": 28,
   "corpus_pn": 431,
-  "page_count": 106,
-  "total_bytes": 234798,
-  "link_hit_rate": 1.0,
+  "page_count": 155,
+  "total_bytes": 297105,
+  "link_hit_rate": 0.9645,
   "top10_pages": [
     {
       "pid": "_TOC_",
@@ -16,14 +16,46 @@
     {
       "pid": "帕格尼尼第24首随想曲",
       "k": 4.1
+    },
+    {
+      "pid": "古典小提琴作曲家索引",
+      "k": 2.7
+    },
+    {
+      "pid": "a大调小提琴奏鸣曲弗兰克",
+      "k": 2.1
+    },
+    {
+      "pid": "沉思泰伊斯",
+      "k": 2.1
+    },
+    {
+      "pid": "d大调卡农帕赫贝尔",
+      "k": 2.1
+    },
+    {
+      "pid": "第三无伴奏小提琴组曲",
+      "k": 2.1
+    },
+    {
+      "pid": "f大调第二浪漫曲",
+      "k": 2.1
+    },
+    {
+      "pid": "费奥里洛第14首练习曲",
+      "k": 2.1
+    },
+    {
+      "pid": "四季冬rv297",
+      "k": 2.1
     }
   ],
-  "generated": "2026-12-22T11:17:08Z",
+  "generated": "2026-12-22T11:20:39Z",
   "provenance": {
     "sources": [
       "pages.json",
       "docs/wiki/pages/**/*.md"
     ],
-    "source_generated": "2026-12-22T11:16:41Z"
+    "source_generated": "2026-12-22T11:20:37Z"
   }
 }

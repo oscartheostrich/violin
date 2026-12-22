@@ -1,6 +1,18 @@
 {
   "_schema_version": 3,
   "pages": {
+    "a大调小提琴奏鸣曲弗兰克": {
+      "id": "a大调小提琴奏鸣曲弗兰克",
+      "type": "work",
+      "label": "A大调小提琴奏鸣曲（弗兰克）",
+      "aliases": [],
+      "tags": [
+        "作品",
+        "小提琴奏鸣曲",
+        "小提琴"
+      ],
+      "path": "a0/a大调小提琴奏鸣曲弗兰克.md"
+    },
     "about": {
       "id": "about",
       "type": "meta",
@@ -40,6 +52,21 @@
       "path": "ak/阿肯色旅人.md",
       "vol_id": "4",
       "vol_seq": 4
+    },
+    "巴赫": {
+      "id": "巴赫",
+      "type": "composer",
+      "label": "巴赫",
+      "aliases": [
+        "J. S. Bach",
+        "Bach",
+        "约翰·塞巴斯蒂安·巴赫"
+      ],
+      "tags": [
+        "作曲家",
+        "巴洛克"
+      ],
+      "path": "ba/巴赫.md"
     },
     "巴赫·古诺《圣母颂》（小提琴）": {
       "id": "巴赫·古诺《圣母颂》（小提琴）",
@@ -105,6 +132,20 @@
       "vol_id": "3",
       "vol_seq": 3
     },
+    "贝多芬": {
+      "id": "贝多芬",
+      "type": "composer",
+      "label": "贝多芬",
+      "aliases": [
+        "L. van Beethoven",
+        "Beethoven"
+      ],
+      "tags": [
+        "作曲家",
+        "古典/浪漫"
+      ],
+      "path": "be/贝多芬.md"
+    },
     "贝多芬：F大调第二浪漫曲 Op. 50": {
       "id": "贝多芬：F大调第二浪漫曲 Op. 50",
       "type": "chapter",
@@ -120,6 +161,20 @@
       "path": "be/贝多芬：F大调第二浪漫曲 Op. 50.md",
       "vol_id": "1",
       "vol_seq": 1
+    },
+    "勃拉姆斯": {
+      "id": "勃拉姆斯",
+      "type": "composer",
+      "label": "勃拉姆斯",
+      "aliases": [
+        "J. Brahms",
+        "Brahms"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "bo/勃拉姆斯.md"
     },
     "勃拉姆斯：摇篮曲": {
       "id": "勃拉姆斯：摇篮曲",
@@ -169,6 +224,96 @@
       "vol_id": "4",
       "vol_seq": 4
     },
+    "柴可夫斯基": {
+      "id": "柴可夫斯基",
+      "type": "composer",
+      "label": "柴可夫斯基",
+      "aliases": [
+        "P. I. Tchaikovsky",
+        "Tchaikovsky"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "ch/柴可夫斯基.md"
+    },
+    "沉思泰伊斯": {
+      "id": "沉思泰伊斯",
+      "type": "work",
+      "label": "沉思（选自《泰伊斯》）",
+      "aliases": [],
+      "tags": [
+        "作品",
+        "歌剧间奏曲小提琴改编曲",
+        "小提琴"
+      ],
+      "path": "ch/沉思泰伊斯.md"
+    },
+    "d大调卡农帕赫贝尔": {
+      "id": "d大调卡农帕赫贝尔",
+      "type": "work",
+      "label": "D大调卡农（帕赫贝尔）",
+      "aliases": [],
+      "tags": [
+        "作品",
+        "室内乐卡农",
+        "小提琴"
+      ],
+      "path": "d0/d大调卡农帕赫贝尔.md"
+    },
+    "德沃夏克": {
+      "id": "德沃夏克",
+      "type": "composer",
+      "label": "德沃夏克",
+      "aliases": [
+        "A. Dvořák",
+        "Dvorak"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "de/德沃夏克.md"
+    },
+    "第三无伴奏小提琴组曲": {
+      "id": "第三无伴奏小提琴组曲",
+      "type": "work",
+      "label": "E大调第三无伴奏小提琴组曲 BWV 1006",
+      "aliases": [],
+      "tags": [
+        "作品",
+        "无伴奏组曲",
+        "小提琴"
+      ],
+      "path": "di/第三无伴奏小提琴组曲.md"
+    },
+    "东特": {
+      "id": "东特",
+      "type": "composer",
+      "label": "东特",
+      "aliases": [
+        "J. Dont",
+        "Dont"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "do/东特.md"
+    },
+    "东特op37预备练习": {
+      "id": "东特op37预备练习",
+      "type": "collection",
+      "label": "东特 Op. 37 预备练习",
+      "aliases": [],
+      "tags": [
+        "曲集",
+        "练习曲",
+        "小提琴"
+      ],
+      "path": "do/东特op37预备练习.md"
+    },
     "杜朗角笛舞": {
       "id": "杜朗角笛舞",
       "type": "chapter",
@@ -217,6 +362,18 @@
       "vol_id": "4",
       "vol_seq": 4
     },
+    "f大调第二浪漫曲": {
+      "id": "f大调第二浪漫曲",
+      "type": "work",
+      "label": "F大调第二小提琴浪漫曲 Op. 50",
+      "aliases": [],
+      "tags": [
+        "作品",
+        "小提琴与管弦乐浪漫曲",
+        "小提琴"
+      ],
+      "path": "f0/f大调第二浪漫曲.md"
+    },
     "丰收归来": {
       "id": "丰收归来",
       "type": "chapter",
@@ -232,6 +389,44 @@
       "path": "fe/丰收归来.md",
       "vol_id": "4",
       "vol_seq": 4
+    },
+    "费奥里洛": {
+      "id": "费奥里洛",
+      "type": "composer",
+      "label": "费奥里洛",
+      "aliases": [
+        "F. Fiorillo",
+        "Fiorillo"
+      ],
+      "tags": [
+        "作曲家",
+        "古典"
+      ],
+      "path": "fe/费奥里洛.md"
+    },
+    "费奥里洛36首练习曲": {
+      "id": "费奥里洛36首练习曲",
+      "type": "collection",
+      "label": "费奥里洛 36 首练习曲",
+      "aliases": [],
+      "tags": [
+        "曲集",
+        "练习曲",
+        "小提琴"
+      ],
+      "path": "fe/费奥里洛36首练习曲.md"
+    },
+    "费奥里洛第14首练习曲": {
+      "id": "费奥里洛第14首练习曲",
+      "type": "work",
+      "label": "费奥里洛练习曲第14首",
+      "aliases": [],
+      "tags": [
+        "作品",
+        "练习曲",
+        "小提琴"
+      ],
+      "path": "fe/费奥里洛第14首练习曲.md"
     },
     "费奥里洛：练习曲第14首": {
       "id": "费奥里洛：练习曲第14首",
@@ -265,6 +460,20 @@
       "vol_id": "4",
       "vol_seq": 4
     },
+    "弗兰克": {
+      "id": "弗兰克",
+      "type": "composer",
+      "label": "弗兰克",
+      "aliases": [
+        "C. Franck",
+        "Franck"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "fu/弗兰克.md"
+    },
     "弗兰克：A大调小提琴奏鸣曲 第一乐章": {
       "id": "弗兰克：A大调小提琴奏鸣曲 第一乐章",
       "type": "chapter",
@@ -297,6 +506,57 @@
       "vol_id": "3",
       "vol_seq": 3
     },
+    "g弦上的咏叹调": {
+      "id": "g弦上的咏叹调",
+      "type": "work",
+      "label": "G弦上的咏叹调（威廉密改编）",
+      "aliases": [],
+      "tags": [
+        "作品",
+        "小提琴与钢琴改编曲",
+        "小提琴"
+      ],
+      "path": "g0/g弦上的咏叹调.md"
+    },
+    "古典小提琴作曲家索引": {
+      "id": "古典小提琴作曲家索引",
+      "type": "list",
+      "label": "古典小提琴作曲家索引",
+      "aliases": [],
+      "tags": [
+        "列表",
+        "目录"
+      ],
+      "path": "gu/古典小提琴作曲家索引.md"
+    },
+    "古诺": {
+      "id": "古诺",
+      "type": "composer",
+      "label": "古诺",
+      "aliases": [
+        "Ch. Gounod",
+        "Gounod"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "gu/古诺.md"
+    },
+    "亨德尔": {
+      "id": "亨德尔",
+      "type": "composer",
+      "label": "亨德尔",
+      "aliases": [
+        "G. F. Handel",
+        "Handel"
+      ],
+      "tags": [
+        "作曲家",
+        "巴洛克"
+      ],
+      "path": "he/亨德尔.md"
+    },
     "红发姑娘": {
       "id": "红发姑娘",
       "type": "chapter",
@@ -328,6 +588,32 @@
       "path": "ji/加里欧文.md",
       "vol_id": "4",
       "vol_seq": 4
+    },
+    "开塞": {
+      "id": "开塞",
+      "type": "composer",
+      "label": "开塞",
+      "aliases": [
+        "H. E. Kayser",
+        "Kayser"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "ka/开塞.md"
+    },
+    "开塞op20练习曲集": {
+      "id": "开塞op20练习曲集",
+      "type": "collection",
+      "label": "开塞 Op. 20 练习曲集",
+      "aliases": [],
+      "tags": [
+        "曲集",
+        "练习曲",
+        "小提琴"
+      ],
+      "path": "ka/开塞op20练习曲集.md"
     },
     "开塞：练习曲 Op.20 第1首": {
       "id": "开塞：练习曲 Op.20 第1首",
@@ -409,6 +695,32 @@
       "vol_id": "2",
       "vol_seq": 2
     },
+    "克莱采尔": {
+      "id": "克莱采尔",
+      "type": "composer",
+      "label": "克莱采尔",
+      "aliases": [
+        "R. Kreutzer",
+        "Kreutzer"
+      ],
+      "tags": [
+        "作曲家",
+        "古典"
+      ],
+      "path": "ke/克莱采尔.md"
+    },
+    "克莱采尔42首练习曲": {
+      "id": "克莱采尔42首练习曲",
+      "type": "collection",
+      "label": "克莱采尔 42 首练习曲",
+      "aliases": [],
+      "tags": [
+        "曲集",
+        "练习曲",
+        "小提琴"
+      ],
+      "path": "ke/克莱采尔42首练习曲.md"
+    },
     "克莱采尔：练习曲第2首": {
       "id": "克莱采尔：练习曲第2首",
       "type": "chapter",
@@ -456,6 +768,20 @@
       "path": "ke/瞌睡的玛吉.md",
       "vol_id": "4",
       "vol_seq": 4
+    },
+    "科雷利": {
+      "id": "科雷利",
+      "type": "composer",
+      "label": "科雷利",
+      "aliases": [
+        "Arcangelo Corelli",
+        "Corelli"
+      ],
+      "tags": [
+        "作曲家",
+        "巴洛克"
+      ],
+      "path": "ke/科雷利.md"
     },
     "快去婚礼": {
       "id": "快去婚礼",
@@ -537,6 +863,32 @@
       "vol_id": "4",
       "vol_seq": 4
     },
+    "罗德": {
+      "id": "罗德",
+      "type": "composer",
+      "label": "罗德",
+      "aliases": [
+        "P. Rode",
+        "Rode"
+      ],
+      "tags": [
+        "作曲家",
+        "古典"
+      ],
+      "path": "lu/罗德.md"
+    },
+    "罗德24首随想曲": {
+      "id": "罗德24首随想曲",
+      "type": "collection",
+      "label": "罗德 24 首随想曲",
+      "aliases": [],
+      "tags": [
+        "曲集",
+        "练习曲",
+        "小提琴"
+      ],
+      "path": "lu/罗德24首随想曲.md"
+    },
     "绿袖子": {
       "id": "绿袖子",
       "type": "chapter",
@@ -584,6 +936,46 @@
       "path": "ma/芒斯特之星.md",
       "vol_id": "4",
       "vol_seq": 4
+    },
+    "马扎斯": {
+      "id": "马扎斯",
+      "type": "composer",
+      "label": "马扎斯",
+      "aliases": [
+        "J. F. Mazas",
+        "Mazas"
+      ],
+      "tags": [
+        "作曲家",
+        "古典/浪漫"
+      ],
+      "path": "ma/马扎斯.md"
+    },
+    "马扎斯op36练习曲集": {
+      "id": "马扎斯op36练习曲集",
+      "type": "collection",
+      "label": "马扎斯 Op. 36 练习曲集",
+      "aliases": [],
+      "tags": [
+        "曲集",
+        "练习曲",
+        "小提琴"
+      ],
+      "path": "ma/马扎斯op36练习曲集.md"
+    },
+    "马斯涅": {
+      "id": "马斯涅",
+      "type": "composer",
+      "label": "马斯涅",
+      "aliases": [
+        "J. Massenet",
+        "Massenet"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "ma/马斯涅.md"
     },
     "马斯涅《沉思》（选自歌剧《泰伊斯》）": {
       "id": "马斯涅《沉思》（选自歌剧《泰伊斯》）",
@@ -633,6 +1025,20 @@
       "vol_id": "4",
       "vol_seq": 4
     },
+    "门德尔松": {
+      "id": "门德尔松",
+      "type": "composer",
+      "label": "门德尔松",
+      "aliases": [
+        "F. Mendelssohn",
+        "Mendelssohn"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "me/门德尔松.md"
+    },
     "门德尔松：听啊，天使高声唱": {
       "id": "门德尔松：听啊，天使高声唱",
       "type": "chapter",
@@ -664,6 +1070,20 @@
       "path": "mo/茉莉花.md",
       "vol_id": "3",
       "vol_seq": 3
+    },
+    "莫扎特": {
+      "id": "莫扎特",
+      "type": "composer",
+      "label": "莫扎特",
+      "aliases": [
+        "W. A. Mozart",
+        "Mozart"
+      ],
+      "tags": [
+        "作曲家",
+        "古典"
+      ],
+      "path": "mo/莫扎特.md"
     },
     "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）": {
       "id": "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）",
@@ -729,6 +1149,20 @@
       "vol_id": "4",
       "vol_seq": 4
     },
+    "帕格尼尼": {
+      "id": "帕格尼尼",
+      "type": "composer",
+      "label": "帕格尼尼",
+      "aliases": [
+        "N. Paganini",
+        "Paganini"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "pa/帕格尼尼.md"
+    },
     "帕格尼尼第24首随想曲": {
       "id": "帕格尼尼第24首随想曲",
       "type": "work",
@@ -759,6 +1193,20 @@
       "path": "pa/帕格尼尼：第24首随想曲.md",
       "vol_id": "1",
       "vol_seq": 1
+    },
+    "帕赫贝尔": {
+      "id": "帕赫贝尔",
+      "type": "composer",
+      "label": "帕赫贝尔",
+      "aliases": [
+        "J. Pachelbel",
+        "Pachelbel"
+      ],
+      "tags": [
+        "作曲家",
+        "巴洛克"
+      ],
+      "path": "pa/帕赫贝尔.md"
     },
     "帕赫贝尔《D大调卡农》（第一小提琴）": {
       "id": "帕赫贝尔《D大调卡农》（第一小提琴）",
@@ -888,6 +1336,20 @@
       "vol_id": "4",
       "vol_seq": 4
     },
+    "萨拉萨蒂": {
+      "id": "萨拉萨蒂",
+      "type": "composer",
+      "label": "萨拉萨蒂",
+      "aliases": [
+        "P. de Sarasate",
+        "Sarasate"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "sa/萨拉萨蒂.md"
+    },
     "圣帕特里克节": {
       "id": "圣帕特里克节",
       "type": "chapter",
@@ -904,6 +1366,20 @@
       "vol_id": "4",
       "vol_seq": 4
     },
+    "圣桑": {
+      "id": "圣桑",
+      "type": "composer",
+      "label": "圣桑",
+      "aliases": [
+        "C. Saint-Saëns",
+        "Saint-Saens"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "sh/圣桑.md"
+    },
     "圣桑《天鹅》（小提琴版）": {
       "id": "圣桑《天鹅》（小提琴版）",
       "type": "chapter",
@@ -919,6 +1395,18 @@
       "path": "sh/圣桑《天鹅》（小提琴版）.md",
       "vol_id": "1",
       "vol_seq": 1
+    },
+    "圣母颂巴赫古诺": {
+      "id": "圣母颂巴赫古诺",
+      "type": "work",
+      "label": "圣母颂（巴赫/古诺）",
+      "aliases": [],
+      "tags": [
+        "作品",
+        "小提琴与钢琴改编曲",
+        "小提琴"
+      ],
+      "path": "sh/圣母颂巴赫古诺.md"
     },
     "圣诞树（哦，枞树）": {
       "id": "圣诞树（哦，枞树）",
@@ -984,6 +1472,32 @@
       "vol_id": "4",
       "vol_seq": 4
     },
+    "舍夫契克": {
+      "id": "舍夫契克",
+      "type": "composer",
+      "label": "舍夫契克",
+      "aliases": [
+        "O. Ševčík",
+        "Sevcik"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫/现代"
+      ],
+      "path": "sh/舍夫契克.md"
+    },
+    "舍夫契克op1学校": {
+      "id": "舍夫契克op1学校",
+      "type": "collection",
+      "label": "舍夫契克 Op. 1 学校",
+      "aliases": [],
+      "tags": [
+        "曲集",
+        "练习曲",
+        "小提琴"
+      ],
+      "path": "sh/舍夫契克op1学校.md"
+    },
     "舒尔茨：来吧，孩子们": {
       "id": "舒尔茨：来吧，孩子们",
       "type": "chapter",
@@ -999,6 +1513,56 @@
       "path": "sh/舒尔茨：来吧，孩子们.md",
       "vol_id": "3",
       "vol_seq": 3
+    },
+    "四季冬rv297": {
+      "id": "四季冬rv297",
+      "type": "work",
+      "label": "四季·冬 RV 297",
+      "aliases": [],
+      "tags": [
+        "作品",
+        "小提琴协奏曲",
+        "小提琴"
+      ],
+      "path": "si/四季冬rv297.md"
+    },
+    "四季春rv269": {
+      "id": "四季春rv269",
+      "type": "work",
+      "label": "四季·春 RV 269",
+      "aliases": [],
+      "tags": [
+        "作品",
+        "小提琴协奏曲",
+        "小提琴"
+      ],
+      "path": "si/四季春rv269.md"
+    },
+    "塔蒂尼": {
+      "id": "塔蒂尼",
+      "type": "composer",
+      "label": "塔蒂尼",
+      "aliases": [
+        "Giuseppe Tartini",
+        "Tartini"
+      ],
+      "tags": [
+        "作曲家",
+        "巴洛克"
+      ],
+      "path": "ta/塔蒂尼.md"
+    },
+    "天鹅圣桑": {
+      "id": "天鹅圣桑",
+      "type": "work",
+      "label": "天鹅（圣桑）",
+      "aliases": [],
+      "tags": [
+        "作品",
+        "小提琴（或长笛）与钢琴改编曲",
+        "小提琴"
+      ],
+      "path": "ti/天鹅圣桑.md"
     },
     "_TOC_": {
       "id": "_TOC_",
@@ -1056,6 +1620,34 @@
       "vol_id": "3",
       "vol_seq": 3
     },
+    "维尼亚夫斯基": {
+      "id": "维尼亚夫斯基",
+      "type": "composer",
+      "label": "维尼亚夫斯基",
+      "aliases": [
+        "H. Wieniawski",
+        "Wieniawski"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "we/维尼亚夫斯基.md"
+    },
+    "维瓦尔第": {
+      "id": "维瓦尔第",
+      "type": "composer",
+      "label": "维瓦尔第",
+      "aliases": [
+        "A. Vivaldi",
+        "Vivaldi"
+      ],
+      "tags": [
+        "作曲家",
+        "巴洛克"
+      ],
+      "path": "we/维瓦尔第.md"
+    },
     "维瓦尔第：《冬》第二乐章 广板": {
       "id": "维瓦尔第：《冬》第二乐章 广板",
       "type": "chapter",
@@ -1087,6 +1679,32 @@
       "path": "we/维瓦尔第：《四季·春》第一乐章 快板.md",
       "vol_id": "1",
       "vol_seq": 1
+    },
+    "沃尔法特": {
+      "id": "沃尔法特",
+      "type": "composer",
+      "label": "沃尔法特",
+      "aliases": [
+        "F. Wohlfahrt",
+        "Wohlfahrt"
+      ],
+      "tags": [
+        "作曲家",
+        "浪漫"
+      ],
+      "path": "wo/沃尔法特.md"
+    },
+    "沃尔法特op45练习曲集": {
+      "id": "沃尔法特op45练习曲集",
+      "type": "collection",
+      "label": "沃尔法特 Op. 45 练习曲集",
+      "aliases": [],
+      "tags": [
+        "曲集",
+        "练习曲",
+        "小提琴"
+      ],
+      "path": "wo/沃尔法特op45练习曲集.md"
     },
     "沃尔法特：练习曲 Op.45 第10首": {
       "id": "沃尔法特：练习曲 Op.45 第10首",
@@ -1520,6 +2138,29 @@
       "vol_id": "2",
       "vol_seq": 2
     },
+    "小提琴练习曲与教程目录": {
+      "id": "小提琴练习曲与教程目录",
+      "type": "list",
+      "label": "小提琴练习曲与教程目录",
+      "aliases": [],
+      "tags": [
+        "列表",
+        "目录"
+      ],
+      "path": "xi/小提琴练习曲与教程目录.md"
+    },
+    "弦乐小夜曲k525": {
+      "id": "弦乐小夜曲k525",
+      "type": "work",
+      "label": "G大调弦乐小夜曲 K. 525",
+      "aliases": [],
+      "tags": [
+        "作品",
+        "弦乐小夜曲",
+        "小提琴"
+      ],
+      "path": "xi/弦乐小夜曲k525.md"
+    },
     "谢南多厄河": {
       "id": "谢南多厄河",
       "type": "chapter",
@@ -1682,12 +2323,18 @@
     }
   },
   "alias_index": {
+    "a大调小提琴奏鸣曲弗兰克": "a大调小提琴奏鸣曲弗兰克",
+    "A大调小提琴奏鸣曲（弗兰克）": "a大调小提琴奏鸣曲弗兰克",
     "about": "about",
     "关于本站": "about",
     "爱丁堡之花": "爱丁堡之花",
     "The Flowers of Edinburgh": "爱丁堡之花",
     "阿肯色旅人": "阿肯色旅人",
     "Arkansas Traveller": "阿肯色旅人",
+    "巴赫": "巴赫",
+    "J. S. Bach": "巴赫",
+    "Bach": "巴赫",
+    "约翰·塞巴斯蒂安·巴赫": "巴赫",
     "巴赫·古诺《圣母颂》（小提琴）": "巴赫·古诺《圣母颂》（小提琴）",
     "Ave Maria (Méditation sur le 1er Prélude de J. S. Bach), violin part": "巴赫·古诺《圣母颂》（小提琴）",
     "巴赫·威廉密《G弦上的咏叹调》": "巴赫·威廉密《G弦上的咏叹调》",
@@ -1696,34 +2343,83 @@
     "Gavotte en Rondeau (Partita No. 3 in E major, BWV 1006)": "巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特",
     "贝利：很久以前": "贝利：很久以前",
     "Long, Long Ago": "贝利：很久以前",
+    "贝多芬": "贝多芬",
+    "L. van Beethoven": "贝多芬",
+    "Beethoven": "贝多芬",
     "贝多芬：F大调第二浪漫曲 Op. 50": "贝多芬：F大调第二浪漫曲 Op. 50",
     "Romance No. 2 in F major, Op. 50 (solo violin)": "贝多芬：F大调第二浪漫曲 Op. 50",
+    "勃拉姆斯": "勃拉姆斯",
+    "J. Brahms": "勃拉姆斯",
+    "Brahms": "勃拉姆斯",
     "勃拉姆斯：摇篮曲": "勃拉姆斯：摇篮曲",
     "Cradle Song (Wiegenlied, Op. 49 No. 4)": "勃拉姆斯：摇篮曲",
     "布拉尼朝圣者": "布拉尼朝圣者",
     "The Blarney Pilgrim": "布拉尼朝圣者",
     "布拉尼的树林": "布拉尼的树林",
     "The Groves of Blarney": "布拉尼的树林",
+    "柴可夫斯基": "柴可夫斯基",
+    "P. I. Tchaikovsky": "柴可夫斯基",
+    "Tchaikovsky": "柴可夫斯基",
+    "沉思泰伊斯": "沉思泰伊斯",
+    "沉思（选自《泰伊斯》）": "沉思泰伊斯",
+    "d大调卡农帕赫贝尔": "d大调卡农帕赫贝尔",
+    "D大调卡农（帕赫贝尔）": "d大调卡农帕赫贝尔",
+    "德沃夏克": "德沃夏克",
+    "A. Dvořák": "德沃夏克",
+    "Dvorak": "德沃夏克",
+    "第三无伴奏小提琴组曲": "第三无伴奏小提琴组曲",
+    "E大调第三无伴奏小提琴组曲 BWV 1006": "第三无伴奏小提琴组曲",
+    "东特": "东特",
+    "J. Dont": "东特",
+    "Dont": "东特",
+    "东特op37预备练习": "东特op37预备练习",
+    "东特 Op. 37 预备练习": "东特op37预备练习",
     "杜朗角笛舞": "杜朗角笛舞",
     "Durang's Hornpipe": "杜朗角笛舞",
     "杜鹃窝": "杜鹃窝",
     "The Cuckoo's Nest": "杜鹃窝",
     "杜鹃角笛舞": "杜鹃角笛舞",
     "Cuckoo Hornpipe": "杜鹃角笛舞",
+    "f大调第二浪漫曲": "f大调第二浪漫曲",
+    "F大调第二小提琴浪漫曲 Op. 50": "f大调第二浪漫曲",
     "丰收归来": "丰收归来",
     "Harvest Home": "丰收归来",
+    "费奥里洛": "费奥里洛",
+    "F. Fiorillo": "费奥里洛",
+    "Fiorillo": "费奥里洛",
+    "费奥里洛36首练习曲": "费奥里洛36首练习曲",
+    "费奥里洛 36 首练习曲": "费奥里洛36首练习曲",
+    "费奥里洛第14首练习曲": "费奥里洛第14首练习曲",
+    "费奥里洛练习曲第14首": "费奥里洛第14首练习曲",
     "费奥里洛：练习曲第14首": "费奥里洛：练习曲第14首",
     "Etude No. 14 (36 Caprices, Op. 3)": "费奥里洛：练习曲第14首",
     "费希尔角笛舞": "费希尔角笛舞",
     "Fisher's Hornpipe": "费希尔角笛舞",
+    "弗兰克": "弗兰克",
+    "C. Franck": "弗兰克",
+    "Franck": "弗兰克",
     "弗兰克：A大调小提琴奏鸣曲 第一乐章": "弗兰克：A大调小提琴奏鸣曲 第一乐章",
     "Violin Sonata in A major, I. Allegretto ben moderato": "弗兰克：A大调小提琴奏鸣曲 第一乐章",
     "福斯特：哦，苏珊娜": "福斯特：哦，苏珊娜",
     "Oh! Susanna": "福斯特：哦，苏珊娜",
+    "g弦上的咏叹调": "g弦上的咏叹调",
+    "G弦上的咏叹调（威廉密改编）": "g弦上的咏叹调",
+    "古典小提琴作曲家索引": "古典小提琴作曲家索引",
+    "古诺": "古诺",
+    "Ch. Gounod": "古诺",
+    "Gounod": "古诺",
+    "亨德尔": "亨德尔",
+    "G. F. Handel": "亨德尔",
+    "Handel": "亨德尔",
     "红发姑娘": "红发姑娘",
     "The Red Haired Girl": "红发姑娘",
     "加里欧文": "加里欧文",
     "Garryowen": "加里欧文",
+    "开塞": "开塞",
+    "H. E. Kayser": "开塞",
+    "Kayser": "开塞",
+    "开塞op20练习曲集": "开塞op20练习曲集",
+    "开塞 Op. 20 练习曲集": "开塞op20练习曲集",
     "开塞：练习曲 Op.20 第1首": "开塞：练习曲 Op.20 第1首",
     "Etude Op. 20 No. 1 (Allegro moderato)": "开塞：练习曲 Op.20 第1首",
     "开塞：练习曲 Op.20 第2首": "开塞：练习曲 Op.20 第2首",
@@ -1734,12 +2430,20 @@
     "Etude Op. 20 No. 6 (Allegro molto)": "开塞：练习曲 Op.20 第6首",
     "开塞：练习曲 Op.20 第7首": "开塞：练习曲 Op.20 第7首",
     "Etude Op. 20 No. 7 (Allegro moderato)": "开塞：练习曲 Op.20 第7首",
+    "克莱采尔": "克莱采尔",
+    "R. Kreutzer": "克莱采尔",
+    "Kreutzer": "克莱采尔",
+    "克莱采尔42首练习曲": "克莱采尔42首练习曲",
+    "克莱采尔 42 首练习曲": "克莱采尔42首练习曲",
     "克莱采尔：练习曲第2首": "克莱采尔：练习曲第2首",
     "Etude No. 2 (Allegro moderato)": "克莱采尔：练习曲第2首",
     "克莱采尔：练习曲第8首": "克莱采尔：练习曲第8首",
     "Etude No. 8 (Allegro non troppo)": "克莱采尔：练习曲第8首",
     "瞌睡的玛吉": "瞌睡的玛吉",
     "Drowsy Maggie": "瞌睡的玛吉",
+    "科雷利": "科雷利",
+    "Arcangelo Corelli": "科雷利",
+    "Corelli": "科雷利",
     "快去婚礼": "快去婚礼",
     "Haste to the Wedding": "快去婚礼",
     "蓝山的小伙子": "蓝山的小伙子",
@@ -1750,22 +2454,41 @@
     "Jingle Bells": "铃儿响叮当",
     "伦敦德里角笛舞": "伦敦德里角笛舞",
     "The Londonderry Hornpipe": "伦敦德里角笛舞",
+    "罗德": "罗德",
+    "P. Rode": "罗德",
+    "Rode": "罗德",
+    "罗德24首随想曲": "罗德24首随想曲",
+    "罗德 24 首随想曲": "罗德24首随想曲",
     "绿袖子": "绿袖子",
     "Greensleeves": "绿袖子",
     "曼尼马斯克": "曼尼马斯克",
     "Money Musk": "曼尼马斯克",
     "芒斯特之星": "芒斯特之星",
     "The Star of Munster": "芒斯特之星",
+    "马扎斯": "马扎斯",
+    "J. F. Mazas": "马扎斯",
+    "Mazas": "马扎斯",
+    "马扎斯op36练习曲集": "马扎斯op36练习曲集",
+    "马扎斯 Op. 36 练习曲集": "马扎斯op36练习曲集",
+    "马斯涅": "马斯涅",
+    "J. Massenet": "马斯涅",
+    "Massenet": "马斯涅",
     "马斯涅《沉思》（选自歌剧《泰伊斯》）": "马斯涅《沉思》（选自歌剧《泰伊斯》）",
     "Méditation (Thaïs), transcription for violin and piano by M. P. Marsick": "马斯涅《沉思》（选自歌剧《泰伊斯》）",
     "马洛的浪子": "马洛的浪子",
     "The Rakes of Mallow": "马洛的浪子",
     "麦克劳德小姐里尔舞": "麦克劳德小姐里尔舞",
     "Miss McLeod's Reel": "麦克劳德小姐里尔舞",
+    "门德尔松": "门德尔松",
+    "F. Mendelssohn": "门德尔松",
+    "Mendelssohn": "门德尔松",
     "门德尔松：听啊，天使高声唱": "门德尔松：听啊，天使高声唱",
     "Hark! The Herald Angels Sing": "门德尔松：听啊，天使高声唱",
     "茉莉花": "茉莉花",
     "Moo-lee-wha (Jasmine Flower)": "茉莉花",
+    "莫扎特": "莫扎特",
+    "W. A. Mozart": "莫扎特",
+    "Mozart": "莫扎特",
     "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）": "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）",
     "Eine kleine Nachtmusik K. 525, I. Allegro (Violin I)": "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）",
     "莫赫悬崖": "莫赫悬崖",
@@ -1774,11 +2497,17 @@
     "Devil's Dream": "魔鬼之梦",
     "拿破仑撤退": "拿破仑撤退",
     "Bonaparte's Retreat": "拿破仑撤退",
+    "帕格尼尼": "帕格尼尼",
+    "N. Paganini": "帕格尼尼",
+    "Paganini": "帕格尼尼",
     "帕格尼尼第24首随想曲": "帕格尼尼第24首随想曲",
     "Caprice No. 24": "帕格尼尼第24首随想曲",
     "第24首随想曲": "帕格尼尼第24首随想曲",
     "帕格尼尼：第24首随想曲": "帕格尼尼：第24首随想曲",
     "Caprice No. 24 (Theme, 11 variations and Finale)": "帕格尼尼：第24首随想曲",
+    "帕赫贝尔": "帕赫贝尔",
+    "J. Pachelbel": "帕赫贝尔",
+    "Pachelbel": "帕赫贝尔",
     "帕赫贝尔《D大调卡农》（第一小提琴）": "帕赫贝尔《D大调卡农》（第一小提琴）",
     "Canon in D (Canon per 3 violini e basso), Violin I": "帕赫贝尔《D大调卡农》（第一小提琴）",
     "佩戴绿色": "佩戴绿色",
@@ -1795,10 +2524,18 @@
     "Lightly Row": "轻轻划",
     "去加州": "去加州",
     "Off to California": "去加州",
+    "萨拉萨蒂": "萨拉萨蒂",
+    "P. de Sarasate": "萨拉萨蒂",
+    "Sarasate": "萨拉萨蒂",
     "圣帕特里克节": "圣帕特里克节",
     "St. Patrick's Day": "圣帕特里克节",
+    "圣桑": "圣桑",
+    "C. Saint-Saëns": "圣桑",
+    "Saint-Saens": "圣桑",
     "圣桑《天鹅》（小提琴版）": "圣桑《天鹅》（小提琴版）",
     "Le Cygne (Le Carnaval des animaux, No. 13), transcription pour violon ou flûte": "圣桑《天鹅》（小提琴版）",
+    "圣母颂巴赫古诺": "圣母颂巴赫古诺",
+    "圣母颂（巴赫/古诺）": "圣母颂巴赫古诺",
     "圣诞树（哦，枞树）": "圣诞树（哦，枞树）",
     "O Tannenbaum (O Faithful Pine)": "圣诞树（哦，枞树）",
     "士兵的欢乐": "士兵的欢乐",
@@ -1807,8 +2544,22 @@
     "Sailor's Hornpipe": "水手角笛舞",
     "石匠的围裙": "石匠的围裙",
     "The Mason's Apron": "石匠的围裙",
+    "舍夫契克": "舍夫契克",
+    "O. Ševčík": "舍夫契克",
+    "Sevcik": "舍夫契克",
+    "舍夫契克op1学校": "舍夫契克op1学校",
+    "舍夫契克 Op. 1 学校": "舍夫契克op1学校",
     "舒尔茨：来吧，孩子们": "舒尔茨：来吧，孩子们",
     "O Come, Little Children (Ihr Kinderlein, kommet)": "舒尔茨：来吧，孩子们",
+    "四季冬rv297": "四季冬rv297",
+    "四季·冬 RV 297": "四季冬rv297",
+    "四季春rv269": "四季春rv269",
+    "四季·春 RV 269": "四季春rv269",
+    "塔蒂尼": "塔蒂尼",
+    "Giuseppe Tartini": "塔蒂尼",
+    "Tartini": "塔蒂尼",
+    "天鹅圣桑": "天鹅圣桑",
+    "天鹅（圣桑）": "天鹅圣桑",
     "_TOC_": "_TOC_",
     "Book Contents": "_TOC_",
     "桶后吻姑娘": "桶后吻姑娘",
@@ -1817,10 +2568,21 @@
     "Tobin's Favorite": "托宾的最爱",
     "王老先生有块地": "王老先生有块地",
     "Old MacDonald (MacDonald's Farm)": "王老先生有块地",
+    "维尼亚夫斯基": "维尼亚夫斯基",
+    "H. Wieniawski": "维尼亚夫斯基",
+    "Wieniawski": "维尼亚夫斯基",
+    "维瓦尔第": "维瓦尔第",
+    "A. Vivaldi": "维瓦尔第",
+    "Vivaldi": "维瓦尔第",
     "维瓦尔第：《冬》第二乐章 广板": "维瓦尔第：《冬》第二乐章 广板",
     "Winter (L'inverno), II. Largo": "维瓦尔第：《冬》第二乐章 广板",
     "维瓦尔第：《四季·春》第一乐章 快板": "维瓦尔第：《四季·春》第一乐章 快板",
     "Spring (La primavera) RV 269, I. Allegro (Violino principale)": "维瓦尔第：《四季·春》第一乐章 快板",
+    "沃尔法特": "沃尔法特",
+    "F. Wohlfahrt": "沃尔法特",
+    "Wohlfahrt": "沃尔法特",
+    "沃尔法特op45练习曲集": "沃尔法特op45练习曲集",
+    "沃尔法特 Op. 45 练习曲集": "沃尔法特op45练习曲集",
     "沃尔法特：练习曲 Op.45 第10首": "沃尔法特：练习曲 Op.45 第10首",
     "Etude Op. 45 No. 10 (Moderato)": "沃尔法特：练习曲 Op.45 第10首",
     "沃尔法特：练习曲 Op.45 第11首": "沃尔法特：练习曲 Op.45 第11首",
@@ -1875,6 +2637,9 @@
     "Etude Op. 45 No. 8 (Largo)": "沃尔法特：练习曲 Op.45 第8首",
     "沃尔法特：练习曲 Op.45 第9首": "沃尔法特：练习曲 Op.45 第9首",
     "Etude Op. 45 No. 9 (Allegretto)": "沃尔法特：练习曲 Op.45 第9首",
+    "小提琴练习曲与教程目录": "小提琴练习曲与教程目录",
+    "弦乐小夜曲k525": "弦乐小夜曲k525",
+    "G大调弦乐小夜曲 K. 525": "弦乐小夜曲k525",
     "谢南多厄河": "谢南多厄河",
     "Shenandoah": "谢南多厄河",
     "扬基歌": "扬基歌",
@@ -1896,12 +2661,12 @@
     "装饰大厅": "装饰大厅",
     "Deck the Hall": "装饰大厅"
   },
-  "page_count": 106,
-  "generated": "2026-12-22T11:16:41Z",
+  "page_count": 155,
+  "generated": "2026-12-22T11:20:37Z",
   "provenance": {
     "sources": [
       "docs/wiki/pages/**/*.md"
     ],
-    "source_generated": "2026-12-22T11:16:41Z"
+    "source_generated": "2026-12-22T11:20:35Z"
   }
 }
