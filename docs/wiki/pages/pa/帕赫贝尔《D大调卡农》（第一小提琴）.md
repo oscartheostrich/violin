@@ -31,19 +31,20 @@ abc: data/abc/pachelbel-canon.abc
 pn_prefix: "1-009"
 ---
 
+
 # 帕赫贝尔《D大调卡农》（第一小提琴）
 
-英文名：Canon in D (Canon per 3 violini e basso), Violin I；作曲家：J. Pachelbel；调性：D；拍号：4/4。
+[1-009-001] 英文名：Canon in D (Canon per 3 violini e basso), Violin I；作曲家：J. Pachelbel；调性：D；拍号：4/4。
 
 ## 版本与来源
 
-- 来源版本：Mutopia #2047 (from IMSLP, CC BY 4.0); checked against the 18th-c. Berlin manuscript (IMSLP #346264) and M. Seiffert, Organum III/24 (IMSLP #44549)
+- [1-009-002] 来源版本：Mutopia #2047 (from IMSLP, CC BY 4.0); checked against the 18th-c. Berlin manuscript (IMSLP #346264) and M. Seiffert, Organum III/24 (IMSLP #44549)
 - 许可证：CC BY 4.0（Mutopia 编码，署名；乐谱本身公有领域）
 - 原始 ABC 文件：`corpus/raw/pachelbel-canon.abc`
 
 ## 乐谱（ABC）
 
-```abc
+```abc pn=1-009-C001
 % en: Pachelbel: Canon in D (violin 1)
 % zh: 帕赫贝尔《D大调卡农》（第一小提琴）
 X:1
@@ -72,4 +73,4 @@ G2 g2 f2 F2 E2 B2 E2 e2 | f2 F2 E2 e2 d2 D2 C2 c2 | B2 b2 a2 A2 G3 e A2 A2 | A4 
 
 ## 版权说明
 
-本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+[1-009-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

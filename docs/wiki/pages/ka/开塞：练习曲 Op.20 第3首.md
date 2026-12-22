@@ -30,19 +30,20 @@ abc: data/abc/kayser-20-03.abc
 pn_prefix: "2-003"
 ---
 
+
 # 开塞：练习曲 Op.20 第3首
 
-英文名：Etude Op. 20 No. 3 (Allegretto)；作曲家：H. E. Kayser；调性：F；拍号：2/4。
+[2-003-001] 英文名：Etude Op. 20 No. 3 (Allegretto)；作曲家：H. E. Kayser；调性：F；拍号：2/4。
 
 ## 版本与来源
 
-- 来源版本：G. Schirmer, New York, 1915 (ed. L. Svecenski), Book I, p. 3; archive.org imslp-violin-studies-op20-kayser-heinrich-ernst (IMSLP PMLP73098)
+- [2-003-002] 来源版本：G. Schirmer, New York, 1915 (ed. L. Svecenski), Book I, p. 3; archive.org imslp-violin-studies-op20-kayser-heinrich-ernst (IMSLP PMLP73098)
 - 许可证：公有领域（Public Domain）
 - 原始 ABC 文件：`corpus/raw/kayser-20-03.abc`
 
 ## 乐谱（ABC）
 
-```abc
+```abc pn=2-003-C001
 % en: Kayser: Etude Op. 20 No. 3
 % zh: 开塞：练习曲 Op.20 第3首
 X:1
@@ -69,4 +70,4 @@ F2_EC D2B,G, | C2AF =E2DE | F2GB A2eg | f2gb a2eg | f2[A,F]2 [A,F]2[A,F]2 | [A,F
 
 ## 版权说明
 
-本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+[2-003-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

@@ -30,19 +30,20 @@ abc: data/abc/franck-sonata-1.abc
 pn_prefix: "1-005"
 ---
 
+
 # 弗兰克：A大调小提琴奏鸣曲 第一乐章
 
-英文名：Violin Sonata in A major, I. Allegretto ben moderato；作曲家：C. Franck；调性：A；拍号：9/8。
+[1-005-001] 英文名：Violin Sonata in A major, I. Allegretto ben moderato；作曲家：C. Franck；调性：A；拍号：9/8。
 
 ## 版本与来源
 
-- 来源版本：见来源笔记（corpus/raw/notes/）
+- [1-005-002] 来源版本：见来源笔记（corpus/raw/notes/）
 - 许可证：公有领域（Public Domain）
 - 原始 ABC 文件：`corpus/raw/franck-sonata-1.abc`
 
 ## 乐谱（ABC）
 
-```abc
+```abc pn=1-005-C001
 % en: Franck: Violin Sonata in A major, I
 % zh: 弗兰克：A大调小提琴奏鸣曲 第一乐章
 X:1
@@ -98,4 +99,4 @@ Z | Z | z2 z z2 =f (a2 f) | (=f2 d') (c'3- c'2 b) | (b3 a3) z2 z |]
 
 ## 版权说明
 
-本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+[1-005-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

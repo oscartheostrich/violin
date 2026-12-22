@@ -6,7 +6,7 @@
   "covered_pn": null,
   "corpus_pn": null,
   "page_count": 105,
-  "total_bytes": 227392,
+  "total_bytes": 232873,
   "link_hit_rate": 1.0,
   "top10_pages": [
     {
@@ -14,12 +14,12 @@
       "k": 10.3
     }
   ],
-  "generated": "2026-12-22T11:13:04Z",
+  "generated": "2026-12-22T11:13:52Z",
   "provenance": {
     "sources": [
       "pages.json",
       "docs/wiki/pages/**/*.md"
     ],
-    "source_generated": "2026-12-22T11:13:04Z"
+    "source_generated": "2026-12-22T11:13:51Z"
   }
 }

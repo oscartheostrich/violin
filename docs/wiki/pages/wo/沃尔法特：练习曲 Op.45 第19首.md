@@ -30,19 +30,20 @@ abc: data/abc/wohlfahrt-45-19.abc
 pn_prefix: "2-026"
 ---
 
+
 # 沃尔法特：练习曲 Op.45 第19首
 
-英文名：Etude Op. 45 No. 19 (Moderato)；作曲家：F. Wohlfahrt；调性：Cm；拍号：C。
+[2-026-001] 英文名：Etude Op. 45 No. 19 (Moderato)；作曲家：F. Wohlfahrt；调性：Cm；拍号：C。
 
 ## 版本与来源
 
-- 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+- [2-026-002] 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
 - 许可证：公有领域（Public Domain）
 - 原始 ABC 文件：`corpus/raw/wohlfahrt-45-19.abc`
 
 ## 乐谱（ABC）
 
-```abc
+```abc pn=2-026-C001
 % en: Wohlfahrt: Etude Op. 45 No. 19
 % zh: 沃尔法特：练习曲 Op.45 第19首
 X:1
@@ -65,4 +66,4 @@ C2- (3CG,=B, C2- (3CG,B, | C2- (3CEG c2- (3cGE | C2 z2 z4 |]
 
 ## 版权说明
 
-本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+[2-026-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

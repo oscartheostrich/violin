@@ -31,19 +31,20 @@ abc: data/abc/bach-gavotte-en-rondeau.abc
 pn_prefix: "1-002"
 ---
 
+
 # 巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特
 
-英文名：Gavotte en Rondeau (Partita No. 3 in E major, BWV 1006)；作曲家：J. S. Bach；调性：E；拍号：C|。
+[1-002-001] 英文名：Gavotte en Rondeau (Partita No. 3 in E major, BWV 1006)；作曲家：J. S. Bach；调性：E；拍号：C|。
 
 ## 版本与来源
 
-- 来源版本：Bach-Gesellschaft Ausgabe vol. 27.1 (1879), IMSLP #01309; checked against Mutopia #1471 (H. Dezelski, CC BY-SA 3.0)
+- [1-002-002] 来源版本：Bach-Gesellschaft Ausgabe vol. 27.1 (1879), IMSLP #01309; checked against Mutopia #1471 (H. Dezelski, CC BY-SA 3.0)
 - 许可证：CC BY-SA 3.0/4.0（Mutopia 编码，署名—相同方式共享；乐谱本身公有领域）
 - 原始 ABC 文件：`corpus/raw/bach-gavotte-en-rondeau.abc`
 
 ## 乐谱（ABC）
 
-```abc
+```abc pn=1-002-C001
 % en: Bach: Gavotte en Rondeau (Partita No. 3, BWV 1006)
 % zh: 巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特
 X:1
@@ -84,4 +85,4 @@ A c f g [c-g]3 [cf] | [Fcf]4 [GBe]2 g2 | !trill![Ag]2 f e f2 a2 | [Ba]4 (b g) (a
 
 ## 版权说明
 
-本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+[1-002-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

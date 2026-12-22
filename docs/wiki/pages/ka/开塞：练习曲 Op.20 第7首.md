@@ -31,19 +31,20 @@ abc: data/abc/kayser-20-07.abc
 pn_prefix: "2-005"
 ---
 
+
 # 开塞：练习曲 Op.20 第7首
 
-英文名：Etude Op. 20 No. 7 (Allegro moderato)；作曲家：H. E. Kayser；调性：Bb；拍号：C。
+[2-005-001] 英文名：Etude Op. 20 No. 7 (Allegro moderato)；作曲家：H. E. Kayser；调性：Bb；拍号：C。
 
 ## 版本与来源
 
-- 来源版本：G. Schirmer, New York, 1915 (ed. L. Svecenski), p. 8; archive.org imslp-violin-studies-op20-kayser-heinrich-ernst (IMSLP PMLP73098)
+- [2-005-002] 来源版本：G. Schirmer, New York, 1915 (ed. L. Svecenski), p. 8; archive.org imslp-violin-studies-op20-kayser-heinrich-ernst (IMSLP PMLP73098)
 - 许可证：公有领域（Public Domain）
 - 原始 ABC 文件：`corpus/raw/kayser-20-07.abc`
 
 ## 乐谱（ABC）
 
-```abc
+```abc pn=2-005-C001
 % en: Kayser: Etude Op. 20 No. 7
 % zh: 开塞：练习曲 Op.20 第7首
 X:1
@@ -70,4 +71,4 @@ dbfd cBFD | B,2 z2 [df]2 [df]2 | [db]2 z2 [FAf]2 z2 | [B,Fd]4 [A,F]2 [A,F]2 | [B
 
 ## 版权说明
 
-本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+[2-005-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

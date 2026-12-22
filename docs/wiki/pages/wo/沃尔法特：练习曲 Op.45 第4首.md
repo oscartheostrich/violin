@@ -30,19 +30,20 @@ abc: data/abc/wohlfahrt-45-04.abc
 pn_prefix: "2-011"
 ---
 
+
 # 沃尔法特：练习曲 Op.45 第4首
 
-英文名：Etude Op. 45 No. 4 (Allegretto)；作曲家：F. Wohlfahrt；调性：G；拍号：2/4。
+[2-011-001] 英文名：Etude Op. 45 No. 4 (Allegretto)；作曲家：F. Wohlfahrt；调性：G；拍号：2/4。
 
 ## 版本与来源
 
-- 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+- [2-011-002] 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
 - 许可证：公有领域（Public Domain）
 - 原始 ABC 文件：`corpus/raw/wohlfahrt-45-04.abc`
 
 ## 乐谱（ABC）
 
-```abc
+```abc pn=2-011-C001
 % en: Wohlfahrt: Etude Op. 45 No. 4
 % zh: 沃尔法特：练习曲 Op.45 第4首
 X:1
@@ -64,4 +65,4 @@ g2bg d2ef | g2bg d2ef | g2bg d2gd | B2dB G2BG | D2GD B,2DB, | G,2 z2 z4 |]
 
 ## 版权说明
 
-本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+[2-011-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

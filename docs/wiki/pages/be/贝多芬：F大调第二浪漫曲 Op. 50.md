@@ -31,19 +31,20 @@ abc: data/abc/beethoven-romance-2.abc
 pn_prefix: "1-003"
 ---
 
+
 # 贝多芬：F大调第二浪漫曲 Op. 50
 
-英文名：Romance No. 2 in F major, Op. 50 (solo violin)；作曲家：L. van Beethoven；调性：F；拍号：C|。
+[1-003-001] 英文名：Romance No. 2 in F major, Op. 50 (solo violin)；作曲家：L. van Beethoven；调性：F；拍号：C|。
 
 ## 版本与来源
 
-- 来源版本：Beethovens Werke, Breitkopf & Härtel (1862-65), IMSLP #00839; via Mutopia (S. Samelis, public domain); checked against a solo part (IMSLP #19977)
+- [1-003-002] 来源版本：Beethovens Werke, Breitkopf & Härtel (1862-65), IMSLP #00839; via Mutopia (S. Samelis, public domain); checked against a solo part (IMSLP #19977)
 - 许可证：公有领域（Public Domain）
 - 原始 ABC 文件：`corpus/raw/beethoven-romance-2.abc`
 
 ## 乐谱（ABC）
 
-```abc
+```abc pn=1-003-C001
 % en: Beethoven: Romance No. 2 in F, Op. 50
 % zh: 贝多芬：F大调第二浪漫曲 Op. 50
 X:1
@@ -84,4 +85,4 @@ a' c' d' e' f' g' a' b' (c''6 a'2) | f'4 z4 z8 | z16 ||
 
 ## 版权说明
 
-本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+[1-003-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

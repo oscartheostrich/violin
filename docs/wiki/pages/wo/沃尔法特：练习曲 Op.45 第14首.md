@@ -30,19 +30,20 @@ abc: data/abc/wohlfahrt-45-14.abc
 pn_prefix: "2-021"
 ---
 
+
 # 沃尔法特：练习曲 Op.45 第14首
 
-英文名：Etude Op. 45 No. 14 (Allegro non tanto)；作曲家：F. Wohlfahrt；调性：D；拍号：C。
+[2-021-001] 英文名：Etude Op. 45 No. 14 (Allegro non tanto)；作曲家：F. Wohlfahrt；调性：D；拍号：C。
 
 ## 版本与来源
 
-- 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+- [2-021-002] 来源版本：G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
 - 许可证：公有领域（Public Domain）
 - 原始 ABC 文件：`corpus/raw/wohlfahrt-45-14.abc`
 
 ## 乐谱（ABC）
 
-```abc
+```abc pn=2-021-C001
 % en: Wohlfahrt: Etude Op. 45 No. 14
 % zh: 沃尔法特：练习曲 Op.45 第14首
 X:1
@@ -63,4 +64,4 @@ d2 fd AFDF | A2 A,D FAdf | a2 ge cAGE | D4 A,DFA | d4 A,DFA | d2 z2 [DAf]2 z2 | 
 
 ## 版权说明
 
-本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+[2-021-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。

@@ -32,19 +32,20 @@ abc: data/abc/bach-air-g-string.abc
 pn_prefix: "1-001"
 ---
 
+
 # 巴赫/威廉密《G弦上的咏叹调》
 
-英文名：Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)；作曲家：J. S. Bach, arr. A. Wilhelmj；调性：C；拍号：4/4。
+[1-001-001] 英文名：Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)；作曲家：J. S. Bach, arr. A. Wilhelmj；调性：C；拍号：4/4。
 
 ## 版本与来源
 
-- 来源版本：Bach-Gesellschaft violin I line via Mutopia (J. Covey, CC BY-SA 3.0), transposed down a ninth to C as in Wilhelmj (Raabe & Plothow, IMSLP #67269), compared with that score
+- [1-001-002] 来源版本：Bach-Gesellschaft violin I line via Mutopia (J. Covey, CC BY-SA 3.0), transposed down a ninth to C as in Wilhelmj (Raabe & Plothow, IMSLP #67269), compared with that score
 - 许可证：CC BY-SA 3.0/4.0（Mutopia 编码，署名—相同方式共享；乐谱本身公有领域）
 - 原始 ABC 文件：`corpus/raw/bach-air-g-string.abc`
 
 ## 乐谱（ABC）
 
-```abc
+```abc pn=1-001-C001
 % en: Bach/Wilhelmj: Air on the G String
 % zh: 巴赫/威廉密《G弦上的咏叹调》
 X:1
@@ -66,4 +67,4 @@ C/ B,/ A,2 B, (C2 !trill!B,) C !fermata!C8 :|
 
 ## 版权说明
 
-本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+[1-001-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
