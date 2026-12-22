@@ -1953,6 +1953,60 @@
       "total_refs": 1,
       "total_chapters": 0
     },
+    "帕格尼尼第24首随想曲": {
+      "type": "work",
+      "label": "帕格尼尼第24首随想曲",
+      "aliases": [
+        "Caprice No. 24",
+        "第24首随想曲"
+      ],
+      "tags": [
+        "作品",
+        "随想曲",
+        "小提琴"
+      ],
+      "path": "pa/帕格尼尼第24首随想曲.md",
+      "description": "帕格尼尼《第24首随想曲》（Caprice No. 24）— 作品页，含版本、原版链接与可练习 ABC 谱。",
+      "prose_len": 579,
+      "prose_chars": 222,
+      "h2_count": 5,
+      "pn_count": 4,
+      "wikilink_count": 1,
+      "blockquote_count": 0,
+      "id": "帕格尼尼第24首随想曲",
+      "en_name": "Caprice No. 24 (Theme, 11 variations and Finale)",
+      "composer": "帕格尼尼",
+      "opus": "Op. 1",
+      "catalog": "",
+      "year": "",
+      "published": "",
+      "genre": "随想曲",
+      "instrument": "小提琴",
+      "key": "a 小调",
+      "movements": "主题、11 段变奏与终曲",
+      "collection": "24 首随想曲",
+      "source": "24 Capricci Op. 1, Ricordi 2nd ed. (IMSLP",
+      "format": "ABC",
+      "abc": "data/abc/paganini-caprice-24.abc",
+      "imslp": "https://imslp.org/wiki/24_Capricci,_Op.1_(Paganini,_Niccolò)",
+      "mutopia": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2000",
+      "license": "乐谱本身公有领域；本站编码 CC BY-SA 3.0/4.0",
+      "difficulty": "高级",
+      "work_id": "paganini-caprice-24",
+      "pn_prefix": "",
+      "page_score": 4.1,
+      "page_score_parts": {
+        "E": 4,
+        "P": 222,
+        "L": 1,
+        "R": null,
+        "formula": "entity",
+        "e_basis": "pn-source",
+        "k": 50.0
+      },
+      "total_refs": 0,
+      "total_chapters": 0
+    },
     "帕格尼尼：第24首随想曲": {
       "type": "chapter",
       "label": "帕格尼尼：第24首随想曲",
@@ -1993,7 +2047,7 @@
       "pn_prefix": "1-010",
       "book_seq": 1,
       "book": "古典名曲",
-      "total_refs": 1,
+      "total_refs": 2,
       "total_chapters": 0
     },
     "帕赫贝尔《D大调卡农》（第一小提琴）": {
@@ -4568,6 +4622,9 @@
     "Devil's Dream": "魔鬼之梦",
     "拿破仑撤退": "拿破仑撤退",
     "Bonaparte's Retreat": "拿破仑撤退",
+    "帕格尼尼第24首随想曲": "帕格尼尼第24首随想曲",
+    "Caprice No. 24": "帕格尼尼第24首随想曲",
+    "第24首随想曲": "帕格尼尼第24首随想曲",
     "帕格尼尼：第24首随想曲": "帕格尼尼：第24首随想曲",
     "Caprice No. 24 (Theme, 11 variations and Finale)": "帕格尼尼：第24首随想曲",
     "帕赫贝尔《D大调卡农》（第一小提琴）": "帕赫贝尔《D大调卡农》（第一小提琴）",
@@ -4687,12 +4744,12 @@
     "装饰大厅": "装饰大厅",
     "Deck the Hall": "装饰大厅"
   },
-  "page_count": 105,
-  "generated": "2026-12-22T11:13:51Z",
+  "page_count": 106,
+  "generated": "2026-12-22T11:16:41Z",
   "provenance": {
     "sources": [
       "docs/wiki/pages/**/*.md"
     ],
-    "source_generated": "2026-12-22T11:13:24Z"
+    "source_generated": "2026-12-22T11:16:41Z"
   }
 }
