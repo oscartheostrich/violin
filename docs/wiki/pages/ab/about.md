@@ -22,7 +22,7 @@ description: 小提琴谱库——无版权古典小提琴谱目与可练习的 
 ## 使用说明
 
 - 作品页列出作曲家、作品号、版本与许可证，并提供原版与可练习谱面的链接。
-- 机器可读谱目位于 `data/catalog.json`（站点路径 `docs/wiki/data/catalog.json`），共 259 条：103 首 ABC、133 首 MusicXML（由 Mutopia LilyPond 经 MIDI 转换，仅保留小提琴声部）与 23 份 LilyPond。每首含 id、中文名、英文名、作曲家、作品号、谱面网址、原版链接、许可证与格式。
+- 机器可读谱目位于 `data/catalog.json`（站点路径 `docs/wiki/data/catalog.json`），共 259 条：103 首 ABC、133 首 MusicXML（由 Mutopia LilyPond 源直接转换，仅保留第一声部，真实双音和弦保留，同音异名按调号重拼写）与 23 份 LilyPond。每首含 id、中文名、英文名、作曲家、作品号、谱面网址、原版链接、许可证与格式；MusicXML 条目的 `verified` 表示已与 Mutopia 自己的 MIDI 逐音核对音高与时值通过（109 首为 true，24 首为 false）。
 - ABC 位于 `data/abc/<id>.abc`；MusicXML（.mxl）位于 `data/musicxml/mutopia-<n>.mxl`；LilyPond 镜像位于 `data/lilypond/mutopia-<n>.ly` 或 `.zip`。
 - 其余 23 首 Mutopia 条目暂只有 LilyPond 源：12 首编译失败（多为大型合奏/歌剧/旧语法），11 首无小提琴声部（如中提琴、钢琴、圆号五重奏等）。
 - 所有谱面网址与元数据可自由用于练习与教学。

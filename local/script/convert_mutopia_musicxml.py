@@ -1,85 +1,159 @@
 #!/usr/bin/env python3
-"""Convert Mutopia LilyPond sources to MusicXML (.mxl) via LilyPond MIDI + music21.
+"""Convert Mutopia LilyPond sources to MusicXML (.mxl) and verify them.
 
-Outputs docs/wiki/data/musicxml/mutopia-<id>.mxl and updates data/mutopia-index.json
-with musicxml_local, musicxml_part, musicxml_source_midis, conversion_status.
-Requires: LILYPOND_DIR env with bin/lilypond, bin/convert-ly; python with music21.
+Conversion uses python-ly directly (local/script/mutopia_lilypond_to_musicxml.py):
+it preserves key signatures and enharmonic spelling, keeps only the first
+voice of simultaneous music while preserving genuine double stops/chords,
+applies \\transpose, and does not inject spurious key changes or tuplets.
+
+Each produced .mxl is compared note-by-note (pitch, onset, duration) against
+Mutopia's own MIDI files (local/script/mutopia_verify.py); the result is stored
+as `verified` in data/mutopia-index.json.  Only entries with verified=true are
+imported as MusicXML by the ZhouLang app.
+
+Outputs docs/wiki/data/musicxml/mutopia-<id>.mxl (one merged single-part score
+per piece, movements concatenated in order) and updates data/mutopia-index.json
+with musicxml_local, musicxml_part, musicxml_measures, musicxml_movements,
+musicxml_notes, conversion_status and verified.
+Requires: python-ly, music21, and a local cache of Mutopia MIDI files
+(local/tmp/midi by default; missing files are downloaded from midi_url).
 """
 import copy
-import glob
 import json
 import os
 import re
 import shutil
-import subprocess
 import sys
+import urllib.request
 import zipfile
+import xml.etree.ElementTree as ET
+import multiprocessing as mp
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-SCRATCH = os.path.join(ROOT, "local/tmp/conv2")
-LILY = os.environ.get("LILYPOND_DIR", os.path.join(ROOT, "local/tmp/lily/lilypond-2.24.4"))
-LILYBIN = os.path.join(LILY, "bin", "lilypond")
-CONVERTLY = os.path.join(LILY, "bin", "convert-ly")
+SCRATCH = os.environ.get("VIOLIN_CONV_SCRATCH",
+                         os.path.join(ROOT, "local/tmp/conv_ly"))
+MIDI_CACHE = os.environ.get("VIOLIN_MIDI_CACHE",
+                            os.path.join(ROOT, "local/tmp/midi"))
 OUT = os.path.join(ROOT, "docs/wiki/data/musicxml")
 
-from music21 import converter, stream, metadata  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import mutopia_lilypond_to_musicxml as lily2xml  # noqa: E402
+import mutopia_verify as mverify  # noqa: E402
+
+
+def candidate_score(p, txt, referenced):
+    low = os.path.basename(p).lower()
+    base = low[:-3] if low.endswith('.ly') else low
+    if base in ('header', 'defs', 'definitions', 'paper', 'layout',
+                'functions', 'cover', 'notes', 'staff', 'piece', 'common-defs',
+                'mutopia-header', 'markings', 'globals', 'global', 'defs2',
+                'variables'):
+        return -1000
+    score = 0
+    if '\\score' in txt or '\\book' in txt:
+        score += 20
+    elif base == '_all_violin':
+        score += 20
+    else:
+        score -= 200
+    if base in referenced:
+        score -= 50
+    if base == '_all_violin':
+        score += 80
+    if re.search(r'solo[_-]?violin|violin[_-]?solo|violinsolo', base):
+        score += 50
+    if (re.search(r'(solo[_-]?violin|violin|violino|violon|vln|vl)[_-]?'
+                  r'(1|i|one)(?![a-z0-9])', base)
+            or base in ('violino', 'violin', 'violon', 'violinoone',
+                        'violinoprincipale', 'violinp')):
+        score += 40
+    if re.search(r'violini+part$', base):
+        ni = len(re.search(r'violin(i+)part$', base).group(1))
+        if ni == 2:
+            score += 45
+        elif ni >= 3:
+            score -= 80
+    if re.search(r'(violino|violino|violin)[_-]?primo', base):
+        score += 40
+    if re.search(r'(violino|violin)[_-]?second', base):
+        score -= 80
+    if re.search(r'principal', base):
+        score += 35
+    if ('violin' in base or 'violino' in base
+            or ('violon' in base and 'violone' not in base)):
+        score += 20
+    if 'violon' in base and 'violone' not in base:
+        score += 20
+    if re.search(r'\b(vn|violin)\b', base) and 'violin' in base:
+        score += 5
+    if base.endswith('_vn') or base.endswith('-vn') or base.endswith('vn'):
+        score += 30
+    if re.search(r'(violin|violino|violon)[_-]?(2|ii)(?![a-z])', base):
+        score -= 80
+    if re.search(r'(vln|vl)[_-]?2(?![a-z0-9])', base):
+        score -= 80
+    for k in ('viola', 'cello', 'violoncello', 'violoncelle', 'violone',
+              'bass', 'contrab', 'piano', 'organ', 'clavier', 'clarin',
+              'fagott', 'bassoon', 'corno', 'corni', 'horn', 'tromba',
+              'trumpet', 'timbale', 'timpan', 'flaut', 'flute', 'oboe', 'oboi',
+              'hautbois', 'arpa', 'harp', 'mandolin', 'soprano', 'alto',
+              'tenor', 'basse', 'chor', 'voice', 'drum', 'percussion'):
+        if k in base:
+            score -= 60
+            break
+    if (re.search(r'^(header|defs|paper|layout|cover|notes)', base)
+            or any(k in base for k in ('header', 'defs', 'layout',
+                                       'functions', 'makefile', 'paper'))):
+        score -= 200
+    includes = len(re.findall(r'\\include\s+"', txt))
+    score += min(includes * 2, 10)
+    if 'score' in base:
+        score += 5
+    if 'midi' in base:
+        score += 3
+    if re.match(r'^\d+[-_]', base):
+        score -= 20
+    if re.search(r'^(mvmt|movement)\d+', base):
+        score -= 20
+    score += min(len(txt) // 5000, 5)
+    return score
 
 
 def main_candidates(src_dir):
     lys = []
     for r, _, fs in os.walk(src_dir):
         for f in fs:
-            if f.endswith((".ly", ".ily")):
+            if f.endswith('.ly'):
                 p = os.path.join(r, f)
                 try:
-                    txt = open(p, encoding="utf-8", errors="ignore").read()
+                    txt = open(p, encoding='utf-8', errors='ignore').read()
                 except OSError:
                     continue
                 lys.append((p, txt))
     referenced = set()
     for p, txt in lys:
         for inc in re.findall(r'\\include\s+"([^"]+)"', txt):
-            referenced.add(os.path.basename(inc))
-    cands = []
+            referenced.add(os.path.splitext(os.path.basename(inc))[0])
+    scored = []
     for p, txt in lys:
-        if not p.endswith(".ly"):
-            continue
-        b = os.path.basename(p)
-        if b in referenced:
-            continue
-        includes = len(re.findall(r'\\include\s+"', txt))
-        score = 5 if "score" in b.lower() else 0
-        book = 3 if re.search(r'\\(book|bookpart|score)\b', txt) else 0
-        penalty = -8 if any(k in b.lower() for k in ("header", "defs", "layout", "functions", "makefile")) else 0
-        # prefer wrappers with includes and score/book; avoid part fragment files
-        rank = includes * 2 + score + book + penalty
-        if "midi" in b.lower():
-            rank += 6
-        bl = b.lower()
-        if "violin" in bl or "violon" in bl:
-            rank += 10
-        if any(k in bl for k in ("viola", "cello", "violoncello", "bass")):
-            rank -= 6
-        if re.match(r"^\d+-", bl) or f.lower() in ("paper.ily", "header.ily"):
-            rank -= 8
-        cands.append((rank, len(txt), p))
-    cands.sort(reverse=True)
-    return [p for _, _, p in cands]
+        scored.append((candidate_score(p, txt, referenced), len(txt), p))
+    scored.sort(reverse=True)
+    return [p for _, _, p in scored]
 
 
 def _strip_paper_block(txt):
-    i = txt.find("\\paper")
+    i = txt.find('\\paper')
     if i < 0:
         return txt
-    j = txt.find("{", i)
+    j = txt.find('{', i)
     if j < 0:
         return txt
     depth = 0
     k = j
     while k < len(txt):
-        if txt[k] == "{":
+        if txt[k] == '{':
             depth += 1
-        elif txt[k] == "}":
+        elif txt[k] == '}':
             depth -= 1
             if depth == 0:
                 return txt[:i] + txt[k + 1:]
@@ -88,283 +162,243 @@ def _strip_paper_block(txt):
 
 
 def normalize_sources(workdir):
-    """Repair old-version constructs that block 2.24 parsing (irrelevant to MIDI)."""
+    """Repair old-version constructs that can confuse LilyPond parsing."""
     for r, _, fs in os.walk(workdir):
         for f in fs:
-            if not f.endswith((".ly", ".ily")):
+            if not f.endswith(('.ly', '.ily')):
                 continue
             p = os.path.join(r, f)
             try:
-                txt = open(p, encoding="utf-8", errors="ignore").read()
+                txt = open(p, encoding='utf-8', errors='ignore').read()
             except OSError:
                 continue
             orig = txt
-            if "print-page-number-check-first" in txt:
+            if 'print-page-number-check-first' in txt:
                 txt = _strip_paper_block(txt)
-            txt = re.sub(r"(?m)^(\s*)\\mark\s*$", r"\1\\mark \\default", txt)
-            txt = re.sub(r"\\mark\s+(?=\\undo\b)", "", txt)
+            txt = re.sub(r'(?m)^(\s*)\\mark\s*$', r'\1\\mark \\default', txt)
+            txt = re.sub(r'\\mark\s+(?=\\undo\b)', '', txt)
             if txt != orig:
-                open(p, "w", encoding="utf-8").write(txt)
+                open(p, 'w', encoding='utf-8').write(txt)
 
 
 def prepare(item, workdir):
-    src = os.path.join(ROOT, "docs/wiki", item["local_file"])
+    src = os.path.join(ROOT, 'docs/wiki', item['local_file'])
     os.makedirs(workdir, exist_ok=True)
-    if src.endswith(".zip"):
+    if src.endswith('.zip'):
         zipfile.ZipFile(src).extractall(workdir)
     else:
         shutil.copyfile(src, os.path.join(workdir, os.path.basename(src)))
     normalize_sources(workdir)
-    # multi-movement editions split as 1-violin.ly .. N-violin.ly: make a wrapper
     numbered = {}
     for r, _, fs in os.walk(workdir):
         for f in fs:
-            m = re.match(r"^(\d+)-violin\.ly$", f)
+            m = re.match(r'^(\d+)-violin\.ly$', f)
             if m:
-                numbered[int(m.group(1))] = os.path.relpath(os.path.join(r, f), os.path.dirname(os.path.join(r, f)))
+                numbered[int(m.group(1))] = f
     if len(numbered) >= 2:
-        first = None
         for r, _, fs in os.walk(workdir):
-            if any(f in fs for f in ("%d-violin.ly" % min(numbered),)):
-                first = r
+            if any(f in fs for f in ('%d-violin.ly' % min(numbered),)):
+                with open(os.path.join(r, '_all_violin.ly'), 'w',
+                          encoding='utf-8') as fh:
+                    for k in sorted(numbered):
+                        fh.write('\\include "%d-violin.ly"\n' % k)
                 break
-        if first:
-            with open(os.path.join(first, "_all_violin.ly"), "w", encoding="utf-8") as fh:
-                for k in sorted(numbered):
-                    fh.write('\\include "%d-violin.ly"\n' % k)
 
 
-def compile_midi(main, workdir, outbase, timeout=180):
-    env = dict(os.environ)
-    env["PATH"] = os.path.join(LILY, "bin") + ":" + env.get("PATH", "")
-    r = subprocess.run([LILYBIN, "-dno-print-pages", "-o", outbase, main],
-                       cwd=workdir, env=env, capture_output=True, text=True, timeout=timeout)
-    parent = os.path.dirname(outbase)
-    mids = sorted(set(glob.glob(outbase + "*.midi")
-                      + glob.glob(os.path.join(parent, "*.midi"))
-                      + glob.glob(os.path.join(parent, "*.mid"))
-                      + glob.glob(workdir + "/**/*.midi", recursive=True)
-                      + glob.glob(workdir + "/**/*.mid", recursive=True)))
-    return r, mids
-
-
-def clean_out(outbase):
-    parent = os.path.dirname(outbase)
-    for f in glob.glob(outbase + "*") + glob.glob(os.path.join(parent, "*.midi")) + glob.glob(os.path.join(parent, "*.mid")):
+def ensure_midi_cache(item):
+    """Ensure Mutopia MIDI files for an item exist in MIDI_CACHE."""
+    sid = str(item['id'])
+    if mverify.midi_files_for(sid, MIDI_CACHE):
+        return True
+    os.makedirs(MIDI_CACHE, exist_ok=True)
+    url = item.get('midi_url')
+    zip_path = os.path.join(MIDI_CACHE, sid + '.zip')
+    mid_path = os.path.join(MIDI_CACHE, sid + '.mid')
+    if url and url.endswith('.zip') and os.path.isfile(zip_path):
+        pass
+    elif url and not os.path.isfile(mid_path) and not os.path.isfile(zip_path):
         try:
-            os.remove(f)
-        except OSError:
-            pass
+            req = urllib.request.Request(
+                url, headers={'User-Agent': 'violin-wiki-converter/1.0'})
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                data = resp.read()
+            if data[:2] == b'PK' or url.endswith('.zip'):
+                open(zip_path, 'wb').write(data)
+            else:
+                open(mid_path, 'wb').write(data)
+        except Exception:
+            return False
+    if os.path.isfile(zip_path):
+        xdir = os.path.join(MIDI_CACHE, 'x' + sid)
+        os.makedirs(xdir, exist_ok=True)
+        try:
+            zipfile.ZipFile(zip_path).extractall(xdir)
+        except Exception:
+            return False
+    return bool(mverify.midi_files_for(sid, MIDI_CACHE))
 
 
-def midi_order(paths, outbase):
-    # base .midi is first score; -1, -2 ... follow; named outputs sort naturally
-    def key(p):
-        s = os.path.basename(p)[len(os.path.basename(outbase)):]
-        if s in ("", ".midi"):
-            return (0, ())
-        s = s.replace(".midi", "").replace(".mid", "")
-        parts = re.split(r"(\d+)", s)
-        return (1, tuple((0, int(x)) if x.isdigit() else (1, x) for x in parts if x))
-    return sorted(paths, key=key)
+def merge_movements(pieces, item):
+    """Merge movement MusicXML strings into one score-partwise part."""
+    roots = []
+    for _idx, xs in pieces:
+        roots.append(ET.fromstring(xs))
+    first = roots[0]
+    part = first.find('part')
+    if part is None:
+        raise ValueError('no <part> in first movement')
+    all_measures = []
+    for root in roots:
+        rpart = root.find('part')
+        if rpart is None:
+            continue
+        all_measures.extend(copy.deepcopy(m)
+                            for m in rpart.findall('measure'))
+    for m in list(part.findall('measure')):
+        part.remove(m)
+    pl = first.find('part-list')
+    if pl is not None:
+        sp = pl.find('score-part')
+        if sp is not None:
+            pn = sp.find('part-name')
+            if pn is None:
+                pn = ET.SubElement(sp, 'part-name')
+            pn.text = 'Violin'
+            if sp.find('part-abbreviation') is None:
+                pab = ET.Element('part-abbreviation')
+                pab.text = 'Vln'
+                sp.insert(list(sp).index(pn) + 1, pab)
+            inst = sp.find('.//score-instrument/instrument-name')
+            if inst is not None:
+                inst.text = 'Violin'
+    if first.find('work') is None and item.get('title'):
+        work = ET.Element('work')
+        wt = ET.SubElement(work, 'work-title')
+        wt.text = item['title']
+        first.insert(0, work)
+    if first.find('movement-title') is None and item.get('title'):
+        mt = ET.Element('movement-title')
+        mt.text = item['title']
+        idx = 1 if first.find('work') is not None else 0
+        first.insert(idx, mt)
+    n = 0
+    for mm in all_measures:
+        n += 1
+        mm.set('number', str(n))
+        if mm.get('implicit') == 'no':
+            del mm.attrib['implicit']
+        part.append(mm)
+    if n == 0:
+        raise ValueError('no measures')
+    body = ET.tostring(first, encoding='unicode')
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<!DOCTYPE score-partwise PUBLIC '
+            '"-//Recordare//DTD MusicXML 3.0 Partwise//EN" '
+            '"http://www.musicxml.org/dtds/partwise.dtd">\n' + body)
 
 
-def _insts(p):
-    return " ".join(str(getattr(i, "instrumentName", "") or "") for i in p.recurse().getElementsByClass("Instrument")).lower()
-
-
-def _has_violin_name(s):
-    s = (s or "").lower()
-    for bad in ("violoncello", "violoncelle", "violoncelli", "violonc"):
-        s = s.replace(bad, " ")
-    return any(k in s for k in ("violin", "violino", "violon", "violine")) or bool(re.search(r"(^|\b)(vl|vi|vln)(\b|[0-9])", s))
-
-
-def pick_violin(s, title=""):
-    parts = list(s.parts)
-    if len(parts) == 1:
-        p = parts[0]
-        nm = (p.partName or "").strip().lower().lstrip(":")
-        insts = _insts(p)
-        if _has_violin_name(insts) or _has_violin_name(nm):
-            return p
-        if "piano" not in insts and _has_violin_name((title or "").lower()):
-            return p
-        return None
-    scored = []
-    for p in parts:
-        nm = (p.partName or "").strip().lower().lstrip(":")
-        score = 0
-        if "violin" in nm or "violon" in nm or "violino" in nm or "violine" in nm:
-            score += 10
-        if "solo" in nm:
-            score += 20
-        if "principal" in nm:
-            score += 15
-        if re.search(r'violin\s*(i|1)\b|violino\s*(i|1)\b|violon\s*(i|1)\b', nm):
-            score += 3
-        if "piano" in nm or "basso" in nm or "continuo" in nm or "viola" in nm or "cello" in nm:
-            score -= 5
-        insts = " ".join(str(getattr(i, "instrumentName", "") or "") for i in p.recurse().getElementsByClass("Instrument")).lower()
-        if "violin" in insts or "violino" in insts or "violon" in insts:
-            score += 12
-        if "piano" in insts and "violin" not in insts:
-            score -= 5
-        if nm in ("", "\\new:", "one:", "one"):
-            score += 10
-        if _has_violin_name(insts) or _has_violin_name(nm):
-            if score >= 10:
-                scored.append((score, p))
-    if not scored:
-        return None
-    scored.sort(key=lambda x: -x[0])
-    return scored[0][1]
-
-
-def clean_part_label(pname, insts, title=""):
-    s = (pname or "").strip().lstrip(":").lower()
-    if "solo" in s or "solo" in insts:
-        return "Solo Violin"
-    s_clean = s
-    for bad in ("violoncello", "violoncelle", "violoncelli", "violonc"):
-        s_clean = s_clean.replace(bad, " ")
-    if any(k in s_clean for k in ("violin", "violino", "violon", "violine")) or re.search(r"(^|[^a-z])(vl|vi|vln)([0-9]|[^a-z]|$)", s_clean):
-        if re.search(r"(ii|2|two)$", s) and not re.search(r"i[^i]|1", s):
-            return "Violin II"
-        if re.search(r"(i|1|one)$", s):
-            return "Violin I"
-        if re.search(r"[av]$", s):
-            return "Violin"
-        return "Violin"
-    return "Violin"
+def write_mxl(dest, sid, xml_text):
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    container = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+                 '<container>\n  <rootfiles>\n'
+                 '    <rootfile full-path="mutopia-%s.musicxml"/>\n'
+                 '  </rootfiles>\n</container>\n' % sid)
+    with zipfile.ZipFile(dest, 'w', zipfile.ZIP_DEFLATED) as z:
+        z.writestr('mutopia-%s.musicxml' % sid, xml_text.encode('utf-8'))
+        z.writestr('META-INF/container.xml', container.encode('utf-8'))
 
 
 def convert_item(item):
-    i = item["id"]
-    workdir = os.path.join(SCRATCH, str(i), "src")
+    i = item['id']
+    workdir = os.path.join(SCRATCH, str(i), 'src')
     if os.path.exists(workdir):
         shutil.rmtree(workdir)
     prepare(item, workdir)
     cands = main_candidates(workdir)
     if not cands:
-        return dict(id=i, status="no_main")
-    outbase = os.path.join(SCRATCH, str(i), "out")
-    os.makedirs(os.path.dirname(outbase), exist_ok=True)
-    clean_out(outbase)
-    mids = []
+        return dict(id=i, status='no_main')
     used = None
-    for main in cands[:8]:
-        clean_out(outbase)
+    pieces = None
+    for main in cands[:5]:
         try:
-            r, mids = compile_midi(main, workdir, outbase)
-        except subprocess.TimeoutExpired:
-            r, mids = None, []
-        if mids:
-            used = main
-            break
-    if not mids:
-        # upgrade syntax with convert-ly on all .ly/.ily, retry top candidate
-        for p in glob.glob(workdir + "/**/*.ly", recursive=True) + glob.glob(workdir + "/**/*.ily", recursive=True):
-            subprocess.run([CONVERTLY, "-e", p], cwd=workdir, capture_output=True, text=True, timeout=60)
-        for main in cands[:5]:
-            clean_out(outbase)
-            try:
-                r, mids = compile_midi(main, workdir, outbase)
-            except subprocess.TimeoutExpired:
-                mids = []
-            if mids:
-                used = main
-                break
-    if not mids:
-        return dict(id=i, status="compile_failed")
-    mids = midi_order(mids, outbase)
-    # parse and pick violin parts
-    sc = stream.Score()
-    part_out = stream.Part(id="P1")
-    part_out.partName = None
-    part_names = []
-    n_meas = 0
-    for mf in mids:
-        try:
-            s = converter.parse(mf)
-        except Exception as e:
+            res, raw, flat, unw, spans, nu, np = lily2xml.convert_main(
+                main, workdir)
+        except Exception:
             continue
-        p = pick_violin(s, item.get("title", ""))
-        if p is None:
+        if not res:
             continue
-        pname = (p.partName or "").strip().lstrip(":")
-        label = clean_part_label(pname, _insts(p), item.get("title", ""))
-        part_names.append(label)
-        if part_out.partName is None:
-            part_out.partName = label
-        p.quantize([4, 8, 16, 3], inPlace=True)
-        p.makeMeasures(inPlace=True)
-        for m in list(p.getElementsByClass("Measure")):
-            n_meas += 1
-            mm = copy.deepcopy(m)
-            mm.number = n_meas
-            part_out.append(mm)
-    if n_meas == 0 or len(list(part_out.recurse().notes)) == 0:
-        return dict(id=i, status="no_violin_part", mids=len(mids))
-    sc.metadata = metadata.Metadata()
-    sc.metadata.title = item.get("title", "")
-    sc.metadata.composer = item.get("composer", "")
-    sc.insert(0, part_out)
-    os.makedirs(OUT, exist_ok=True)
-    rel = f"data/musicxml/mutopia-{i}.mxl"
-    dest = os.path.join(ROOT, "docs/wiki", rel)
+        if any(xs is None for _idx, xs, _err, *_ in res):
+            continue
+        pieces = [(idx, xs) for idx, xs, _err, *_ in res]
+        used = main
+        break
+    if not pieces:
+        return dict(id=i, status='convert_failed')
     try:
-        sc.write("mxl", fp=dest)
-        # validate
-        chk = converter.parse(dest)
-        n2 = len(list(chk.recurse().notes))
+        merged = merge_movements(pieces, item)
+        ET.fromstring(merged)
     except Exception as e:
-        if os.path.exists(dest):
-            os.remove(dest)
-        return dict(id=i, status="write_failed", error=str(e)[:200])
-    return dict(id=i, status="ok", musicxml_local=rel, part=", ".join(sorted(set(part_names))),
-                measures=n_meas, notes=n2, movements=len(part_names),
-                main=os.path.relpath(used, workdir), mids=len(mids))
+        return dict(id=i, status='merge_failed', error=str(e)[:200])
+    rel = 'data/musicxml/mutopia-%s.mxl' % i
+    dest = os.path.join(ROOT, 'docs/wiki', rel)
+    try:
+        write_mxl(dest, i, merged)
+    except Exception as e:
+        return dict(id=i, status='write_failed', error=str(e)[:200])
+    if not ensure_midi_cache(item):
+        return dict(id=i, status='no_midi_reference', rel=rel)
+    ver = mverify.verify_item(i, workdir, pieces, MIDI_CACHE)
+    n_notes = sum(int(p.get('n', 0)) for p in ver['pieces'])
+    return dict(id=i, status='ok', rel=rel, part='Violin',
+                measures=merged.count('<measure '),
+                notes=n_notes, movements=len(pieces),
+                verified=bool(ver['ok']),
+                subset_ok=bool(ver.get('subset_ok')),
+                verify=ver,
+                main=os.path.relpath(used, workdir))
 
 
 def main():
-    import multiprocessing as mp
-    items = json.load(open(os.path.join(ROOT, "data/mutopia-index.json")))
+    items = json.load(open(os.path.join(ROOT, 'data/mutopia-index.json')))
     only = set(sys.argv[1:]) if len(sys.argv) > 1 else None
-    todo = [x for x in items if not only or str(x["id"]) in only]
+    todo = [x for x in items
+            if x.get('conversion_status') == 'ok'
+            and (not only or str(x['id']) in only)]
     with mp.Pool(6) as pool:
         results = pool.map(convert_item, todo)
-    by_id = {str(x["id"]): x for x in results}
-    changed = 0
+    by_id = {str(x['id']): x for x in results}
     for x in items:
-        r = by_id.get(str(x["id"]))
+        r = by_id.get(str(x['id']))
         if not r:
             continue
-        if r["status"] == "ok":
-            x["musicxml_local"] = r["musicxml_local"]
-            x["musicxml_part"] = r["part"]
-            x["musicxml_measures"] = r["measures"]
-            x["musicxml_movements"] = r["movements"]
-            x["conversion_status"] = "ok"
-            changed += 1
+        if r['status'] == 'ok':
+            x['musicxml_local'] = r['rel']
+            x['musicxml_part'] = r['part']
+            x['musicxml_measures'] = r['measures']
+            x['musicxml_notes'] = r['notes']
+            x['musicxml_movements'] = r['movements']
+            x['verified'] = bool(r['verified'])
+            x['conversion_status'] = 'ok'
         else:
-            x["conversion_status"] = r["status"]
-            x["conversion_detail"] = r.get("error") or r.get("mids", "")
-            old = x.get("musicxml_local")
-            if old and x.get("conversion_status") != "ok":
-                try:
-                    os.remove(os.path.join(ROOT, "docs/wiki", old))
-                except OSError:
-                    pass
-            for k in ("musicxml_local", "musicxml_part", "musicxml_measures", "musicxml_movements"):
-                x.pop(k, None)
-    json.dump(items, open(os.path.join(ROOT, "data/mutopia-index.json"), "w"), ensure_ascii=False, indent=2)
+            print('FAIL', r['id'], r['status'], r.get('error', ''))
+    json.dump(items, open(os.path.join(ROOT, 'data/mutopia-index.json'), 'w'),
+              ensure_ascii=False, indent=2)
     from collections import Counter
-    print(Counter(r["status"] for r in results))
-    for r in results:
-        if r["status"] != "ok":
-            print("FAIL", r)
+    print('status', Counter(r['status'] for r in results))
+    if results:
+        ok = [r for r in results if r['status'] == 'ok']
+        print('converted', len(ok), 'verified',
+              sum(1 for r in ok if r['verified']))
+        for r in ok:
+            if not r['verified']:
+                bad = [p for p in r['verify']['pieces']
+                       if p.get('err') or p.get('missing', 1)
+                       or p.get('dur_relax', 1) or not p.get('end_ok', True)]
+                print('UNVERIFIED', r['id'], len(bad),
+                      [(p.get('idx'), p.get('n'), p.get('missing'),
+                        p.get('dur_relax'), p.get('end_ok'), p.get('err'))
+                       for p in bad[:4]])
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

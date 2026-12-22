@@ -3,3 +3,4 @@
 {"h": "PBnmIU", "l": "  - 小提琴"}
 {"h": "P5kfrn", "l": "帕格尼尼（1782–1840）卒于 1840 年，距 2026 年已超过 70 年，其乐谱本身属于公有领域；实际收录仍以 1931 年前出版的底本为准。"}
 {"h": "PRo2qh", "l": "新增曲集页：罗德 24 首随想曲"}
+{"h": "PRGgKK", "l": "- ABC 位于 `data/abc/<id>.abc`；MusicXML（.mxl）位于 `data/musicxml/mutopia-<n>.mxl`；LilyPond 镜像位于 `data/lilypond/mutopia-<n>.ly` 或 `.zip`。"}

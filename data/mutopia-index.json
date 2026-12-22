@@ -15,9 +15,11 @@
     "local_file": "data/lilypond/mutopia-1021.zip",
     "musicxml_local": "data/musicxml/mutopia-1021.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 102,
+    "musicxml_measures": 104,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 702,
+    "verified": true
   },
   {
     "id": 1025,
@@ -35,9 +37,11 @@
     "local_file": "data/lilypond/mutopia-1025.zip",
     "musicxml_local": "data/musicxml/mutopia-1025.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 190,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 199,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 2270,
+    "verified": true
   },
   {
     "id": 1165,
@@ -55,9 +59,11 @@
     "local_file": "data/lilypond/mutopia-1165.zip",
     "musicxml_local": "data/musicxml/mutopia-1165.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 361,
+    "musicxml_measures": 240,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1977,
+    "verified": true
   },
   {
     "id": 119,
@@ -92,9 +98,11 @@
     "local_file": "data/lilypond/mutopia-1266.zip",
     "musicxml_local": "data/musicxml/mutopia-1266.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 155,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 406,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 2020,
+    "verified": true
   },
   {
     "id": 1320,
@@ -112,9 +120,11 @@
     "local_file": "data/lilypond/mutopia-1320.zip",
     "musicxml_local": "data/musicxml/mutopia-1320.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 142,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 386,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 1885,
+    "verified": true
   },
   {
     "id": 1369,
@@ -149,9 +159,11 @@
     "local_file": "data/lilypond/mutopia-1380.zip",
     "musicxml_local": "data/musicxml/mutopia-1380.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 414,
+    "musicxml_measures": 415,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1404,
+    "verified": true
   },
   {
     "id": 1381,
@@ -169,9 +181,11 @@
     "local_file": "data/lilypond/mutopia-1381.zip",
     "musicxml_local": "data/musicxml/mutopia-1381.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 144,
+    "musicxml_measures": 145,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 314,
+    "verified": true
   },
   {
     "id": 1434,
@@ -189,9 +203,11 @@
     "local_file": "data/lilypond/mutopia-1434.ly",
     "musicxml_local": "data/musicxml/mutopia-1434.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 13,
+    "musicxml_measures": 14,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 80,
+    "verified": true
   },
   {
     "id": 1435,
@@ -209,9 +225,11 @@
     "local_file": "data/lilypond/mutopia-1435.ly",
     "musicxml_local": "data/musicxml/mutopia-1435.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 13,
+    "musicxml_measures": 14,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 63,
+    "verified": true
   },
   {
     "id": 1436,
@@ -229,9 +247,11 @@
     "local_file": "data/lilypond/mutopia-1436.ly",
     "musicxml_local": "data/musicxml/mutopia-1436.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 17,
+    "musicxml_measures": 18,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 86,
+    "verified": true
   },
   {
     "id": 1440,
@@ -249,9 +269,11 @@
     "local_file": "data/lilypond/mutopia-1440.ly",
     "musicxml_local": "data/musicxml/mutopia-1440.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 15,
+    "musicxml_measures": 16,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 45,
+    "verified": true
   },
   {
     "id": 1441,
@@ -269,9 +291,11 @@
     "local_file": "data/lilypond/mutopia-1441.ly",
     "musicxml_local": "data/musicxml/mutopia-1441.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 17,
+    "musicxml_measures": 18,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 133,
+    "verified": true
   },
   {
     "id": 1442,
@@ -289,9 +313,11 @@
     "local_file": "data/lilypond/mutopia-1442.ly",
     "musicxml_local": "data/musicxml/mutopia-1442.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 17,
+    "musicxml_measures": 18,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 84,
+    "verified": true
   },
   {
     "id": 1443,
@@ -309,9 +335,11 @@
     "local_file": "data/lilypond/mutopia-1443.ly",
     "musicxml_local": "data/musicxml/mutopia-1443.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 17,
+    "musicxml_measures": 18,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 54,
+    "verified": true
   },
   {
     "id": 1444,
@@ -329,9 +357,11 @@
     "local_file": "data/lilypond/mutopia-1444.ly",
     "musicxml_local": "data/musicxml/mutopia-1444.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 13,
+    "musicxml_measures": 14,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 86,
+    "verified": true
   },
   {
     "id": 1445,
@@ -349,9 +379,11 @@
     "local_file": "data/lilypond/mutopia-1445.ly",
     "musicxml_local": "data/musicxml/mutopia-1445.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 23,
+    "musicxml_measures": 24,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 59,
+    "verified": true
   },
   {
     "id": 1447,
@@ -369,9 +401,11 @@
     "local_file": "data/lilypond/mutopia-1447.ly",
     "musicxml_local": "data/musicxml/mutopia-1447.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 15,
+    "musicxml_measures": 16,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 194,
+    "verified": true
   },
   {
     "id": 1453,
@@ -389,9 +423,11 @@
     "local_file": "data/lilypond/mutopia-1453.ly",
     "musicxml_local": "data/musicxml/mutopia-1453.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 13,
+    "musicxml_measures": 14,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 20,
+    "verified": true
   },
   {
     "id": 1454,
@@ -409,9 +445,11 @@
     "local_file": "data/lilypond/mutopia-1454.ly",
     "musicxml_local": "data/musicxml/mutopia-1454.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 11,
+    "musicxml_measures": 12,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 16,
+    "verified": true
   },
   {
     "id": 1459,
@@ -431,7 +469,9 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 138,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 846,
+    "verified": true
   },
   {
     "id": 1522,
@@ -449,9 +489,11 @@
     "local_file": "data/lilypond/mutopia-1522.zip",
     "musicxml_local": "data/musicxml/mutopia-1522.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 237,
+    "musicxml_measures": 240,
     "musicxml_movements": 3,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1931,
+    "verified": false
   },
   {
     "id": 1618,
@@ -505,7 +547,9 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 234,
     "musicxml_movements": 12,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 920,
+    "verified": true
   },
   {
     "id": 1623,
@@ -540,9 +584,11 @@
     "local_file": "data/lilypond/mutopia-1629.ly",
     "musicxml_local": "data/musicxml/mutopia-1629.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 85,
+    "musicxml_measures": 81,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 324,
+    "verified": true
   },
   {
     "id": 1630,
@@ -560,9 +606,11 @@
     "local_file": "data/lilypond/mutopia-1630.ly",
     "musicxml_local": "data/musicxml/mutopia-1630.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 73,
+    "musicxml_measures": 66,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 614,
+    "verified": true
   },
   {
     "id": 1631,
@@ -580,9 +628,11 @@
     "local_file": "data/lilypond/mutopia-1631.ly",
     "musicxml_local": "data/musicxml/mutopia-1631.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 70,
+    "musicxml_measures": 72,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 680,
+    "verified": true
   },
   {
     "id": 1632,
@@ -600,9 +650,11 @@
     "local_file": "data/lilypond/mutopia-1632.ly",
     "musicxml_local": "data/musicxml/mutopia-1632.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 49,
+    "musicxml_measures": 55,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 560,
+    "verified": true
   },
   {
     "id": 1633,
@@ -620,9 +672,11 @@
     "local_file": "data/lilypond/mutopia-1633.ly",
     "musicxml_local": "data/musicxml/mutopia-1633.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 130,
+    "musicxml_measures": 123,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 556,
+    "verified": true
   },
   {
     "id": 1634,
@@ -640,9 +694,11 @@
     "local_file": "data/lilypond/mutopia-1634.zip",
     "musicxml_local": "data/musicxml/mutopia-1634.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 549,
+    "musicxml_measures": 258,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1678,
+    "verified": false
   },
   {
     "id": 1635,
@@ -660,9 +716,11 @@
     "local_file": "data/lilypond/mutopia-1635.zip",
     "musicxml_local": "data/musicxml/mutopia-1635.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 706,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 814,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 4005,
+    "verified": false
   },
   {
     "id": 1644,
@@ -680,9 +738,11 @@
     "local_file": "data/lilypond/mutopia-1644.zip",
     "musicxml_local": "data/musicxml/mutopia-1644.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 185,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 1036,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 4141,
+    "verified": true
   },
   {
     "id": 1680,
@@ -700,9 +760,11 @@
     "local_file": "data/lilypond/mutopia-1680.zip",
     "musicxml_local": "data/musicxml/mutopia-1680.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 322,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 325,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 2272,
+    "verified": true
   },
   {
     "id": 1697,
@@ -771,9 +833,11 @@
     "local_file": "data/lilypond/mutopia-1700.ly",
     "musicxml_local": "data/musicxml/mutopia-1700.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 44,
+    "musicxml_measures": 43,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 138,
+    "verified": true
   },
   {
     "id": 1730,
@@ -791,9 +855,11 @@
     "local_file": "data/lilypond/mutopia-1730.ly",
     "musicxml_local": "data/musicxml/mutopia-1730.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 129,
+    "musicxml_measures": 121,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 798,
+    "verified": true
   },
   {
     "id": 1733,
@@ -811,9 +877,11 @@
     "local_file": "data/lilypond/mutopia-1733.ly",
     "musicxml_local": "data/musicxml/mutopia-1733.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 325,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 332,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 2044,
+    "verified": true
   },
   {
     "id": 1737,
@@ -831,9 +899,11 @@
     "local_file": "data/lilypond/mutopia-1737.ly",
     "musicxml_local": "data/musicxml/mutopia-1737.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 393,
+    "musicxml_measures": 387,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 470,
+    "verified": false
   },
   {
     "id": 1774,
@@ -851,9 +921,11 @@
     "local_file": "data/lilypond/mutopia-1774.ly",
     "musicxml_local": "data/musicxml/mutopia-1774.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 99,
+    "musicxml_measures": 130,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 127,
+    "verified": false
   },
   {
     "id": 1781,
@@ -871,9 +943,11 @@
     "local_file": "data/lilypond/mutopia-1781.zip",
     "musicxml_local": "data/musicxml/mutopia-1781.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 230,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 229,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 1261,
+    "verified": true
   },
   {
     "id": 1785,
@@ -891,9 +965,11 @@
     "local_file": "data/lilypond/mutopia-1785.ly",
     "musicxml_local": "data/musicxml/mutopia-1785.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 88,
+    "musicxml_measures": 89,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 437,
+    "verified": true
   },
   {
     "id": 180,
@@ -911,9 +987,11 @@
     "local_file": "data/lilypond/mutopia-180.zip",
     "musicxml_local": "data/musicxml/mutopia-180.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 413,
+    "musicxml_measures": 419,
     "musicxml_movements": 8,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 3598,
+    "verified": false
   },
   {
     "id": 1855,
@@ -948,9 +1026,11 @@
     "local_file": "data/lilypond/mutopia-1856.zip",
     "musicxml_local": "data/musicxml/mutopia-1856.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 151,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 153,
+    "musicxml_movements": 2,
+    "conversion_status": "ok",
+    "musicxml_notes": 1000,
+    "verified": false
   },
   {
     "id": 1857,
@@ -968,9 +1048,11 @@
     "local_file": "data/lilypond/mutopia-1857.zip",
     "musicxml_local": "data/musicxml/mutopia-1857.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 199,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 203,
+    "musicxml_movements": 2,
+    "conversion_status": "ok",
+    "musicxml_notes": 1200,
+    "verified": true
   },
   {
     "id": 1858,
@@ -988,9 +1070,11 @@
     "local_file": "data/lilypond/mutopia-1858.zip",
     "musicxml_local": "data/musicxml/mutopia-1858.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 186,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 190,
+    "musicxml_movements": 2,
+    "conversion_status": "ok",
+    "musicxml_notes": 1023,
+    "verified": false
   },
   {
     "id": 1859,
@@ -1008,9 +1092,11 @@
     "local_file": "data/lilypond/mutopia-1859.zip",
     "musicxml_local": "data/musicxml/mutopia-1859.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 200,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 202,
+    "musicxml_movements": 2,
+    "conversion_status": "ok",
+    "musicxml_notes": 1380,
+    "verified": false
   },
   {
     "id": 1860,
@@ -1028,9 +1114,11 @@
     "local_file": "data/lilypond/mutopia-1860.zip",
     "musicxml_local": "data/musicxml/mutopia-1860.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 196,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 201,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 1145,
+    "verified": false
   },
   {
     "id": 1889,
@@ -1048,9 +1136,11 @@
     "local_file": "data/lilypond/mutopia-1889.ly",
     "musicxml_local": "data/musicxml/mutopia-1889.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 36,
+    "musicxml_measures": 18,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 280,
+    "verified": true
   },
   {
     "id": 189,
@@ -1068,9 +1158,11 @@
     "local_file": "data/lilypond/mutopia-189.zip",
     "musicxml_local": "data/musicxml/mutopia-189.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 44,
+    "musicxml_measures": 45,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 346,
+    "verified": true
   },
   {
     "id": 1890,
@@ -1088,9 +1180,11 @@
     "local_file": "data/lilypond/mutopia-1890.ly",
     "musicxml_local": "data/musicxml/mutopia-1890.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 14,
+    "musicxml_measures": 28,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 199,
+    "verified": false
   },
   {
     "id": 1894,
@@ -1108,9 +1202,11 @@
     "local_file": "data/lilypond/mutopia-1894.ly",
     "musicxml_local": "data/musicxml/mutopia-1894.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 37,
+    "musicxml_measures": 111,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 139,
+    "verified": false
   },
   {
     "id": 1948,
@@ -1129,8 +1225,10 @@
     "musicxml_local": "data/musicxml/mutopia-1948.mxl",
     "musicxml_part": "Violin",
     "musicxml_measures": 209,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 1146,
+    "verified": true
   },
   {
     "id": 1949,
@@ -1148,9 +1246,11 @@
     "local_file": "data/lilypond/mutopia-1949.zip",
     "musicxml_local": "data/musicxml/mutopia-1949.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 112,
+    "musicxml_measures": 135,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 344,
+    "verified": true
   },
   {
     "id": 1950,
@@ -1168,9 +1268,11 @@
     "local_file": "data/lilypond/mutopia-1950.zip",
     "musicxml_local": "data/musicxml/mutopia-1950.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 98,
+    "musicxml_measures": 99,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 813,
+    "verified": true
   },
   {
     "id": 1952,
@@ -1188,9 +1290,11 @@
     "local_file": "data/lilypond/mutopia-1952.zip",
     "musicxml_local": "data/musicxml/mutopia-1952.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 2634,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 2341,
+    "musicxml_movements": 8,
+    "conversion_status": "ok",
+    "musicxml_notes": 8737,
+    "verified": false
   },
   {
     "id": 1999,
@@ -1208,9 +1312,11 @@
     "local_file": "data/lilypond/mutopia-1999.ly",
     "musicxml_local": "data/musicxml/mutopia-1999.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 100,
+    "musicxml_measures": 101,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1536,
+    "verified": false
   },
   {
     "id": 2000,
@@ -1228,9 +1334,11 @@
     "local_file": "data/lilypond/mutopia-2000.ly",
     "musicxml_local": "data/musicxml/mutopia-2000.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 189,
+    "musicxml_measures": 199,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1303,
+    "verified": false
   },
   {
     "id": 2047,
@@ -1248,9 +1356,11 @@
     "local_file": "data/lilypond/mutopia-2047.zip",
     "musicxml_local": "data/musicxml/mutopia-2047.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 57,
+    "musicxml_measures": 58,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 593,
+    "verified": true
   },
   {
     "id": 2048,
@@ -1304,8 +1414,10 @@
     "conversion_detail": "",
     "musicxml_local": "data/musicxml/mutopia-2051.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 358,
-    "musicxml_movements": 3
+    "musicxml_measures": 362,
+    "musicxml_movements": 3,
+    "musicxml_notes": 2757,
+    "verified": false
   },
   {
     "id": 2115,
@@ -1323,9 +1435,11 @@
     "local_file": "data/lilypond/mutopia-2115.zip",
     "musicxml_local": "data/musicxml/mutopia-2115.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 136,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 141,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 1170,
+    "verified": true
   },
   {
     "id": 2116,
@@ -1343,9 +1457,11 @@
     "local_file": "data/lilypond/mutopia-2116.zip",
     "musicxml_local": "data/musicxml/mutopia-2116.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 21,
+    "musicxml_measures": 22,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 272,
+    "verified": true
   },
   {
     "id": 2117,
@@ -1364,8 +1480,10 @@
     "musicxml_local": "data/musicxml/mutopia-2117.mxl",
     "musicxml_part": "Violin",
     "musicxml_measures": 225,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 780,
+    "verified": true
   },
   {
     "id": 2118,
@@ -1383,9 +1501,11 @@
     "local_file": "data/lilypond/mutopia-2118.zip",
     "musicxml_local": "data/musicxml/mutopia-2118.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 111,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 115,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 654,
+    "verified": true
   },
   {
     "id": 2135,
@@ -1404,8 +1524,10 @@
     "musicxml_local": "data/musicxml/mutopia-2135.mxl",
     "musicxml_part": "Violin",
     "musicxml_measures": 243,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 1034,
+    "verified": true
   },
   {
     "id": 2145,
@@ -1440,9 +1562,11 @@
     "local_file": "data/lilypond/mutopia-2167.ly",
     "musicxml_local": "data/musicxml/mutopia-2167.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 74,
+    "musicxml_measures": 75,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 211,
+    "verified": true
   },
   {
     "id": 2212,
@@ -1460,9 +1584,11 @@
     "local_file": "data/lilypond/mutopia-2212.zip",
     "musicxml_local": "data/musicxml/mutopia-2212.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 20,
+    "musicxml_measures": 21,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 122,
+    "verified": true
   },
   {
     "id": 2229,
@@ -1514,9 +1640,11 @@
     "local_file": "data/lilypond/mutopia-2231.zip",
     "musicxml_local": "data/musicxml/mutopia-2231.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 185,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 188,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 1014,
+    "verified": true
   },
   {
     "id": 245,
@@ -1534,9 +1662,11 @@
     "local_file": "data/lilypond/mutopia-245.zip",
     "musicxml_local": "data/musicxml/mutopia-245.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 721,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 724,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 2856,
+    "verified": true
   },
   {
     "id": 247,
@@ -1571,9 +1701,11 @@
     "local_file": "data/lilypond/mutopia-248.zip",
     "musicxml_local": "data/musicxml/mutopia-248.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 220,
-    "musicxml_movements": 3,
-    "conversion_status": "ok"
+    "musicxml_measures": 227,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 1394,
+    "verified": true
   },
   {
     "id": 249,
@@ -1593,7 +1725,9 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 103,
     "musicxml_movements": 3,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 580,
+    "verified": true
   },
   {
     "id": 250,
@@ -1630,7 +1764,9 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 49,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 274,
+    "verified": true
   },
   {
     "id": 252,
@@ -1650,7 +1786,9 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 41,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 176,
+    "verified": true
   },
   {
     "id": 253,
@@ -1668,9 +1806,11 @@
     "local_file": "data/lilypond/mutopia-253.zip",
     "musicxml_local": "data/musicxml/mutopia-253.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 28,
+    "musicxml_measures": 29,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 118,
+    "verified": true
   },
   {
     "id": 255,
@@ -1707,7 +1847,9 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 50,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 182,
+    "verified": true
   },
   {
     "id": 260,
@@ -1725,9 +1867,11 @@
     "local_file": "data/lilypond/mutopia-260.zip",
     "musicxml_local": "data/musicxml/mutopia-260.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 28,
+    "musicxml_measures": 29,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 93,
+    "verified": true
   },
   {
     "id": 266,
@@ -1747,7 +1891,9 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 99,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 724,
+    "verified": true
   },
   {
     "id": 273,
@@ -1765,9 +1911,11 @@
     "local_file": "data/lilypond/mutopia-273.zip",
     "musicxml_local": "data/musicxml/mutopia-273.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 411,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 413,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 2397,
+    "verified": true
   },
   {
     "id": 274,
@@ -1786,8 +1934,10 @@
     "musicxml_local": "data/musicxml/mutopia-274.mxl",
     "musicxml_part": "Violin",
     "musicxml_measures": 709,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 2776,
+    "verified": true
   },
   {
     "id": 277,
@@ -1805,9 +1955,11 @@
     "local_file": "data/lilypond/mutopia-277.zip",
     "musicxml_local": "data/musicxml/mutopia-277.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 732,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 733,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 2945,
+    "verified": true
   },
   {
     "id": 278,
@@ -1825,9 +1977,11 @@
     "local_file": "data/lilypond/mutopia-278.zip",
     "musicxml_local": "data/musicxml/mutopia-278.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 825,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 827,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 3026,
+    "verified": true
   },
   {
     "id": 279,
@@ -1845,9 +1999,11 @@
     "local_file": "data/lilypond/mutopia-279.zip",
     "musicxml_local": "data/musicxml/mutopia-279.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 882,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 887,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 3703,
+    "verified": true
   },
   {
     "id": 281,
@@ -1865,9 +2021,11 @@
     "local_file": "data/lilypond/mutopia-281.zip",
     "musicxml_local": "data/musicxml/mutopia-281.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 186,
+    "musicxml_measures": 94,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 291,
+    "verified": true
   },
   {
     "id": 29,
@@ -1885,9 +2043,11 @@
     "local_file": "data/lilypond/mutopia-29.zip",
     "musicxml_local": "data/musicxml/mutopia-29.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 385,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 393,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 3754,
+    "verified": true
   },
   {
     "id": 298,
@@ -1905,9 +2065,11 @@
     "local_file": "data/lilypond/mutopia-298.zip",
     "musicxml_local": "data/musicxml/mutopia-298.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 105,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 257,
+    "musicxml_movements": 6,
+    "conversion_status": "ok",
+    "musicxml_notes": 1134,
+    "verified": false
   },
   {
     "id": 3,
@@ -1925,9 +2087,11 @@
     "local_file": "data/lilypond/mutopia-3.zip",
     "musicxml_local": "data/musicxml/mutopia-3.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 292,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 296,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 2834,
+    "verified": true
   },
   {
     "id": 301,
@@ -1979,9 +2143,11 @@
     "local_file": "data/lilypond/mutopia-322.zip",
     "musicxml_local": "data/musicxml/mutopia-322.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 447,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 450,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 2173,
+    "verified": true
   },
   {
     "id": 323,
@@ -1999,9 +2165,11 @@
     "local_file": "data/lilypond/mutopia-323.zip",
     "musicxml_local": "data/musicxml/mutopia-323.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 205,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 210,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 1374,
+    "verified": true
   },
   {
     "id": 325,
@@ -2019,9 +2187,11 @@
     "local_file": "data/lilypond/mutopia-325.zip",
     "musicxml_local": "data/musicxml/mutopia-325.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 326,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 331,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 2016,
+    "verified": true
   },
   {
     "id": 332,
@@ -2039,9 +2209,11 @@
     "local_file": "data/lilypond/mutopia-332.zip",
     "musicxml_local": "data/musicxml/mutopia-332.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 274,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 280,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 1550,
+    "verified": true
   },
   {
     "id": 333,
@@ -2060,8 +2232,10 @@
     "musicxml_local": "data/musicxml/mutopia-333.mxl",
     "musicxml_part": "Violin",
     "musicxml_measures": 225,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 658,
+    "verified": true
   },
   {
     "id": 336,
@@ -2079,9 +2253,11 @@
     "local_file": "data/lilypond/mutopia-336.zip",
     "musicxml_local": "data/musicxml/mutopia-336.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 327,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 331,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 1937,
+    "verified": true
   },
   {
     "id": 337,
@@ -2099,9 +2275,11 @@
     "local_file": "data/lilypond/mutopia-337.zip",
     "musicxml_local": "data/musicxml/mutopia-337.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 547,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 550,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 2637,
+    "verified": true
   },
   {
     "id": 342,
@@ -2119,9 +2297,11 @@
     "local_file": "data/lilypond/mutopia-342.zip",
     "musicxml_local": "data/musicxml/mutopia-342.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 921,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 1110,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 5375,
+    "verified": false
   },
   {
     "id": 344,
@@ -2139,9 +2319,11 @@
     "local_file": "data/lilypond/mutopia-344.zip",
     "musicxml_local": "data/musicxml/mutopia-344.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 98,
+    "musicxml_measures": 99,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 529,
+    "verified": true
   },
   {
     "id": 346,
@@ -2159,9 +2341,11 @@
     "local_file": "data/lilypond/mutopia-346.zip",
     "musicxml_local": "data/musicxml/mutopia-346.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 486,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 490,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 2188,
+    "verified": true
   },
   {
     "id": 350,
@@ -2179,9 +2363,11 @@
     "local_file": "data/lilypond/mutopia-350.zip",
     "musicxml_local": "data/musicxml/mutopia-350.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 317,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 320,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 999,
+    "verified": true
   },
   {
     "id": 351,
@@ -2199,9 +2385,11 @@
     "local_file": "data/lilypond/mutopia-351.zip",
     "musicxml_local": "data/musicxml/mutopia-351.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 234,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 237,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 1454,
+    "verified": true
   },
   {
     "id": 364,
@@ -2219,9 +2407,11 @@
     "local_file": "data/lilypond/mutopia-364.zip",
     "musicxml_local": "data/musicxml/mutopia-364.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 69,
+    "musicxml_measures": 68,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 701,
+    "verified": true
   },
   {
     "id": 377,
@@ -2239,9 +2429,11 @@
     "local_file": "data/lilypond/mutopia-377.zip",
     "musicxml_local": "data/musicxml/mutopia-377.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 308,
+    "musicxml_measures": 310,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1643,
+    "verified": true
   },
   {
     "id": 448,
@@ -2278,7 +2470,9 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 95,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 503,
+    "verified": true
   },
   {
     "id": 466,
@@ -2296,9 +2490,11 @@
     "local_file": "data/lilypond/mutopia-466.zip",
     "musicxml_local": "data/musicxml/mutopia-466.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 1143,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 988,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 3217,
+    "verified": true
   },
   {
     "id": 473,
@@ -2316,9 +2512,11 @@
     "local_file": "data/lilypond/mutopia-473.zip",
     "musicxml_local": "data/musicxml/mutopia-473.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 61,
+    "musicxml_measures": 64,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 100,
+    "verified": true
   },
   {
     "id": 499,
@@ -2336,9 +2534,11 @@
     "local_file": "data/lilypond/mutopia-499.zip",
     "musicxml_local": "data/musicxml/mutopia-499.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 760,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 763,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 2611,
+    "verified": false
   },
   {
     "id": 510,
@@ -2358,7 +2558,9 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 19,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 114,
+    "verified": true
   },
   {
     "id": 529,
@@ -2376,9 +2578,11 @@
     "local_file": "data/lilypond/mutopia-529.ly",
     "musicxml_local": "data/musicxml/mutopia-529.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 33,
+    "musicxml_measures": 35,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 241,
+    "verified": true
   },
   {
     "id": 540,
@@ -2396,9 +2600,11 @@
     "local_file": "data/lilypond/mutopia-540.ly",
     "musicxml_local": "data/musicxml/mutopia-540.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 152,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 156,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 853,
+    "verified": true
   },
   {
     "id": 547,
@@ -2416,9 +2622,11 @@
     "local_file": "data/lilypond/mutopia-547.zip",
     "musicxml_local": "data/musicxml/mutopia-547.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 347,
+    "musicxml_measures": 350,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1437,
+    "verified": true
   },
   {
     "id": 548,
@@ -2436,9 +2644,11 @@
     "local_file": "data/lilypond/mutopia-548.zip",
     "musicxml_local": "data/musicxml/mutopia-548.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 310,
+    "musicxml_measures": 468,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 914,
+    "verified": false
   },
   {
     "id": 553,
@@ -2475,7 +2685,9 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 314,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 967,
+    "verified": true
   },
   {
     "id": 571,
@@ -2493,9 +2705,11 @@
     "local_file": "data/lilypond/mutopia-571.zip",
     "musicxml_local": "data/musicxml/mutopia-571.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 324,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 329,
+    "musicxml_movements": 3,
+    "conversion_status": "ok",
+    "musicxml_notes": 1030,
+    "verified": false
   },
   {
     "id": 594,
@@ -2513,9 +2727,11 @@
     "local_file": "data/lilypond/mutopia-594.zip",
     "musicxml_local": "data/musicxml/mutopia-594.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 1526,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 1636,
+    "musicxml_movements": 7,
+    "conversion_status": "ok",
+    "musicxml_notes": 4892,
+    "verified": true
   },
   {
     "id": 595,
@@ -2533,9 +2749,11 @@
     "local_file": "data/lilypond/mutopia-595.zip",
     "musicxml_local": "data/musicxml/mutopia-595.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 276,
+    "musicxml_measures": 283,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 874,
+    "verified": true
   },
   {
     "id": 612,
@@ -2553,9 +2771,11 @@
     "local_file": "data/lilypond/mutopia-612.zip",
     "musicxml_local": "data/musicxml/mutopia-612.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 1290,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 1102,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 4512,
+    "verified": false
   },
   {
     "id": 652,
@@ -2573,9 +2793,11 @@
     "local_file": "data/lilypond/mutopia-652.zip",
     "musicxml_local": "data/musicxml/mutopia-652.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 116,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 122,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 1035,
+    "verified": true
   },
   {
     "id": 654,
@@ -2593,9 +2815,11 @@
     "local_file": "data/lilypond/mutopia-654.zip",
     "musicxml_local": "data/musicxml/mutopia-654.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 172,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 177,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 1591,
+    "verified": true
   },
   {
     "id": 686,
@@ -2630,9 +2854,11 @@
     "local_file": "data/lilypond/mutopia-790.zip",
     "musicxml_local": "data/musicxml/mutopia-790.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 296,
+    "musicxml_measures": 297,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1430,
+    "verified": true
   },
   {
     "id": 791,
@@ -2650,9 +2876,11 @@
     "local_file": "data/lilypond/mutopia-791.zip",
     "musicxml_local": "data/musicxml/mutopia-791.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 261,
+    "musicxml_measures": 262,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 801,
+    "verified": true
   },
   {
     "id": 792,
@@ -2670,9 +2898,11 @@
     "local_file": "data/lilypond/mutopia-792.zip",
     "musicxml_local": "data/musicxml/mutopia-792.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 167,
+    "musicxml_measures": 169,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 647,
+    "verified": true
   },
   {
     "id": 793,
@@ -2690,9 +2920,11 @@
     "local_file": "data/lilypond/mutopia-793.zip",
     "musicxml_local": "data/musicxml/mutopia-793.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 278,
+    "musicxml_measures": 280,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1203,
+    "verified": true
   },
   {
     "id": 80,
@@ -2712,7 +2944,9 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 141,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 354,
+    "verified": true
   },
   {
     "id": 833,
@@ -2730,9 +2964,11 @@
     "local_file": "data/lilypond/mutopia-833.zip",
     "musicxml_local": "data/musicxml/mutopia-833.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 1011,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 1109,
+    "musicxml_movements": 4,
+    "conversion_status": "ok",
+    "musicxml_notes": 2350,
+    "verified": false
   },
   {
     "id": 891,
@@ -2750,9 +2986,11 @@
     "local_file": "data/lilypond/mutopia-891.zip",
     "musicxml_local": "data/musicxml/mutopia-891.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 564,
+    "musicxml_measures": 565,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1881,
+    "verified": false
   },
   {
     "id": 900,
@@ -2787,9 +3025,11 @@
     "local_file": "data/lilypond/mutopia-911.zip",
     "musicxml_local": "data/musicxml/mutopia-911.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 102,
+    "musicxml_measures": 104,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 832,
+    "verified": true
   },
   {
     "id": 922,
@@ -2809,8 +3049,10 @@
     "conversion_detail": 1,
     "musicxml_local": "data/musicxml/mutopia-922.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 778,
-    "musicxml_movements": 1
+    "musicxml_measures": 776,
+    "musicxml_movements": 1,
+    "musicxml_notes": 2858,
+    "verified": true
   },
   {
     "id": 923,
@@ -2828,9 +3070,11 @@
     "local_file": "data/lilypond/mutopia-923.zip",
     "musicxml_local": "data/musicxml/mutopia-923.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 714,
+    "musicxml_measures": 728,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 2198,
+    "verified": true
   },
   {
     "id": 929,
@@ -2848,9 +3092,11 @@
     "local_file": "data/lilypond/mutopia-929.zip",
     "musicxml_local": "data/musicxml/mutopia-929.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 1169,
-    "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "musicxml_measures": 1189,
+    "musicxml_movements": 20,
+    "conversion_status": "ok",
+    "musicxml_notes": 9533,
+    "verified": true
   },
   {
     "id": 93,
@@ -2868,9 +3114,11 @@
     "local_file": "data/lilypond/mutopia-93.ly",
     "musicxml_local": "data/musicxml/mutopia-93.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 145,
+    "musicxml_measures": 73,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 539,
+    "verified": true
   },
   {
     "id": 930,
@@ -2888,9 +3136,11 @@
     "local_file": "data/lilypond/mutopia-930.zip",
     "musicxml_local": "data/musicxml/mutopia-930.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 83,
+    "musicxml_measures": 84,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 247,
+    "verified": true
   },
   {
     "id": 94,
@@ -2910,7 +3160,9 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 152,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 690,
+    "verified": true
   },
   {
     "id": 944,
@@ -2928,9 +3180,11 @@
     "local_file": "data/lilypond/mutopia-944.zip",
     "musicxml_local": "data/musicxml/mutopia-944.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 92,
+    "musicxml_measures": 93,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 598,
+    "verified": true
   },
   {
     "id": 945,
@@ -2948,9 +3202,11 @@
     "local_file": "data/lilypond/mutopia-945.zip",
     "musicxml_local": "data/musicxml/mutopia-945.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 254,
+    "musicxml_measures": 255,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1393,
+    "verified": true
   },
   {
     "id": 946,
@@ -2968,9 +3224,11 @@
     "local_file": "data/lilypond/mutopia-946.zip",
     "musicxml_local": "data/musicxml/mutopia-946.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 328,
+    "musicxml_measures": 331,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1038,
+    "verified": true
   },
   {
     "id": 95,
@@ -2988,9 +3246,11 @@
     "local_file": "data/lilypond/mutopia-95.ly",
     "musicxml_local": "data/musicxml/mutopia-95.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 36,
+    "musicxml_measures": 37,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 424,
+    "verified": true
   },
   {
     "id": 990,
@@ -3008,9 +3268,11 @@
     "local_file": "data/lilypond/mutopia-990.zip",
     "musicxml_local": "data/musicxml/mutopia-990.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 535,
+    "musicxml_measures": 536,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 3259,
+    "verified": true
   },
   {
     "id": 995,
@@ -3028,9 +3290,11 @@
     "local_file": "data/lilypond/mutopia-995.zip",
     "musicxml_local": "data/musicxml/mutopia-995.mxl",
     "musicxml_part": "Violin",
-    "musicxml_measures": 77,
+    "musicxml_measures": 78,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1242,
+    "verified": true
   },
   {
     "id": 996,
@@ -3050,6 +3314,8 @@
     "musicxml_part": "Violin",
     "musicxml_measures": 118,
     "musicxml_movements": 1,
-    "conversion_status": "ok"
+    "conversion_status": "ok",
+    "musicxml_notes": 1448,
+    "verified": true
   }
 ]
