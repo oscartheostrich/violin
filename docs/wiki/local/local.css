@@ -1,0 +1,4 @@
+/* local.css — style overrides for this wiki, loaded after the engine stylesheet */
+:root {
+  --accent: #5b9bd5;
+}

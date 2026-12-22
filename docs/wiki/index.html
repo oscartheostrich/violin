@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小提琴谱库</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cstyle%3E.bg%7Bfill%3A%235b9bd5%7D%40media%20%28prefers-color-scheme%3A%20dark%29%7B.bg%7Bfill%3A%232a2a2a%7D%7D%3C%2Fstyle%3E%3Crect%20class%3D%22bg%22%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%228%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-size%3D%2240%22%20font-family%3D%22system-ui%22%20fill%3D%22%23fff%22%3Ev%3C%2Ftext%3E%3C%2Fsvg%3E">
+
+<!-- CDN base: local js/css 404s fall back here automatically (local dev is handled by serve.js fallback; CDN is only used for static deployment) -->
+<meta name="cdn-base" content="https://baojie.github.io/memex/dist">
+
+<!-- Overlay version stamp (local-version): publish.sh rewrites the line below
+     from the content hash of docs/wiki/local/. A wiki that has never published
+     keeps the empty value and behaves exactly as it did before versioning.
+     Why the overlay needs its own stamp: see css/README.md#local-version-stamp
+     and ref/spec/sys-deploy-dist-freshness.md R4. -->
+<script>/*LOCAL-VERSION-STAMP*/window.__localVersion='';window.__localImports={};</script>
+
+<!-- Import map: local uses ./plugins/ (serve.js fallback), production uses CDN.
+     document.write ensures the importmap is injected before any type="module" scripts.
+     ⚠️ This block MUST stay identical to wiki/public/index.html — the runtime-form
+     detection lives in both files, and a fix landing in only one of them means every
+     newly created wiki gets the pre-fix version
+     (ref/spec/sys-deploy-url-resolution.md R8, memex#1425 / #248 / #269). -->
+<script>
+(function () {
+  var h = location.hostname;
+  // The runtime form is decided by the server-injected window.__LOCAL__: serve.js
+  // injects an inline script tag setting window.__LOCAL__=true into the HTML
+  // response, before this block.
+  // ⛔ No literal script end tag may appear anywhere inside this block (comments and
+  //    strings included) — the HTML parser does not understand JS comments, and the
+  //    first </ + script> sequence terminates the block unconditionally (#1450).
+  // Guessing from location.hostname never stops being incomplete —
+  // the allowlist first missed RFC 1918 (#248), then CGNAT 100.64.0.0/10 (#269).
+  // Static deployment has no serve.js → flag undefined → CDN. (R7)
+  // Plain IPv4 check, inline: an external library here (ipaddr.js from jsdelivr)
+  // was one more blocking cross-border request on every page load.
+  function isLan(ip) {
+    var m = /^(\d+)\.(\d+)\.\d+\.\d+$/.exec(ip);
+    if (!m) return false;
+    var a = +m[1], b = +m[2];
+    return a === 10                          // 10.0.0.0/8
+      || (a === 172 && b >= 16 && b <= 31)   // 172.16.0.0/12
+      || (a === 192 && b === 168)            // 192.168.0.0/16
+      || (a === 100 && b >= 64 && b <= 127); // 100.64.0.0/10 (CGNAT)
+  }
+  var local = window.__LOCAL__ === true
+    || h === 'localhost' || h === '127.0.0.1' || h === '::1'
+    || isLan(h);
+  // './plugins/' (not '/plugins/'): relative to the document, so a wiki deployed
+  // under a sub-path resolves it inside the site. (R1)
+  var plugins = local ? './plugins/' : 'https://baojie.github.io/memex/dist/plugins/';
+  // Local override modules get a per-file ?v=: publish.sh stamps the addresses into
+  // window.__localImports (content hash). An import map prefix key must map to an
+  // address ending in '/', so the prefix mapping itself cannot carry a query string —
+  // the version lives on the exact entries; the prefix stays as a fallback for files
+  // that have never been published, or were added after the last stamp.
+  var imports = {};
+  var li = window.__localImports || {};
+  for (var k in li) imports[k] = li[k];
+  imports['@wiki/local/'] = './local/';   // fallback prefix: must end with '/', so no ?v=
+  imports['@wiki/plugins/'] = plugins;
+  var map = JSON.stringify({ imports: imports });
+  document.write('<script type="importmap">' + map + '<' + '/script>');
+}());
+</script>
+
+<!-- markdown-it, js-yaml and KaTeX are loaded by the engine itself
+     (js/vendor-loader.js): this site's vendor/ -> cdn-base/vendor/ -> jsdelivr,
+     so one unreachable CDN cannot blank the page (memex#2523). -->
+
+<!-- Engine stylesheet: local dev is served by serve.js falling back to $MEMEX_ROOT/wiki/public/; falls back to CDN for static deployment -->
+<!-- ⚠️ href must be css/main.css — do NOT change it to memex.min.css.
+     memex.min.css only exists on the CDN, not in the fallback directory.
+     Using memex.min.css would make local dev always trigger onerror and load
+     from the CDN, silently breaking every local override. -->
+<link id="main-css" rel="stylesheet" href="css/main.css"
+      onerror="var me=this;me.onerror=null;var cdn=document.querySelector('meta[name=cdn-base]').content;fetch(cdn+'/dist-version.json').then(function(r){return r.json();}).then(function(v){me.href=cdn+'/css/'+v.css;}).catch(function(){me.href=cdn+'/css/memex.min.css';});">
+
+<!-- local/local.css (?v= from the local-version stamp above, memex#1306) — local override,
+     appended dynamically so it comes after the engine stylesheet. -->
+<script>
+(function() {
+  var el = document.createElement('link');
+  el.rel = 'stylesheet';
+  el.href = './local/local.css' + (window.__localVersion ? '?v=' + window.__localVersion : '');
+  document.head.appendChild(el);
+}());
+</script>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="#" class="brand">violin</a>
+    <form class="topnav-search" id="topnav-form">
+      <input id="topnav-q" name="q" type="search"
+             placeholder="搜索页面名称或别名…" data-i18n-placeholder="search_placeholder"
+             autocomplete="off" list="topnav-pages">
+      <datalist id="topnav-pages"></datalist>
+    </form>
+    <span id="crumb" class="crumb"></span>
+    <span class="spacer"></span>
+    <a href="#Special%3AAllPages" class="topnav-link" data-i18n="all_pages">所有页面</a>
+    <a href="#Special%3AAll"      class="topnav-link" data-i18n="special_pages">特殊页面</a>
+    <a href="#Special%3ARandom"   class="topnav-link" data-i18n="random">随机页面</a>
+    <a href="#Special%3ARecent"   class="topnav-link" data-i18n="recent">最近修订</a>
+    <div class="settings-wrap">
+      <button id="settings-toggle" class="topnav-link topnav-btn" data-i18n="settings">设置</button>
+      <div id="settings-panel" class="settings-panel" hidden>
+        <label class="setting-item">
+          <input type="checkbox" id="setting-autolink">
+          <span data-i18n="auto_wikilink">自动链接</span>
+        </label>
+        <!-- The i18n plugin auto-injects a language selector here -->
+      </div>
+    </div>
+    <a href="#About" class="topnav-link" data-i18n="about">关于</a>
+    <span id="status" class="status"></span>
+  </div>
+</nav>
+
+<main class="page" id="page-root">
+  <aside class="toc-sidebar" id="toc-sidebar" hidden></aside>
+  <aside class="sidebar" id="sidebar" hidden>
+    <div class="infobox" id="infobox" hidden></div>
+    <figure class="sidebar-portrait" id="sidebar-portrait" hidden></figure>
+  </aside>
+  <article id="article">
+    <p class="loading" data-i18n="loading">载入中…</p>
+  </article>
+</main>
+
+<!-- ⚠️ Keep only this one <footer>. Engine plugins (page-footer, etc.) inject
+     category tags and other content into this footer via DOM manipulation at
+     runtime. Copying in a second <footer> will produce a duplicate footer at
+     the bottom of the page. -->
+<footer>
+  <small>
+    <span id="src-info"></span>
+    <span id="broken-info"></span>
+    <span class="footer-license">
+      violin
+    </span>
+  </small>
+</footer>
+
+<!-- Engine JS: local dev is served by serve.js falling back to $MEMEX_ROOT/wiki/public/; falls back to CDN for static deployment -->
+<!-- ⚠️ src must be js/core.js — do NOT change it to memex.min.js.
+     memex.min.js only exists on the CDN, not under local wiki/public/js/.
+     Using memex.min.js would make local dev always trigger onerror and load
+     the CDN version, silently breaking local source edits and making
+     debugging impossible. -->
+<script type="module" id="main-js" src="js/core.js"
+        onerror="
+          var cdn = document.querySelector('meta[name=cdn-base]').content;
+          fetch(cdn + '/dist-version.json')
+            .then(function(r){ return r.json(); })
+            .then(function(v){
+              var s = document.createElement('script');
+              s.type = 'module';
+              s.src = cdn + '/js/' + (v.js || 'memex.min.js');
+              document.head.appendChild(s);
+            })
+            .catch(function(){
+              var s = document.createElement('script');
+              s.type = 'module';
+              s.src = cdn + '/js/memex.min.js';
+              document.head.appendChild(s);
+            });
+        "></script>
+
+<!-- Settings panel toggle -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var toggle = document.getElementById('settings-toggle');
+  var panel  = document.getElementById('settings-panel');
+  if (!toggle || !panel) return;
+  toggle.addEventListener('click', function(e) {
+    e.stopPropagation();
+    panel.hidden = !panel.hidden;
+  });
+  document.addEventListener('click', function(e) {
+    if (!panel.hidden && !panel.contains(e.target) && e.target !== toggle) {
+      panel.hidden = true;
+    }
+  });
+});
+</script>
+
+<!-- Search box autocomplete -->
+<script>
+fetch('pages.lite.json').then(function(r){ return r.json(); }).then(function(data){
+  var dl = document.getElementById('topnav-pages');
+  var pages = data.pages ? Object.values(data.pages) : [];
+  var labelToId = {};
+  var seen = new Set();
+  function addOption(value){
+    if(seen.has(value))return;
+    seen.add(value);
+    var o = document.createElement('option'); o.value = value; dl.appendChild(o);
+  }
+  pages.forEach(function(p){
+    var label = p.label || p.id || '';
+    addOption(label);
+    labelToId[label] = p.id || label;
+    labelToId[p.id || label] = p.id || label;
+    (p.aliases||[]).forEach(function(a){
+      if(typeof a==='string'){
+        addOption(a);
+        labelToId[a]=p.id||label;
+      }
+    });
+  });
+  document.getElementById('topnav-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('topnav-q').value.trim();
+    if(!v)return;
+    var pid=labelToId[v];
+    location.hash=pid?encodeURIComponent(pid):encodeURIComponent('Special:AllPages')+'?s='+encodeURIComponent(v);
+  });
+}).catch(function(){
+  document.getElementById('topnav-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('topnav-q').value.trim();
+    if(v) location.hash=encodeURIComponent(v);
+  });
+});
+</script>
+
+</body>
+</html>
