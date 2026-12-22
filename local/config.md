@@ -11,3 +11,5 @@ CDN_BASE=https://baojie.github.io/memex/dist
 WIKI_NAME=小提琴谱库
 PRIMARY_COLOR=#7a1f1f
 PN_SCHEME=volume
+RFC_SPACE=violin
+CORPUS_PATH=corpus/raw
