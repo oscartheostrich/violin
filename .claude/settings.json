@@ -1,0 +1,60 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(git commit*)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git reset --hard*)",
+      "Bash(git checkout --*)",
+      "Bash(git checkout * -- *)",
+      "Bash(git restore*)",
+      "Bash(git add -A*)",
+      "Bash(git add .)",
+      "Bash(git add --all*)",
+      "Bash(cp * *memex*)",
+      "Bash(mv * *memex*)",
+      "Bash(rm *memex*)",
+      "Bash(mkdir *memex*)",
+      "Bash(touch *memex*)",
+      "Bash(chmod *memex*)",
+      "Bash(git -C *memex* commit*)",
+      "Bash(git -C *memex* push*)",
+      "Bash(git -C *memex* reset*)",
+      "Bash(python* *open* *memex* *'w'*)",
+      "Bash(python* *open* *memex* *'a'*)"
+    ],
+    "allow": [
+      "Bash(git status)",
+      "Bash(git log*)",
+      "Bash(git diff*)",
+      "Bash(git show*)",
+      "Bash(python3 wiki/scripts/*)",
+      "Bash(bash wiki/scripts/*)",
+      "Bash(\"$MEMEX_PYTHON\" wiki/scripts/*)",
+      "Bash(python3 \"$MEMEX_ROOT/wiki/scripts/*)",
+      "Bash(python3 $MEMEX_ROOT/wiki/scripts/*)",
+      "Bash(\"$MEMEX_PYTHON\" \"$MEMEX_ROOT/wiki/scripts/*)",
+      "Bash(bash \"$MEMEX_ROOT/wiki/scripts/*)",
+      "Bash(cat wiki/logs/butler/*)",
+      "Bash(git add ref/rfc/*)",
+      "Bash(git add logs/rfc/*)",
+      "Bash(git add logs/evolve/*)",
+      "Bash(git add .claude/skills/*)",
+      "Bash(./wiki-daemon.sh*)",
+      "Bash(node \"$MEMEX_ROOT/wiki/server/serve.js\"*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|NotebookEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/restrict_to_project.py\""
+          }
+        ]
+      }
+    ]
+  }
+}
