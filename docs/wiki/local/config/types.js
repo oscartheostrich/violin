@@ -68,14 +68,14 @@
 // — `type_<slug>` in the i18n table answers first, and the label is only the
 // fallback. See ref/spec/content-i18n.md §9.2.
 export const TYPE_LABELS = {
-  concept: { label: 'Concept', color: '#4a90d9' },
-  person: { label: 'Person', color: '#e8823a' },
-  event: { label: 'Event', color: '#e04d5a' },
-  place: { label: 'Place', color: '#27a97b' },
-  organization: { label: 'Organization', color: '#c9a227' },
-  meta: { label: 'System', color: '#27ae60' },   // meta pages (About/TOC)
-  chapter: { label: 'Chapter', color: '#6c7a89' },
-  list: { label: 'List', color: '#7f8c8d' },
+  concept: { label: '概念', color: '#4a90d9' },
+  person: { label: '人物', color: '#e8823a' },
+  event: { label: '事件', color: '#e04d5a' },
+  place: { label: '地点', color: '#27a97b' },
+  organization: { label: '组织', color: '#c9a227' },
+  meta: { label: '系统', color: '#27ae60' },   // meta pages (About/TOC)
+  chapter: { label: '章节', color: '#6c7a89' },
+  list: { label: '列表', color: '#7f8c8d' },
   // How deity / identity / life / ethnic-group / insight / skill came to be
   // registered: ./_README.md#types-js-new-types
   deity: { label: 'Deity', color: '#5b4b8a' },
