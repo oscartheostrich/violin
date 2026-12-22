@@ -1,0 +1,100 @@
+# ============================================================
+# Wiki 项目 .gitignore 通用模板
+# 适用于 MEMEX_ROOT 共享架构
+# ============================================================
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+package.json
+package-lock.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# 临时文件
+tmp/
+*.tmp
+
+# 项目内临时目录（替代 /tmp/）
+local/tmp/
+
+# 运行时锁文件
+*.lock
+logs/butler/*.lock
+.claude/scheduled_tasks.lock
+
+# 依赖锁文件是**产物不是运行时锁**，必须跟踪——上面的 `*.lock` 会连它们一起吞掉
+# （#647 第 1 项：`uv.lock` 被 `.gitignore:*.lock` 忽略，依赖版本无法复现）
+!uv.lock
+!poetry.lock
+!Cargo.lock
+
+# 运行时日志
+*.log
+logs/butler/*.log
+logs/wiki-server.log
+
+# 建页/改页临时证据文件（RFC-memex-0095，build_evidence_bundle.py 产出）
+logs/staging/
+
+# 提问模式证据全文：单题可达 2 MB，可由 data/evidence/ask-*.json + 语料重建
+# （ask_worker.evidence_bundles 只提交证据包）。证据包本身不可忽略，见文末。
+logs/ask/*.evidence.txt
+
+# 私有内容（草稿、本地笔记等）
+private/
+
+# Claude Code 本地覆盖（用户专属，不提交）
+# commands/ 与 skills/ 下多为指向 $MEMEX_ROOT 的 symlink，换机即失效，不入版本控制。
+# 本 wiki 自有的（非 symlink）skill/command 要跟踪，用 git add -f 显式加入。
+.claude/commands/
+.claude/skills/
+.claude/worktrees/
+.claude/settings.local.json
+
+# ============================================================
+# ⚠️  必须跟踪（MUST-TRACK）：以下路径禁止出现在 .gitignore 中
+# ============================================================
+# 下列路径及其子路径必须被 git 跟踪，禁止用 .gitignore 排除整目录。
+# 最终判据是 `git check-ignore -v --no-index <路径>` 不命中，不是只检查本文件文本。
+# `core.excludesFile`、`.git/info/exclude`、上层目录 `.gitignore` 同样参与计算；
+# 全局文件里一条裸 `local` / `data` 会匹配任意层级的同名目录。
+# 命中全局规则时不要改用户全局配置；在项目本文件末尾用精确 `!路径/` 与
+# `!路径/**` 收回，并确保被排除的父目录也逐层放回。
+# 如需豁免，须在 LAW.md 写明理由，且只能使用精确路径规则
+# （如 corpus/raw/secret.pdf），禁止通配整目录。
+#
+# ⛔ 语料**没有**「跟踪模式」这个选项：所有语料一律入库，不考虑版权
+#    （repo 大部分不公开）。见 templates/LAW.spec.md §二、
+#    ref/spec/data-corpus-ingest.md R7。
+#
+# 禁止 gitignore 的路径：
+#   local/                   — wiki 本地配置（CONSTITUTION §0.2 明确要求 git 跟踪）
+#   ref/                     — RFC 文件、规范文档
+#   logs/rfc/                — RFC 实施日志
+#   logs/daily/              — 每日工作日志
+#   logs/butler/queue.md     — butler 任务队列（注：logs/butler/*.log 可忽略，整目录不可忽略）
+#   corpus/                  — 原始语料：一律全量跟踪，`corpus/raw/**` 禁止 gitignore
+#                               （语料不在库中，后续 PN 引注、核验、重建全部无据可依）
+#   data/sentence_index/     — 句子级索引（核心数据资产）
+#   data/evidence/           — 证据包（语料派生资产，RFC-memex-0206；logs/staging/ 下的旧包仍可忽略）
+#   CLAUDE.md                — Claude 入口配置
+#   LAW.md                   — 本地法律
+#   CHANGELOG.md             — 变更日志
+#   README.md                — 项目说明
+#   BIOS.md                  — wiki 建设记录
+#   .gitignore               — 本文件本身
+# ============================================================
