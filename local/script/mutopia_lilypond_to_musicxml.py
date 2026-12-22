@@ -318,6 +318,40 @@ def _patch_python_ly():
         _cm.CreateMusicXML.tuplet_note = tuplet_note
         _cm.CreateMusicXML._grace_tuplet_fixed = True
 
+    # Inline duration scaling such as `c16*2/3` scales the written duration
+    # (and persists via prev_duration), but python-ly only emits
+    # <time-modification> for explicit \times/\tuplet/\scaleDurations.  A
+    # scaled note therefore carried a triplet <duration> with no
+    # time-modification, which MusicXML importers cannot interpret.  Derive
+    # the time-modification ratio from the duration scaling factor.
+    from ly.musicxml import xml_objs as _xo
+    if not getattr(_xo.IterateXmlObjs, '_scaled_tm_fixed', False):
+        _orig_gener_xml_mus = _xo.IterateXmlObjs.gener_xml_mus
+        def gener_xml_mus(self, obj):
+            _orig_gener_xml_mus(self, obj)
+            if (isinstance(obj, _xo.BarNote)
+                    or (isinstance(obj, _xo.BarRest)
+                        and not getattr(obj, 'skip', False))):
+                dur = getattr(obj, 'duration', None)
+                if dur and len(dur) > 1 and dur[1] != 1:
+                    from fractions import Fraction
+                    try:
+                        scaling = (dur[1] if isinstance(dur[1], Fraction)
+                                   else Fraction(dur[1]))
+                    except Exception:
+                        scaling = Fraction(1, 1)
+                    if scaling != 1:
+                        note = getattr(self.musxml, 'current_note', None)
+                        if note is not None and note.find('duration') is not None:
+                            tm = self.musxml.get_time_modify()
+                            ratio = (scaling.denominator, scaling.numerator)
+                            if tm is None:
+                                self.musxml.add_time_modify(ratio)
+                            else:
+                                self.musxml.adjust_time_modify(tm, ratio)
+        _xo.IterateXmlObjs.gener_xml_mus = gener_xml_mus
+        _xo.IterateXmlObjs._scaled_tm_fixed = True
+
     if not getattr(_cm.CreateMusicXML, '_pickup_implicit_fixed', False):
         _orig_create_measure = _cm.CreateMusicXML.create_measure
         def create_measure(self, pickup=False, **bar_attrs):
