@@ -86,4 +86,8 @@ export const TYPE_LABELS = {
   // engine must know them (data-page-taxonomy §R2 "the producer registers").
   insight: { label: 'Insight', color: '#8e6fd8' },  // GRW70/GRW99/GRW103/GRW75/ANA2
   skill: { label: 'Method', color: '#d9709a' },    // SKL1/MTD1/SCN4/GRW100
+  work: { label: '作品', color: '#8c5a3c' },
+  composer: { label: '作曲家', color: '#b03a2e' },
+  collection: { label: '曲集', color: '#6c3483' },
+  overview: { label: '综述', color: '#5d6d7e' },
 };

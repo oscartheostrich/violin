@@ -9,4 +9,4 @@ PORT=1685
 PORT_REASON=1685 年巴赫与亨德尔出生——小提琴古典曲库的两大支柱
 CDN_BASE=https://baojie.github.io/memex/dist
 WIKI_NAME=小提琴谱库
-PRIMARY_COLOR=#5b9bd5
+PRIMARY_COLOR=#7a1f1f

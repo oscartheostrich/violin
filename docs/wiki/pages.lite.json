@@ -1,0 +1,25 @@
+{
+  "_schema_version": 3,
+  "pages": {
+    "about": {
+      "id": "about",
+      "type": "meta",
+      "label": "关于本站",
+      "aliases": [],
+      "tags": [],
+      "path": "ab/about.md"
+    }
+  },
+  "alias_index": {
+    "about": "about",
+    "关于本站": "about"
+  },
+  "page_count": 1,
+  "generated": "2026-12-22T11:09:04Z",
+  "provenance": {
+    "sources": [
+      "docs/wiki/pages/**/*.md"
+    ],
+    "source_generated": "2026-12-22T11:09:04Z"
+  }
+}

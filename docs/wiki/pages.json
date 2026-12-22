@@ -1,0 +1,34 @@
+{
+  "_schema_version": 3,
+  "pages": {
+    "about": {
+      "type": "meta",
+      "label": "关于本站",
+      "aliases": [],
+      "tags": [],
+      "path": "ab/about.md",
+      "description": "小提琴谱库——无版权古典小提琴谱目与可练习的 ABC 谱库",
+      "prose_len": 575,
+      "prose_chars": 353,
+      "h2_count": 3,
+      "pn_count": 0,
+      "wikilink_count": 0,
+      "blockquote_count": 0,
+      "id": "about",
+      "total_refs": 0,
+      "total_chapters": 0
+    }
+  },
+  "alias_index": {
+    "about": "about",
+    "关于本站": "about"
+  },
+  "page_count": 1,
+  "generated": "2026-12-22T11:09:04Z",
+  "provenance": {
+    "sources": [
+      "docs/wiki/pages/**/*.md"
+    ],
+    "source_generated": "2026-12-22T11:09:04Z"
+  }
+}
