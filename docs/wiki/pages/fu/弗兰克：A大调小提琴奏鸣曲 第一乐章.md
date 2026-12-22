@@ -27,6 +27,7 @@ transcriber: ''
 license: 公有领域（Public Domain）
 format: ABC
 abc: data/abc/franck-sonata-1.abc
+pn_prefix: "1-005"
 ---
 
 # 弗兰克：A大调小提琴奏鸣曲 第一乐章

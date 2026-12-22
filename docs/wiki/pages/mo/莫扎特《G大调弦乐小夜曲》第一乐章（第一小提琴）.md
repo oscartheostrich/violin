@@ -28,6 +28,7 @@ transcriber: ''
 license: 公有领域（Public Domain）
 format: ABC
 abc: data/abc/mozart-nachtmusik-1.abc
+pn_prefix: "1-008"
 ---
 
 # 莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）

@@ -28,6 +28,7 @@ transcriber: ''
 license: 公有领域（Public Domain）
 format: ABC
 abc: data/abc/kayser-20-06.abc
+pn_prefix: "2-004"
 ---
 
 # 开塞：练习曲 Op.20 第6首

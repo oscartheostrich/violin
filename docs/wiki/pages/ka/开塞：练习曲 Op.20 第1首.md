@@ -28,6 +28,7 @@ transcriber: ''
 license: 公有领域（Public Domain）
 format: ABC
 abc: data/abc/kayser-20-01.abc
+pn_prefix: "2-001"
 ---
 
 # 开塞：练习曲 Op.20 第1首

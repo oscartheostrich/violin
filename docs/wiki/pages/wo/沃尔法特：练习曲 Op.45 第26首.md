@@ -27,6 +27,7 @@ transcriber: ''
 license: 公有领域（Public Domain）
 format: ABC
 abc: data/abc/wohlfahrt-45-26.abc
+pn_prefix: "2-033"
 ---
 
 # 沃尔法特：练习曲 Op.45 第26首

@@ -43,13 +43,20 @@
 
 ### 格式定义
 
-**两段 PN（standard 方案）**：
+本 wiki 的 `PN_SCHEME=volume`（4 卷 103 首，各曲目事实空间独立），使用**三段 PN（VVV-NNN-PPP）**：
+
 ```
-PN = NNN-PPP
-NNN                       章号，形态见 CONSTITUTION §7.1；实际取值以 chapter_map.json 为准
+PN = VVV-NNN-PPP
+VVV                       卷段，1–4 位字母或数字（本 wiki 用 1/2/3/4）
+NNN                       卷内章号，3 位数字；实际取值以 data/chapter_map.json 为准
 PPP = {段号:03d}         段号，3–4 位数字
-pn_prefix = NNN           每章 frontmatter 存此值
+pn_prefix = VVV-NNN       每章 frontmatter 存此值
 ```
+
+卷段：`1` 古典名曲、`2` 练习曲与教程、`3` 儿童歌曲与圣诞曲、`4` 民间与舞曲。
+章节次序权威见 `ref/chapter-order.md`，结构表权威见 `data/chapter_map.json`。
+PN 格式权威来源：`$MEMEX_ROOT/ref/spec/data-pn.md` 与 `$MEMEX_ROOT/CONSTITUTION.md` §7.1。
+wiki 专属豁免：ABC 乐谱代码块整体视为一个段落，不逐音符赋 PN。
 
 ### 括号格式
 
@@ -57,18 +64,21 @@ pn_prefix = NNN           每章 frontmatter 存此值
 
 | 场景 | 格式 | 示例 |
 |------|------|------|
-| 章节页段首标注 | `[NNN-PPP]` | `[001-007]正文` |
-| 实体页行内引注 | 全角 `（NNN-PPP）` | `上下文（001-007）` |
+| 章节页段首标注 | `[VVV-NNN-PPP]` | `[1-001-001]正文` |
+| 实体页行内引注 | 全角 `（VVV-NNN-PPP）` | `上下文（1-001-001）` |
 
 > **多 PN 一律拆成独立括号**：`（PN1）（PN2）`，不得合并。判据以引擎 `wiki/scripts/pn_patterns.py` 为准。
 
 ### NNN 分配表
 
-| NNN | page_id | 类型 | 说明 |
-|------|---------|------|------|
-| — | （尚未建立） | — | 建章后由 `data/chapter_map.json` 权威登记 |
+| VVV-NNN | page_id | 类型 | 说明 |
+|---------|---------|------|------|
+| 1-001…1-013 | 见 `ref/chapter-order.md` | chapter | 第一卷 古典名曲（13 首） |
+| 2-001…2-034 | 见 `ref/chapter-order.md` | chapter | 第二卷 练习曲与教程（34 首） |
+| 3-001…3-022 | 见 `ref/chapter-order.md` | chapter | 第三卷 儿童歌曲与圣诞曲（22 首） |
+| 4-001…4-034 | 见 `ref/chapter-order.md` | chapter | 第四卷 民间与舞曲（34 首） |
 
-> ⚠️ 本表是人读摘要，不权威；权威是 `data/chapter_map.json`。
+> ⚠️ 本表是人读摘要，不权威；权威是 `data/chapter_map.json` 与 `ref/chapter-order.md`。
 
 ---
 
