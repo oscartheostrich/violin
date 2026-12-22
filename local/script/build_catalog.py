@@ -11,7 +11,7 @@ import re
 import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-SITE_BASE = "https://baojie.github.io/violin/"
+SITE_BASE = "https://baojie.github.io/violin/wiki/"
 RAW_BASE = "https://raw.githubusercontent.com/baojie/violin/master/docs/wiki/"
 
 
