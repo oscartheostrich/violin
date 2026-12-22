@@ -359,3 +359,4 @@
 {"page": "四季春rv269", "label": "四季·春 RV 269", "rev_id": "TLSj3C", "timestamp": "2026-12-22T11:20:26+00:00", "author": "butler", "summary": "新增作品页：四季·春 RV 269", "size_before": 0, "size": 1974, "diff_add": 55, "diff_del": 0}
 {"page": "古典小提琴作曲家索引", "label": "古典小提琴作曲家索引", "rev_id": "97kR37", "timestamp": "2026-12-22T11:20:27+00:00", "author": "butler", "summary": "新增列表页：古典小提琴作曲家索引", "size_before": 0, "size": 905, "diff_add": 34, "diff_del": 0}
 {"page": "小提琴练习曲与教程目录", "label": "小提琴练习曲与教程目录", "rev_id": "AvnaRE", "timestamp": "2026-12-22T11:20:27+00:00", "author": "butler", "summary": "新增列表页：小提琴练习曲与教程目录", "size_before": 0, "size": 668, "diff_add": 26, "diff_del": 0}
+{"page": "about", "label": "关于本站", "rev_id": "TAN18r", "timestamp": "2026-12-22T11:22:17+00:00", "author": "butler", "summary": "更新谱目说明：259 首（103 ABC + 156 Mutopia LilyPond）", "size_before": 1457, "size": 2157, "diff_add": 11, "diff_del": 5}

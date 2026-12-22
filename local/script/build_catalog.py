@@ -65,7 +65,36 @@ def main():
             "pn_prefix": v.get("pn_prefix", ""),
             "page_id": slug,
         })
-    items.sort(key=lambda x: (x["pn_prefix"], x["id"]))
+    # Mutopia LilyPond sources (machine-readable, PD / CC-BY / CC-BY-SA).
+    mpath = os.path.join(ROOT, "data/mutopia-index.json")
+    if os.path.exists(mpath):
+        for m in json.load(open(mpath)):
+            local = m.get("local_file") or ""
+            items.append({
+                "id": f"mutopia-{m['id']}",
+                "zh_name": "",
+                "en_name": m.get("title", ""),
+                "composer": m.get("composer", ""),
+                "composer_born": m.get("born", ""),
+                "composer_died": m.get("died", ""),
+                "opus": m.get("opus", "") or "",
+                "abc_url": None,
+                "abc_relative_url": None,
+                "musicxml_url": None,
+                "lilypond_url": m.get("lilypond_url"),
+                "lilypond_local_url": SITE_BASE + local if local else None,
+                "local_path": local or None,
+                "midi_url": m.get("midi_url"),
+                "raw_url": RAW_BASE + local if local else None,
+                "original_url": m.get("original_url"),
+                "license": m.get("license", ""),
+                "format": "LilyPond",
+                "source": f"Mutopia #{m['id']} — {m.get('source', '')}".strip(" —"),
+                "source_type": "mutopia",
+                "pn_prefix": "",
+                "page_id": None,
+            })
+    items.sort(key=lambda x: (x.get("pn_prefix") or "9", x["id"]))
     catalog = {
         "schema_version": 1,
         "generated_at": "2026-12-22",
@@ -85,7 +114,10 @@ def main():
             "raw_url": "GitHub raw ABC URL",
             "original_url": "原版/来源链接（IMSLP/Mutopia 等）",
             "license": "许可证（含公有领域/CC 说明）",
-            "format": "谱面格式（ABC 等）",
+            "format": "谱面格式（ABC / LilyPond）",
+            "lilypond_url": "Mutopia 原 LilyPond 网址（LilyPond 条目）",
+            "lilypond_local_url": "本站镜像的 LilyPond 源文件网址",
+            "midi_url": "Mutopia MIDI 网址",
             "pn_prefix": "章节 PN 前缀 VVV-NNN",
             "page_id": "wiki 页面 slug",
         },
