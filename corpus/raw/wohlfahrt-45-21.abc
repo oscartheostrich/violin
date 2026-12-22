@@ -1,0 +1,21 @@
+% en: Wohlfahrt: Etude Op. 45 No. 21
+% zh: 沃尔法特：练习曲 Op.45 第21首
+X:1
+T:Etude Op. 45 No. 21 (Allegro)
+C:F. Wohlfahrt
+S:G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+M:3/4
+L:1/8
+Q:1/4=120
+K:G
+GG,GG,GG, | (GFE) D (EF | G) G,GG,GG, | (GFE) D (EF | G) DBDdD |
+(gfg) a (bg | d) DeDcD | (Bed) c (BA | G) DBDdD | (gfg) a (bg | d)BecfA |
+(gBc) d (ef | g) B (cde) f | (gde) f (ga | b) BaBgB | acgBfA | eGeFeE |
+(e^d^c) B (cd | e) GeFeE | (e^d^c) B (cd | e) BgBbB | aBbBaB |
+gBaBgB | (e^d^c) B (cd | e) BgBbB | aBbBaB | gBaBgB |
+(e^d^c) B (cd | e) E=dE=cE | (BGA) B (cd | e) EdEcE | (BGA) B (cd |
+e) Ec A^c G | (ed^c) d (ed | =c) B (edc) B | (AEG) F (EF | G) G,GG,GG, |
+(GFE) D (EF | G) G,ECAA, | (GFE) D (EF | G) G,(B,DG) B | (ed^c) d (=cA |
+G) G,(B,DG) B | (ed^c) d (ef | g) f (gab) d | (gfg) a (bd | b) a (gfg) B |
+(ed^c) d (=cA | G) G,GG,GG, | (GD_E) =E (=F^F | G) G,GG,GG, | (GD_E) =E (=F^F |
+G) D (_E=E=F) ^F | (GD_E) =E (=F^F | G) G,(B,DG) B | (dFG) B (dg | b) z z2 z2 | [G,DBg] z z2 z2 | !fermata![G,G]6 |]

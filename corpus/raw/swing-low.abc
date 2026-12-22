@@ -1,0 +1,16 @@
+% en: Swing Low, Sweet Chariot
+% zh: 轻摇，可爱的马车
+X:1
+T:Swing Low, Sweet Chariot
+C:Spiritual
+S:Heart Songs Dear to the American People (Chapple, Boston, 1909), p. 251; archive.org heartsongsdeart00chapgoog (D.C. al Fine written out)
+M:2/4
+L:1/16
+Q:1/4=66
+K:F
+A2 !fermata!F4 A2 | F3F DC3 | FFFF Ac c2 | c8 |
+c2 !fermata!A4 c2 | F3F DC3 | FFFF AA G2 | F6 || A2 |
+c2 FD F2 FF | FF F2 DC3 | FFFF Ac c2 | c6 c2 |
+dc A2 A2 F2 | FFFF DC3 | FFFF AA G2 | F8 ||
+A2 !fermata!F4 A2 | F3F DC3 | FFFF Ac c2 | c8 |
+c2 !fermata!A4 c2 | F3F DC3 | FFFF AA G2 | F6 |]

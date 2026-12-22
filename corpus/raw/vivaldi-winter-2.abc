@@ -1,0 +1,17 @@
+% en: Vivaldi: Winter, II. Largo
+% zh: 维瓦尔第：《冬》第二乐章 广板
+X:1
+T:Winter (L'inverno), II. Largo
+C:A. Vivaldi
+M:C
+L:1/16
+Q:1/4=50
+K:Eb
+% bar 64
+e2ba g2fe f2B2 z2B2 | agfe d2a2 a2g2 z2g2 | f2ga b2c'd' e2fg a2bc' | d2ef g2ab c2de f2ge |
+% bar 68
+d4- d(B=AB) f4- f(B=AB) | g4- g(B=AB) =a4- a(fef) | b2B2 z2b2 (b=a)(gf) (ed)(cB) | !trill!c6B2 B4 z4 |
+% bar 72
+B2fe d2cB c2F2 z2F2 | edcB =A2e2 !trill!e2d2 z2B2 | _agfe d2a2 !trill!a2g2 z2g2 | c2de f2ga d2ef g2ab |
+% bar 76
+e2fg a2bc' d4 z2de | f(dcB) (gab)g f2B2 z2de | f(dcB) (gab)g f2B2 z2fb | g2fe d3e !trill!e8- | e16 | !fermata!e16 |]
