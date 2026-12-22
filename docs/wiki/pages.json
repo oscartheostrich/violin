@@ -58,8 +58,8 @@
       "tags": [],
       "path": "ab/about.md",
       "description": "小提琴谱库——无版权古典小提琴谱目与可练习的 ABC 谱库",
-      "prose_len": 980,
-      "prose_chars": 521,
+      "prose_len": 1179,
+      "prose_chars": 599,
       "h2_count": 4,
       "pn_count": 0,
       "wikilink_count": 2,
@@ -6919,11 +6919,11 @@
     "Deck the Hall": "装饰大厅"
   },
   "page_count": 155,
-  "generated": "2026-12-22T11:22:18Z",
+  "generated": "2026-12-22T11:36:55Z",
   "provenance": {
     "sources": [
       "docs/wiki/pages/**/*.md"
     ],
-    "source_generated": "2026-12-22T11:22:17Z"
+    "source_generated": "2026-12-22T11:36:50Z"
   }
 }

@@ -7,7 +7,7 @@ description: 小提琴谱库——无版权古典小提琴谱目与可练习的 
 ---
 # 关于本站
 
-小提琴谱库收集处于公有领域的小提琴乐谱：古典名家名曲、练习曲与教程。每部作品一页，写明作曲家、作品号与版本依据，并链向 IMSLP、Mutopia 等原版来源；凡能取得机器可读谱面者，同时提供可导入练习的 ABC 谱或 LilyPond 源文件。
+小提琴谱库收集处于公有领域的小提琴乐谱：古典名家名曲、练习曲与教程。每部作品一页，写明作曲家、作品号与版本依据，并链向 IMSLP、Mutopia 等原版来源；凡能取得机器可读谱面者，同时提供可导入练习的 ABC 谱、MusicXML 谱或 LilyPond 源文件。
 
 ## 语料来源
 
@@ -22,8 +22,9 @@ description: 小提琴谱库——无版权古典小提琴谱目与可练习的 
 ## 使用说明
 
 - 作品页列出作曲家、作品号、版本与许可证，并提供原版与可练习谱面的链接。
-- 机器可读谱目位于 `data/catalog.json`（站点路径 `docs/wiki/data/catalog.json`），共 259 条：103 首 ABC 与 156 份 LilyPond。每首含 id、中文名、英文名、作曲家、作品号、谱面网址、原版链接、许可证与格式。
-- ABC 位于 `data/abc/<id>.abc`；LilyPond 镜像位于 `data/lilypond/mutopia-<n>.ly` 或 `.zip`。
+- 机器可读谱目位于 `data/catalog.json`（站点路径 `docs/wiki/data/catalog.json`），共 259 条：103 首 ABC、133 首 MusicXML（由 Mutopia LilyPond 经 MIDI 转换，仅保留小提琴声部）与 23 份 LilyPond。每首含 id、中文名、英文名、作曲家、作品号、谱面网址、原版链接、许可证与格式。
+- ABC 位于 `data/abc/<id>.abc`；MusicXML（.mxl）位于 `data/musicxml/mutopia-<n>.mxl`；LilyPond 镜像位于 `data/lilypond/mutopia-<n>.ly` 或 `.zip`。
+- 其余 23 首 Mutopia 条目暂只有 LilyPond 源：12 首编译失败（多为大型合奏/歌剧/旧语法），11 首无小提琴声部（如中提琴、钢琴、圆号五重奏等）。
 - 所有谱面网址与元数据可自由用于练习与教学。
 
 ## 版权声明
