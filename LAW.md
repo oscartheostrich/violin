@@ -107,20 +107,18 @@ wiki 专属豁免：ABC 乐谱代码块整体视为一个段落，不逐音符�
 
 ## 五、页面 slug 命名规范
 
-> **2026-12-24 起本站 WIKI_LANG=en**：页面 label、正文一律英文；中文名保存在 frontmatter `zh_name` 与 `aliases`。
-> 已有页面的 slug（id）保持原汉字不变——catalog.json 的 `page_id`、PN、外部链接都依赖它。新建页面的 slug 仍用汉字，与已有页面一致。
-> 实体页行内 PN 引注改用半角 `(VVV-NNN-PPP)`。
+> **2026-12-24 鲍捷定：网址用英文。** 本站 WIKI_LANG=en，页面 id 一律用 ASCII（小写、连字符），中文版按 memex `content-page-lang` 写在同一文件（`translations.zh` + `<!-- lang: zh -->`）。
 
-**`WIKI_LANG=zh`**：slug **必须使用汉字**。
+| 页面 | id 规则 | 示例 |
+|------|---------|------|
+| 乐谱页（chapter） | 与谱目 `work_id` / ABC 文件名相同 | `bach-air-g-string` |
+| 作曲家页 | 姓氏（去变音符） | `bach`、`saint-saens`、`dvorak` |
+| 曲集页 | 姓氏 + 作品号 | `kreutzer-42-etudes`、`wohlfahrt-op45` |
+| 列表页 | 英文短语 | `composer-index` |
 
-| 规则 | 说明 |
-|------|------|
-| ✅ 汉字 slug | `帕格尼尼第24首随想曲`、`巴赫` |
-| ❌ 拼音 slug | `paganini-caprice-24` — 禁止 |
-| ❌ 英文 slug | `bach-air` — 禁止 |
-
-**例外**：`meta` 类型的系统页面（`About`、`关于` 等）由 memex 框架定义，不受此约束。
-机器可读谱目的 `id` 字段（如 `paganini-caprice-24`）不在此 slug 规范约束内，位于 `docs/wiki/data/catalog.json`。
+- 旧的汉字 id 保留为重定向页（`type: redirect`，标题带 `(old URL)`），旧链接仍能打开；新链接一律写新 id。改名脚本：`local/script/ascii_ids.py`。
+- 机器可读谱目 `docs/wiki/data/catalog.json` 的 `page_id` 已随之改为新 id。
+- 实体页行内 PN 引注用半角 `(VVV-NNN-PPP)`。
 
 ---
 

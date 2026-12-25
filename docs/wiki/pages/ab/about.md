@@ -50,8 +50,8 @@ This site collects only works out of copyright: the composer and any arranger di
 
 ## 页面导航
 
-- [[古典小提琴作曲家索引]]：按时期列出 27 位作曲家页。
-- [[小提琴练习曲与教程目录]]：沃尔法特、开塞、克莱采尔、费奥里洛等曲集页。
+- [[composer-index|古典小提琴作曲家索引]]：按时期列出 27 位作曲家页。
+- [[etudes-and-methods|小提琴练习曲与教程目录]]：沃尔法特、开塞、克莱采尔、费奥里洛等曲集页。
 - 各作曲家页列有小提琴作品、版权依据与原版谱源链接。
 
 ## 使用说明

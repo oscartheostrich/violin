@@ -26,25 +26,41 @@
     },
     "爱丁堡之花": {
       "id": "爱丁堡之花",
+      "type": "redirect",
+      "label": "The Flowers of Edinburgh (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ai/爱丁堡之花.md"
+    },
+    "阿肯色旅人": {
+      "id": "阿肯色旅人",
+      "type": "redirect",
+      "label": "Arkansas Traveller (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ak/阿肯色旅人.md"
+    },
+    "amazing-grace": {
+      "id": "amazing-grace",
       "type": "chapter",
-      "label": "The Flowers of Edinburgh",
+      "label": "Amazing Grace",
       "labels": {
-        "zh": "爱丁堡之花"
+        "zh": "奇异恩典"
       },
       "aliases": [
-        "爱丁堡之花"
+        "奇异恩典"
       ],
       "tags": [
         "chapter",
         "work",
         "abc"
       ],
-      "path": "ai/爱丁堡之花.md",
-      "vol_id": "4",
-      "vol_seq": 4
+      "path": "am/amazing-grace.md",
+      "vol_id": "3",
+      "vol_seq": 3
     },
-    "阿肯色旅人": {
-      "id": "阿肯色旅人",
+    "arkansas-traveller": {
+      "id": "arkansas-traveller",
       "type": "chapter",
       "label": "Arkansas Traveller",
       "labels": {
@@ -58,52 +74,51 @@
         "work",
         "abc"
       ],
-      "path": "ak/阿肯色旅人.md",
+      "path": "ar/arkansas-traveller.md",
       "vol_id": "4",
       "vol_seq": 4
     },
-    "巴赫": {
-      "id": "巴赫",
-      "type": "composer",
-      "label": "Johann Sebastian Bach",
-      "labels": {
-        "zh": "巴赫"
-      },
-      "aliases": [
-        "J. S. Bach",
-        "Bach",
-        "巴赫",
-        "约翰·塞巴斯蒂安·巴赫"
-      ],
-      "tags": [
-        "composer",
-        "baroque"
-      ],
-      "path": "ba/巴赫.md"
-    },
-    "巴赫·古诺《圣母颂》（小提琴）": {
-      "id": "巴赫·古诺《圣母颂》（小提琴）",
+    "au-clair-de-la-lune": {
+      "id": "au-clair-de-la-lune",
       "type": "chapter",
-      "label": "Bach–Gounod: Ave Maria (violin)",
+      "label": "Au clair de la lune",
       "labels": {
-        "zh": "巴赫/古诺《圣母颂》（小提琴）"
+        "zh": "在月光下"
       },
       "aliases": [
-        "Ave Maria (Méditation sur le 1er Prélude de J. S. Bach), violin part",
-        "巴赫/古诺《圣母颂》（小提琴）",
-        "巴赫·古诺《圣母颂》（小提琴）"
+        "Au clair de la lune (At Pierrot's Door)",
+        "在月光下"
       ],
       "tags": [
         "chapter",
         "work",
         "abc"
       ],
-      "path": "ba/巴赫·古诺《圣母颂》（小提琴）.md",
-      "vol_id": "1",
-      "vol_seq": 1
+      "path": "au/au-clair-de-la-lune.md",
+      "vol_id": "3",
+      "vol_seq": 3
     },
-    "巴赫·威廉密《G弦上的咏叹调》": {
-      "id": "巴赫·威廉密《G弦上的咏叹调》",
+    "auld-lang-syne": {
+      "id": "auld-lang-syne",
+      "type": "chapter",
+      "label": "Auld Lang Syne",
+      "labels": {
+        "zh": "友谊地久天长"
+      },
+      "aliases": [
+        "友谊地久天长"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "au/auld-lang-syne.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "bach-air-g-string": {
+      "id": "bach-air-g-string",
       "type": "chapter",
       "label": "Bach–Wilhelmj: Air on the G String",
       "labels": {
@@ -119,12 +134,12 @@
         "work",
         "abc"
       ],
-      "path": "ba/巴赫·威廉密《G弦上的咏叹调》.md",
+      "path": "ba/bach-air-g-string.md",
       "vol_id": "1",
       "vol_seq": 1
     },
-    "巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特": {
-      "id": "巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特",
+    "bach-gavotte-en-rondeau": {
+      "id": "bach-gavotte-en-rondeau",
       "type": "chapter",
       "label": "Bach: Gavotte en Rondeau (Partita No. 3, BWV 1006)",
       "labels": {
@@ -139,50 +154,63 @@
         "work",
         "abc"
       ],
-      "path": "ba/巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特.md",
+      "path": "ba/bach-gavotte-en-rondeau.md",
       "vol_id": "1",
       "vol_seq": 1
     },
-    "贝利：很久以前": {
-      "id": "贝利：很久以前",
-      "type": "chapter",
-      "label": "Bayly: Long, Long Ago",
-      "labels": {
-        "zh": "贝利：很久以前"
-      },
-      "aliases": [
-        "Long, Long Ago",
-        "贝利：很久以前"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "be/贝利：很久以前.md",
-      "vol_id": "3",
-      "vol_seq": 3
-    },
-    "贝多芬": {
-      "id": "贝多芬",
+    "bach": {
+      "id": "bach",
       "type": "composer",
-      "label": "Ludwig van Beethoven",
+      "label": "Johann Sebastian Bach",
       "labels": {
-        "zh": "贝多芬"
+        "zh": "巴赫"
       },
       "aliases": [
-        "L. van Beethoven",
-        "Beethoven",
-        "贝多芬"
+        "J. S. Bach",
+        "Bach",
+        "巴赫",
+        "约翰·塞巴斯蒂安·巴赫"
       ],
       "tags": [
         "composer",
-        "classical-romantic"
+        "baroque"
       ],
-      "path": "be/贝多芬.md"
+      "path": "ba/bach.md"
     },
-    "贝多芬：F大调第二浪漫曲 Op. 50": {
-      "id": "贝多芬：F大调第二浪漫曲 Op. 50",
+    "巴赫": {
+      "id": "巴赫",
+      "type": "redirect",
+      "label": "Johann Sebastian Bach (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ba/巴赫.md"
+    },
+    "巴赫·古诺《圣母颂》（小提琴）": {
+      "id": "巴赫·古诺《圣母颂》（小提琴）",
+      "type": "redirect",
+      "label": "Bach–Gounod: Ave Maria (violin) (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ba/巴赫·古诺《圣母颂》（小提琴）.md"
+    },
+    "巴赫·威廉密《G弦上的咏叹调》": {
+      "id": "巴赫·威廉密《G弦上的咏叹调》",
+      "type": "redirect",
+      "label": "Bach–Wilhelmj: Air on the G String (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ba/巴赫·威廉密《G弦上的咏叹调》.md"
+    },
+    "巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特": {
+      "id": "巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特",
+      "type": "redirect",
+      "label": "Bach: Gavotte en Rondeau (Partita No. 3, BWV 1006) (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ba/巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特.md"
+    },
+    "beethoven-romance-2": {
+      "id": "beethoven-romance-2",
       "type": "chapter",
       "label": "Beethoven: Romance No. 2 in F, Op. 50",
       "labels": {
@@ -197,30 +225,127 @@
         "work",
         "abc"
       ],
-      "path": "be/贝多芬：F大调第二浪漫曲 Op. 50.md",
+      "path": "be/beethoven-romance-2.md",
       "vol_id": "1",
       "vol_seq": 1
     },
-    "勃拉姆斯": {
-      "id": "勃拉姆斯",
+    "beethoven": {
+      "id": "beethoven",
       "type": "composer",
-      "label": "Johannes Brahms",
+      "label": "Ludwig van Beethoven",
       "labels": {
-        "zh": "勃拉姆斯"
+        "zh": "贝多芬"
       },
       "aliases": [
-        "J. Brahms",
-        "Brahms",
-        "勃拉姆斯"
+        "L. van Beethoven",
+        "Beethoven",
+        "贝多芬"
       ],
       "tags": [
         "composer",
-        "romantic"
+        "classical-romantic"
       ],
+      "path": "be/beethoven.md"
+    },
+    "贝利：很久以前": {
+      "id": "贝利：很久以前",
+      "type": "redirect",
+      "label": "Bayly: Long, Long Ago (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "be/贝利：很久以前.md"
+    },
+    "贝多芬": {
+      "id": "贝多芬",
+      "type": "redirect",
+      "label": "Ludwig van Beethoven (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "be/贝多芬.md"
+    },
+    "贝多芬：F大调第二浪漫曲 Op. 50": {
+      "id": "贝多芬：F大调第二浪漫曲 Op. 50",
+      "type": "redirect",
+      "label": "Beethoven: Romance No. 2 in F, Op. 50 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "be/贝多芬：F大调第二浪漫曲 Op. 50.md"
+    },
+    "blarney-pilgrim": {
+      "id": "blarney-pilgrim",
+      "type": "chapter",
+      "label": "The Blarney Pilgrim",
+      "labels": {
+        "zh": "布拉尼朝圣者"
+      },
+      "aliases": [
+        "布拉尼朝圣者"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "bl/blarney-pilgrim.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "bonapartes-retreat": {
+      "id": "bonapartes-retreat",
+      "type": "chapter",
+      "label": "Bonaparte's Retreat",
+      "labels": {
+        "zh": "拿破仑撤退"
+      },
+      "aliases": [
+        "拿破仑撤退"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "bo/bonapartes-retreat.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "boys-of-bluehill": {
+      "id": "boys-of-bluehill",
+      "type": "chapter",
+      "label": "The Boys of Bluehill",
+      "labels": {
+        "zh": "蓝山的小伙子"
+      },
+      "aliases": [
+        "蓝山的小伙子"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "bo/boys-of-bluehill.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "勃拉姆斯": {
+      "id": "勃拉姆斯",
+      "type": "redirect",
+      "label": "Johannes Brahms (old URL)",
+      "aliases": [],
+      "tags": [],
       "path": "bo/勃拉姆斯.md"
     },
     "勃拉姆斯：摇篮曲": {
       "id": "勃拉姆斯：摇篮曲",
+      "type": "redirect",
+      "label": "Brahms: Lullaby (Op. 49 No. 4) (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "bo/勃拉姆斯：摇篮曲.md"
+    },
+    "brahms-lullaby": {
+      "id": "brahms-lullaby",
       "type": "chapter",
       "label": "Brahms: Lullaby (Op. 49 No. 4)",
       "labels": {
@@ -235,64 +360,50 @@
         "work",
         "abc"
       ],
-      "path": "bo/勃拉姆斯：摇篮曲.md",
+      "path": "br/brahms-lullaby.md",
       "vol_id": "3",
       "vol_seq": 3
     },
-    "布拉尼朝圣者": {
-      "id": "布拉尼朝圣者",
-      "type": "chapter",
-      "label": "The Blarney Pilgrim",
-      "labels": {
-        "zh": "布拉尼朝圣者"
-      },
-      "aliases": [
-        "布拉尼朝圣者"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "bu/布拉尼朝圣者.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "布拉尼的树林": {
-      "id": "布拉尼的树林",
-      "type": "chapter",
-      "label": "The Groves of Blarney",
-      "labels": {
-        "zh": "布拉尼的树林"
-      },
-      "aliases": [
-        "布拉尼的树林"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "bu/布拉尼的树林.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "柴可夫斯基": {
-      "id": "柴可夫斯基",
+    "brahms": {
+      "id": "brahms",
       "type": "composer",
-      "label": "Pyotr Ilyich Tchaikovsky",
+      "label": "Johannes Brahms",
       "labels": {
-        "zh": "柴可夫斯基"
+        "zh": "勃拉姆斯"
       },
       "aliases": [
-        "P. I. Tchaikovsky",
-        "Tchaikovsky",
-        "柴可夫斯基"
+        "J. Brahms",
+        "Brahms",
+        "勃拉姆斯"
       ],
       "tags": [
         "composer",
         "romantic"
       ],
+      "path": "br/brahms.md"
+    },
+    "布拉尼朝圣者": {
+      "id": "布拉尼朝圣者",
+      "type": "redirect",
+      "label": "The Blarney Pilgrim (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "bu/布拉尼朝圣者.md"
+    },
+    "布拉尼的树林": {
+      "id": "布拉尼的树林",
+      "type": "redirect",
+      "label": "The Groves of Blarney (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "bu/布拉尼的树林.md"
+    },
+    "柴可夫斯基": {
+      "id": "柴可夫斯基",
+      "type": "redirect",
+      "label": "Pyotr Ilyich Tchaikovsky (old URL)",
+      "aliases": [],
+      "tags": [],
       "path": "ch/柴可夫斯基.md"
     },
     "沉思泰伊斯": {
@@ -305,6 +416,96 @@
       "tags": [],
       "path": "ch/沉思泰伊斯.md"
     },
+    "cliffs-of-moher": {
+      "id": "cliffs-of-moher",
+      "type": "chapter",
+      "label": "The Cliffs of Moher",
+      "labels": {
+        "zh": "莫赫悬崖"
+      },
+      "aliases": [
+        "莫赫悬崖"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "cl/cliffs-of-moher.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "composer-index": {
+      "id": "composer-index",
+      "type": "list",
+      "label": "Index of Classical Violin Composers",
+      "labels": {
+        "zh": "古典小提琴作曲家索引"
+      },
+      "aliases": [
+        "古典小提琴作曲家索引"
+      ],
+      "tags": [
+        "list",
+        "index"
+      ],
+      "path": "co/composer-index.md"
+    },
+    "corelli": {
+      "id": "corelli",
+      "type": "composer",
+      "label": "Arcangelo Corelli",
+      "labels": {
+        "zh": "科雷利"
+      },
+      "aliases": [
+        "Corelli",
+        "科雷利"
+      ],
+      "tags": [
+        "composer",
+        "baroque"
+      ],
+      "path": "co/corelli.md"
+    },
+    "cuckoo-hornpipe": {
+      "id": "cuckoo-hornpipe",
+      "type": "chapter",
+      "label": "Cuckoo Hornpipe",
+      "labels": {
+        "zh": "杜鹃角笛舞"
+      },
+      "aliases": [
+        "杜鹃角笛舞"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "cu/cuckoo-hornpipe.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "cuckoos-nest": {
+      "id": "cuckoos-nest",
+      "type": "chapter",
+      "label": "The Cuckoo's Nest",
+      "labels": {
+        "zh": "杜鹃窝"
+      },
+      "aliases": [
+        "杜鹃窝"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "cu/cuckoos-nest.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
     "d大调卡农帕赫贝尔": {
       "id": "d大调卡农帕赫贝尔",
       "type": "redirect",
@@ -315,22 +516,51 @@
       "tags": [],
       "path": "d0/d大调卡农帕赫贝尔.md"
     },
-    "德沃夏克": {
-      "id": "德沃夏克",
-      "type": "composer",
-      "label": "Antonín Dvořák",
+    "deck-the-halls": {
+      "id": "deck-the-halls",
+      "type": "chapter",
+      "label": "Deck the Halls",
       "labels": {
-        "zh": "德沃夏克"
+        "zh": "装饰大厅"
       },
       "aliases": [
-        "A. Dvořák",
-        "Dvorak",
-        "德沃夏克"
+        "Deck the Hall",
+        "装饰大厅"
       ],
       "tags": [
-        "composer",
-        "romantic"
+        "chapter",
+        "work",
+        "abc"
       ],
+      "path": "de/deck-the-halls.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "devils-dream": {
+      "id": "devils-dream",
+      "type": "chapter",
+      "label": "Devil's Dream",
+      "labels": {
+        "zh": "魔鬼之梦"
+      },
+      "aliases": [
+        "魔鬼之梦"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "de/devils-dream.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "德沃夏克": {
+      "id": "德沃夏克",
+      "type": "redirect",
+      "label": "Antonín Dvořák (old URL)",
+      "aliases": [],
+      "tags": [],
       "path": "de/德沃夏克.md"
     },
     "第三无伴奏小提琴组曲": {
@@ -343,8 +573,25 @@
       "tags": [],
       "path": "di/第三无伴奏小提琴组曲.md"
     },
-    "东特": {
-      "id": "东特",
+    "dont-op37": {
+      "id": "dont-op37",
+      "type": "collection",
+      "label": "Dont: 24 Preparatory Exercises, Op. 37",
+      "labels": {
+        "zh": "东特 Op. 37 预备练习"
+      },
+      "aliases": [
+        "东特 Op. 37 预备练习"
+      ],
+      "tags": [
+        "collection",
+        "etudes",
+        "violin"
+      ],
+      "path": "do/dont-op37.md"
+    },
+    "dont": {
+      "id": "dont",
       "type": "composer",
       "label": "Jacob Dont",
       "labels": {
@@ -359,27 +606,45 @@
         "composer",
         "romantic"
       ],
+      "path": "do/dont.md"
+    },
+    "东特": {
+      "id": "东特",
+      "type": "redirect",
+      "label": "Jacob Dont (old URL)",
+      "aliases": [],
+      "tags": [],
       "path": "do/东特.md"
     },
     "东特op37预备练习": {
       "id": "东特op37预备练习",
-      "type": "collection",
-      "label": "Dont: 24 Preparatory Exercises, Op. 37",
-      "labels": {
-        "zh": "东特 Op. 37 预备练习"
-      },
-      "aliases": [
-        "东特 Op. 37 预备练习"
-      ],
-      "tags": [
-        "collection",
-        "etudes",
-        "violin"
-      ],
+      "type": "redirect",
+      "label": "Dont: 24 Preparatory Exercises, Op. 37 (old URL)",
+      "aliases": [],
+      "tags": [],
       "path": "do/东特op37预备练习.md"
     },
-    "杜朗角笛舞": {
-      "id": "杜朗角笛舞",
+    "drowsy-maggie": {
+      "id": "drowsy-maggie",
+      "type": "chapter",
+      "label": "Drowsy Maggie",
+      "labels": {
+        "zh": "瞌睡的玛吉"
+      },
+      "aliases": [
+        "瞌睡的玛吉"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "dr/drowsy-maggie.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "durangs-hornpipe": {
+      "id": "durangs-hornpipe",
       "type": "chapter",
       "label": "Durang's Hornpipe",
       "labels": {
@@ -393,47 +658,67 @@
         "work",
         "abc"
       ],
-      "path": "du/杜朗角笛舞.md",
+      "path": "du/durangs-hornpipe.md",
       "vol_id": "4",
       "vol_seq": 4
+    },
+    "杜朗角笛舞": {
+      "id": "杜朗角笛舞",
+      "type": "redirect",
+      "label": "Durang's Hornpipe (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "du/杜朗角笛舞.md"
     },
     "杜鹃窝": {
       "id": "杜鹃窝",
-      "type": "chapter",
-      "label": "The Cuckoo's Nest",
-      "labels": {
-        "zh": "杜鹃窝"
-      },
-      "aliases": [
-        "杜鹃窝"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "du/杜鹃窝.md",
-      "vol_id": "4",
-      "vol_seq": 4
+      "type": "redirect",
+      "label": "The Cuckoo's Nest (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "du/杜鹃窝.md"
     },
     "杜鹃角笛舞": {
       "id": "杜鹃角笛舞",
-      "type": "chapter",
-      "label": "Cuckoo Hornpipe",
+      "type": "redirect",
+      "label": "Cuckoo Hornpipe (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "du/杜鹃角笛舞.md"
+    },
+    "dvorak": {
+      "id": "dvorak",
+      "type": "composer",
+      "label": "Antonín Dvořák",
       "labels": {
-        "zh": "杜鹃角笛舞"
+        "zh": "德沃夏克"
       },
       "aliases": [
-        "杜鹃角笛舞"
+        "A. Dvořák",
+        "Dvorak",
+        "德沃夏克"
       ],
       "tags": [
-        "chapter",
-        "work",
-        "abc"
+        "composer",
+        "romantic"
       ],
-      "path": "du/杜鹃角笛舞.md",
-      "vol_id": "4",
-      "vol_seq": 4
+      "path": "dv/dvorak.md"
+    },
+    "etudes-and-methods": {
+      "id": "etudes-and-methods",
+      "type": "list",
+      "label": "Violin Études and Methods",
+      "labels": {
+        "zh": "小提琴练习曲与教程目录"
+      },
+      "aliases": [
+        "小提琴练习曲与教程目录"
+      ],
+      "tags": [
+        "list",
+        "index"
+      ],
+      "path": "et/etudes-and-methods.md"
     },
     "f大调第二浪漫曲": {
       "id": "f大调第二浪漫曲",
@@ -447,56 +732,26 @@
     },
     "丰收归来": {
       "id": "丰收归来",
-      "type": "chapter",
-      "label": "Harvest Home",
-      "labels": {
-        "zh": "丰收归来"
-      },
-      "aliases": [
-        "丰收归来"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "fe/丰收归来.md",
-      "vol_id": "4",
-      "vol_seq": 4
+      "type": "redirect",
+      "label": "Harvest Home (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "fe/丰收归来.md"
     },
     "费奥里洛": {
       "id": "费奥里洛",
-      "type": "composer",
-      "label": "Federigo Fiorillo",
-      "labels": {
-        "zh": "费奥里洛"
-      },
-      "aliases": [
-        "F. Fiorillo",
-        "Fiorillo",
-        "费奥里洛"
-      ],
-      "tags": [
-        "composer",
-        "classical"
-      ],
+      "type": "redirect",
+      "label": "Federigo Fiorillo (old URL)",
+      "aliases": [],
+      "tags": [],
       "path": "fe/费奥里洛.md"
     },
     "费奥里洛36首练习曲": {
       "id": "费奥里洛36首练习曲",
-      "type": "collection",
-      "label": "Fiorillo: 36 Studies (Caprices), Op. 3",
-      "labels": {
-        "zh": "费奥里洛 36 首练习曲"
-      },
-      "aliases": [
-        "费奥里洛 36 首练习曲"
-      ],
-      "tags": [
-        "collection",
-        "etudes",
-        "violin"
-      ],
+      "type": "redirect",
+      "label": "Fiorillo: 36 Studies (Caprices), Op. 3 (old URL)",
+      "aliases": [],
+      "tags": [],
       "path": "fe/费奥里洛36首练习曲.md"
     },
     "费奥里洛第14首练习曲": {
@@ -511,6 +766,22 @@
     },
     "费奥里洛：练习曲第14首": {
       "id": "费奥里洛：练习曲第14首",
+      "type": "redirect",
+      "label": "Fiorillo: Etude No. 14 (Op. 3) (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "fe/费奥里洛：练习曲第14首.md"
+    },
+    "费希尔角笛舞": {
+      "id": "费希尔角笛舞",
+      "type": "redirect",
+      "label": "Fisher's Hornpipe (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "fe/费希尔角笛舞.md"
+    },
+    "fiorillo-14": {
+      "id": "fiorillo-14",
       "type": "chapter",
       "label": "Fiorillo: Etude No. 14 (Op. 3)",
       "labels": {
@@ -525,12 +796,47 @@
         "work",
         "abc"
       ],
-      "path": "fe/费奥里洛：练习曲第14首.md",
+      "path": "fi/fiorillo-14.md",
       "vol_id": "1",
       "vol_seq": 1
     },
-    "费希尔角笛舞": {
-      "id": "费希尔角笛舞",
+    "fiorillo-op3": {
+      "id": "fiorillo-op3",
+      "type": "collection",
+      "label": "Fiorillo: 36 Studies (Caprices), Op. 3",
+      "labels": {
+        "zh": "费奥里洛 36 首练习曲"
+      },
+      "aliases": [
+        "费奥里洛 36 首练习曲"
+      ],
+      "tags": [
+        "collection",
+        "etudes",
+        "violin"
+      ],
+      "path": "fi/fiorillo-op3.md"
+    },
+    "fiorillo": {
+      "id": "fiorillo",
+      "type": "composer",
+      "label": "Federigo Fiorillo",
+      "labels": {
+        "zh": "费奥里洛"
+      },
+      "aliases": [
+        "F. Fiorillo",
+        "Fiorillo",
+        "费奥里洛"
+      ],
+      "tags": [
+        "composer",
+        "classical"
+      ],
+      "path": "fi/fiorillo.md"
+    },
+    "fishers-hornpipe": {
+      "id": "fishers-hornpipe",
       "type": "chapter",
       "label": "Fisher's Hornpipe",
       "labels": {
@@ -544,30 +850,31 @@
         "work",
         "abc"
       ],
-      "path": "fe/费希尔角笛舞.md",
+      "path": "fi/fishers-hornpipe.md",
       "vol_id": "4",
       "vol_seq": 4
     },
-    "弗兰克": {
-      "id": "弗兰克",
-      "type": "composer",
-      "label": "César Franck",
+    "flowers-of-edinburgh": {
+      "id": "flowers-of-edinburgh",
+      "type": "chapter",
+      "label": "The Flowers of Edinburgh",
       "labels": {
-        "zh": "弗兰克"
+        "zh": "爱丁堡之花"
       },
       "aliases": [
-        "C. Franck",
-        "Franck",
-        "弗兰克"
+        "爱丁堡之花"
       ],
       "tags": [
-        "composer",
-        "romantic"
+        "chapter",
+        "work",
+        "abc"
       ],
-      "path": "fu/弗兰克.md"
+      "path": "fl/flowers-of-edinburgh.md",
+      "vol_id": "4",
+      "vol_seq": 4
     },
-    "弗兰克：A大调小提琴奏鸣曲 第一乐章": {
-      "id": "弗兰克：A大调小提琴奏鸣曲 第一乐章",
+    "franck-sonata-1": {
+      "id": "franck-sonata-1",
       "type": "chapter",
       "label": "Franck: Violin Sonata in A major, I",
       "labels": {
@@ -582,29 +889,51 @@
         "work",
         "abc"
       ],
-      "path": "fu/弗兰克：A大调小提琴奏鸣曲 第一乐章.md",
+      "path": "fr/franck-sonata-1.md",
       "vol_id": "1",
       "vol_seq": 1
     },
-    "福斯特：哦，苏珊娜": {
-      "id": "福斯特：哦，苏珊娜",
-      "type": "chapter",
-      "label": "Foster: Oh! Susanna",
+    "franck": {
+      "id": "franck",
+      "type": "composer",
+      "label": "César Franck",
       "labels": {
-        "zh": "福斯特：哦，苏珊娜"
+        "zh": "弗兰克"
       },
       "aliases": [
-        "Oh! Susanna",
-        "福斯特：哦，苏珊娜"
+        "C. Franck",
+        "Franck",
+        "弗兰克"
       ],
       "tags": [
-        "chapter",
-        "work",
-        "abc"
+        "composer",
+        "romantic"
       ],
-      "path": "fu/福斯特：哦，苏珊娜.md",
-      "vol_id": "3",
-      "vol_seq": 3
+      "path": "fr/franck.md"
+    },
+    "弗兰克": {
+      "id": "弗兰克",
+      "type": "redirect",
+      "label": "César Franck (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "fu/弗兰克.md"
+    },
+    "弗兰克：A大调小提琴奏鸣曲 第一乐章": {
+      "id": "弗兰克：A大调小提琴奏鸣曲 第一乐章",
+      "type": "redirect",
+      "label": "Franck: Violin Sonata in A major, I (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "fu/弗兰克：A大调小提琴奏鸣曲 第一乐章.md"
+    },
+    "福斯特：哦，苏珊娜": {
+      "id": "福斯特：哦，苏珊娜",
+      "type": "redirect",
+      "label": "Foster: Oh! Susanna (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "fu/福斯特：哦，苏珊娜.md"
     },
     "g弦上的咏叹调": {
       "id": "g弦上的咏叹调",
@@ -616,24 +945,48 @@
       "tags": [],
       "path": "g0/g弦上的咏叹调.md"
     },
-    "古典小提琴作曲家索引": {
-      "id": "古典小提琴作曲家索引",
-      "type": "list",
-      "label": "Index of Classical Violin Composers",
+    "garryowen": {
+      "id": "garryowen",
+      "type": "chapter",
+      "label": "Garryowen",
       "labels": {
-        "zh": "古典小提琴作曲家索引"
+        "zh": "加里欧文"
       },
       "aliases": [
-        "古典小提琴作曲家索引"
+        "加里欧文"
       ],
       "tags": [
-        "list",
-        "index"
+        "chapter",
+        "work",
+        "abc"
       ],
-      "path": "gu/古典小提琴作曲家索引.md"
+      "path": "ga/garryowen.md",
+      "vol_id": "4",
+      "vol_seq": 4
     },
-    "古诺": {
-      "id": "古诺",
+    "gounod-ave-maria": {
+      "id": "gounod-ave-maria",
+      "type": "chapter",
+      "label": "Bach–Gounod: Ave Maria (violin)",
+      "labels": {
+        "zh": "巴赫/古诺《圣母颂》（小提琴）"
+      },
+      "aliases": [
+        "Ave Maria (Méditation sur le 1er Prélude de J. S. Bach), violin part",
+        "巴赫/古诺《圣母颂》（小提琴）",
+        "巴赫·古诺《圣母颂》（小提琴）"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "go/gounod-ave-maria.md",
+      "vol_id": "1",
+      "vol_seq": 1
+    },
+    "gounod": {
+      "id": "gounod",
       "type": "composer",
       "label": "Charles Gounod",
       "labels": {
@@ -648,10 +1001,64 @@
         "composer",
         "romantic"
       ],
+      "path": "go/gounod.md"
+    },
+    "greensleeves": {
+      "id": "greensleeves",
+      "type": "chapter",
+      "label": "Greensleeves",
+      "labels": {
+        "zh": "绿袖子"
+      },
+      "aliases": [
+        "绿袖子"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "gr/greensleeves.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "groves-of-blarney": {
+      "id": "groves-of-blarney",
+      "type": "chapter",
+      "label": "The Groves of Blarney",
+      "labels": {
+        "zh": "布拉尼的树林"
+      },
+      "aliases": [
+        "布拉尼的树林"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "gr/groves-of-blarney.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "古典小提琴作曲家索引": {
+      "id": "古典小提琴作曲家索引",
+      "type": "redirect",
+      "label": "Index of Classical Violin Composers (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "gu/古典小提琴作曲家索引.md"
+    },
+    "古诺": {
+      "id": "古诺",
+      "type": "redirect",
+      "label": "Charles Gounod (old URL)",
+      "aliases": [],
+      "tags": [],
       "path": "gu/古诺.md"
     },
-    "亨德尔": {
-      "id": "亨德尔",
+    "handel": {
+      "id": "handel",
       "type": "composer",
       "label": "George Frideric Handel",
       "labels": {
@@ -666,610 +1073,30 @@
         "composer",
         "baroque"
       ],
-      "path": "he/亨德尔.md"
+      "path": "ha/handel.md"
     },
-    "红发姑娘": {
-      "id": "红发姑娘",
+    "happy-birthday": {
+      "id": "happy-birthday",
       "type": "chapter",
-      "label": "The Red Haired Girl",
+      "label": "Happy Birthday to You",
       "labels": {
-        "zh": "红发姑娘"
+        "zh": "祝你生日快乐"
       },
       "aliases": [
-        "红发姑娘"
+        "Happy Birthday to You (Good-Morning to All)",
+        "祝你生日快乐"
       ],
       "tags": [
         "chapter",
         "work",
         "abc"
       ],
-      "path": "ho/红发姑娘.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "加里欧文": {
-      "id": "加里欧文",
-      "type": "chapter",
-      "label": "Garryowen",
-      "labels": {
-        "zh": "加里欧文"
-      },
-      "aliases": [
-        "加里欧文"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ji/加里欧文.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "开塞": {
-      "id": "开塞",
-      "type": "composer",
-      "label": "Heinrich Ernst Kayser",
-      "labels": {
-        "zh": "开塞"
-      },
-      "aliases": [
-        "H. E. Kayser",
-        "Kayser",
-        "开塞"
-      ],
-      "tags": [
-        "composer",
-        "romantic"
-      ],
-      "path": "ka/开塞.md"
-    },
-    "开塞op20练习曲集": {
-      "id": "开塞op20练习曲集",
-      "type": "collection",
-      "label": "Kayser: 36 Elementary and Progressive Studies, Op. 20",
-      "labels": {
-        "zh": "开塞 Op. 20 练习曲集"
-      },
-      "aliases": [
-        "开塞 Op. 20 练习曲集"
-      ],
-      "tags": [
-        "collection",
-        "etudes",
-        "violin"
-      ],
-      "path": "ka/开塞op20练习曲集.md"
-    },
-    "开塞：练习曲 Op.20 第1首": {
-      "id": "开塞：练习曲 Op.20 第1首",
-      "type": "chapter",
-      "label": "Kayser: Etude Op. 20 No. 1",
-      "labels": {
-        "zh": "开塞：练习曲 Op.20 第1首"
-      },
-      "aliases": [
-        "Etude Op. 20 No. 1 (Allegro moderato)",
-        "开塞：练习曲 Op.20 第1首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ka/开塞：练习曲 Op.20 第1首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "开塞：练习曲 Op.20 第2首": {
-      "id": "开塞：练习曲 Op.20 第2首",
-      "type": "chapter",
-      "label": "Kayser: Etude Op. 20 No. 2",
-      "labels": {
-        "zh": "开塞：练习曲 Op.20 第2首"
-      },
-      "aliases": [
-        "Etude Op. 20 No. 2 (Andante, quasi Adagio)",
-        "开塞：练习曲 Op.20 第2首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ka/开塞：练习曲 Op.20 第2首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "开塞：练习曲 Op.20 第3首": {
-      "id": "开塞：练习曲 Op.20 第3首",
-      "type": "chapter",
-      "label": "Kayser: Etude Op. 20 No. 3",
-      "labels": {
-        "zh": "开塞：练习曲 Op.20 第3首"
-      },
-      "aliases": [
-        "Etude Op. 20 No. 3 (Allegretto)",
-        "开塞：练习曲 Op.20 第3首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ka/开塞：练习曲 Op.20 第3首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "开塞：练习曲 Op.20 第6首": {
-      "id": "开塞：练习曲 Op.20 第6首",
-      "type": "chapter",
-      "label": "Kayser: Etude Op. 20 No. 6",
-      "labels": {
-        "zh": "开塞：练习曲 Op.20 第6首"
-      },
-      "aliases": [
-        "Etude Op. 20 No. 6 (Allegro molto)",
-        "开塞：练习曲 Op.20 第6首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ka/开塞：练习曲 Op.20 第6首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "开塞：练习曲 Op.20 第7首": {
-      "id": "开塞：练习曲 Op.20 第7首",
-      "type": "chapter",
-      "label": "Kayser: Etude Op. 20 No. 7",
-      "labels": {
-        "zh": "开塞：练习曲 Op.20 第7首"
-      },
-      "aliases": [
-        "Etude Op. 20 No. 7 (Allegro moderato)",
-        "开塞：练习曲 Op.20 第7首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ka/开塞：练习曲 Op.20 第7首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "克莱采尔": {
-      "id": "克莱采尔",
-      "type": "composer",
-      "label": "Rodolphe Kreutzer",
-      "labels": {
-        "zh": "克莱采尔"
-      },
-      "aliases": [
-        "R. Kreutzer",
-        "Kreutzer",
-        "克莱采尔"
-      ],
-      "tags": [
-        "composer",
-        "classical"
-      ],
-      "path": "ke/克莱采尔.md"
-    },
-    "克莱采尔42首练习曲": {
-      "id": "克莱采尔42首练习曲",
-      "type": "collection",
-      "label": "Kreutzer: 42 Studies or Caprices",
-      "labels": {
-        "zh": "克莱采尔 42 首练习曲"
-      },
-      "aliases": [
-        "克莱采尔 42 首练习曲"
-      ],
-      "tags": [
-        "collection",
-        "etudes",
-        "violin"
-      ],
-      "path": "ke/克莱采尔42首练习曲.md"
-    },
-    "克莱采尔：练习曲第2首": {
-      "id": "克莱采尔：练习曲第2首",
-      "type": "chapter",
-      "label": "Kreutzer: Etude No. 2",
-      "labels": {
-        "zh": "克莱采尔：练习曲第2首"
-      },
-      "aliases": [
-        "Etude No. 2 (Allegro moderato)",
-        "克莱采尔：练习曲第2首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ke/克莱采尔：练习曲第2首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "克莱采尔：练习曲第8首": {
-      "id": "克莱采尔：练习曲第8首",
-      "type": "chapter",
-      "label": "Kreutzer: Etude No. 8",
-      "labels": {
-        "zh": "克莱采尔：练习曲第8首"
-      },
-      "aliases": [
-        "Etude No. 8 (Allegro non troppo)",
-        "克莱采尔：练习曲第8首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ke/克莱采尔：练习曲第8首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "瞌睡的玛吉": {
-      "id": "瞌睡的玛吉",
-      "type": "chapter",
-      "label": "Drowsy Maggie",
-      "labels": {
-        "zh": "瞌睡的玛吉"
-      },
-      "aliases": [
-        "瞌睡的玛吉"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ke/瞌睡的玛吉.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "科雷利": {
-      "id": "科雷利",
-      "type": "composer",
-      "label": "Arcangelo Corelli",
-      "labels": {
-        "zh": "科雷利"
-      },
-      "aliases": [
-        "Corelli",
-        "科雷利"
-      ],
-      "tags": [
-        "composer",
-        "baroque"
-      ],
-      "path": "ke/科雷利.md"
-    },
-    "快去婚礼": {
-      "id": "快去婚礼",
-      "type": "chapter",
-      "label": "Haste to the Wedding",
-      "labels": {
-        "zh": "快去婚礼"
-      },
-      "aliases": [
-        "快去婚礼"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ku/快去婚礼.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "蓝山的小伙子": {
-      "id": "蓝山的小伙子",
-      "type": "chapter",
-      "label": "The Boys of Bluehill",
-      "labels": {
-        "zh": "蓝山的小伙子"
-      },
-      "aliases": [
-        "蓝山的小伙子"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "la/蓝山的小伙子.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "利物浦角笛舞": {
-      "id": "利物浦角笛舞",
-      "type": "chapter",
-      "label": "Liverpool Hornpipe",
-      "labels": {
-        "zh": "利物浦角笛舞"
-      },
-      "aliases": [
-        "利物浦角笛舞"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "li/利物浦角笛舞.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "铃儿响叮当": {
-      "id": "铃儿响叮当",
-      "type": "chapter",
-      "label": "Jingle Bells",
-      "labels": {
-        "zh": "铃儿响叮当"
-      },
-      "aliases": [
-        "铃儿响叮当"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "li/铃儿响叮当.md",
+      "path": "ha/happy-birthday.md",
       "vol_id": "3",
       "vol_seq": 3
     },
-    "伦敦德里角笛舞": {
-      "id": "伦敦德里角笛舞",
-      "type": "chapter",
-      "label": "The Londonderry Hornpipe",
-      "labels": {
-        "zh": "伦敦德里角笛舞"
-      },
-      "aliases": [
-        "伦敦德里角笛舞"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "lu/伦敦德里角笛舞.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "罗德": {
-      "id": "罗德",
-      "type": "composer",
-      "label": "Pierre Rode",
-      "labels": {
-        "zh": "罗德"
-      },
-      "aliases": [
-        "P. Rode",
-        "Rode",
-        "罗德"
-      ],
-      "tags": [
-        "composer",
-        "classical"
-      ],
-      "path": "lu/罗德.md"
-    },
-    "罗德24首随想曲": {
-      "id": "罗德24首随想曲",
-      "type": "collection",
-      "label": "Rode: 24 Caprices, Op. 22",
-      "labels": {
-        "zh": "罗德 24 首随想曲"
-      },
-      "aliases": [
-        "罗德 24 首随想曲"
-      ],
-      "tags": [
-        "collection",
-        "etudes",
-        "violin"
-      ],
-      "path": "lu/罗德24首随想曲.md"
-    },
-    "绿袖子": {
-      "id": "绿袖子",
-      "type": "chapter",
-      "label": "Greensleeves",
-      "labels": {
-        "zh": "绿袖子"
-      },
-      "aliases": [
-        "绿袖子"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "lv/绿袖子.md",
-      "vol_id": "3",
-      "vol_seq": 3
-    },
-    "曼尼马斯克": {
-      "id": "曼尼马斯克",
-      "type": "chapter",
-      "label": "Money Musk",
-      "labels": {
-        "zh": "曼尼马斯克"
-      },
-      "aliases": [
-        "曼尼马斯克"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ma/曼尼马斯克.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "芒斯特之星": {
-      "id": "芒斯特之星",
-      "type": "chapter",
-      "label": "The Star of Munster",
-      "labels": {
-        "zh": "芒斯特之星"
-      },
-      "aliases": [
-        "芒斯特之星"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ma/芒斯特之星.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "马扎斯": {
-      "id": "马扎斯",
-      "type": "composer",
-      "label": "Jacques Féréol Mazas",
-      "labels": {
-        "zh": "马扎斯"
-      },
-      "aliases": [
-        "J. F. Mazas",
-        "Mazas",
-        "马扎斯"
-      ],
-      "tags": [
-        "composer",
-        "classical-romantic"
-      ],
-      "path": "ma/马扎斯.md"
-    },
-    "马扎斯op36练习曲集": {
-      "id": "马扎斯op36练习曲集",
-      "type": "collection",
-      "label": "Mazas: 75 Études, Op. 36",
-      "labels": {
-        "zh": "马扎斯 Op. 36 练习曲集"
-      },
-      "aliases": [
-        "马扎斯 Op. 36 练习曲集"
-      ],
-      "tags": [
-        "collection",
-        "etudes",
-        "violin"
-      ],
-      "path": "ma/马扎斯op36练习曲集.md"
-    },
-    "马斯涅": {
-      "id": "马斯涅",
-      "type": "composer",
-      "label": "Jules Massenet",
-      "labels": {
-        "zh": "马斯涅"
-      },
-      "aliases": [
-        "J. Massenet",
-        "Massenet",
-        "马斯涅"
-      ],
-      "tags": [
-        "composer",
-        "romantic"
-      ],
-      "path": "ma/马斯涅.md"
-    },
-    "马斯涅《沉思》（选自歌剧《泰伊斯》）": {
-      "id": "马斯涅《沉思》（选自歌剧《泰伊斯》）",
-      "type": "chapter",
-      "label": "Massenet: Méditation from Thaïs",
-      "labels": {
-        "zh": "马斯涅《沉思》（选自歌剧《泰伊斯》）"
-      },
-      "aliases": [
-        "Méditation (Thaïs), transcription for violin and piano by M. P. Marsick",
-        "马斯涅《沉思》（选自歌剧《泰伊斯》）"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ma/马斯涅《沉思》（选自歌剧《泰伊斯》）.md",
-      "vol_id": "1",
-      "vol_seq": 1
-    },
-    "马洛的浪子": {
-      "id": "马洛的浪子",
-      "type": "chapter",
-      "label": "The Rakes of Mallow",
-      "labels": {
-        "zh": "马洛的浪子"
-      },
-      "aliases": [
-        "马洛的浪子"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ma/马洛的浪子.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "麦克劳德小姐里尔舞": {
-      "id": "麦克劳德小姐里尔舞",
-      "type": "chapter",
-      "label": "Miss McLeod's Reel",
-      "labels": {
-        "zh": "麦克劳德小姐里尔舞"
-      },
-      "aliases": [
-        "麦克劳德小姐里尔舞"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ma/麦克劳德小姐里尔舞.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "门德尔松": {
-      "id": "门德尔松",
-      "type": "composer",
-      "label": "Felix Mendelssohn",
-      "labels": {
-        "zh": "门德尔松"
-      },
-      "aliases": [
-        "F. Mendelssohn",
-        "Mendelssohn",
-        "门德尔松"
-      ],
-      "tags": [
-        "composer",
-        "romantic"
-      ],
-      "path": "me/门德尔松.md"
-    },
-    "门德尔松：听啊，天使高声唱": {
-      "id": "门德尔松：听啊，天使高声唱",
+    "hark-the-herald": {
+      "id": "hark-the-herald",
       "type": "chapter",
       "label": "Mendelssohn: Hark! The Herald Angels Sing",
       "labels": {
@@ -1284,12 +1111,814 @@
         "work",
         "abc"
       ],
-      "path": "me/门德尔松：听啊，天使高声唱.md",
+      "path": "ha/hark-the-herald.md",
       "vol_id": "3",
       "vol_seq": 3
     },
-    "茉莉花": {
-      "id": "茉莉花",
+    "harvest-home": {
+      "id": "harvest-home",
+      "type": "chapter",
+      "label": "Harvest Home",
+      "labels": {
+        "zh": "丰收归来"
+      },
+      "aliases": [
+        "丰收归来"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ha/harvest-home.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "haste-to-the-wedding": {
+      "id": "haste-to-the-wedding",
+      "type": "chapter",
+      "label": "Haste to the Wedding",
+      "labels": {
+        "zh": "快去婚礼"
+      },
+      "aliases": [
+        "快去婚礼"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ha/haste-to-the-wedding.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "亨德尔": {
+      "id": "亨德尔",
+      "type": "redirect",
+      "label": "George Frideric Handel (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "he/亨德尔.md"
+    },
+    "红发姑娘": {
+      "id": "红发姑娘",
+      "type": "redirect",
+      "label": "The Red Haired Girl (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ho/红发姑娘.md"
+    },
+    "jingle-bells": {
+      "id": "jingle-bells",
+      "type": "chapter",
+      "label": "Jingle Bells",
+      "labels": {
+        "zh": "铃儿响叮当"
+      },
+      "aliases": [
+        "铃儿响叮当"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ji/jingle-bells.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "加里欧文": {
+      "id": "加里欧文",
+      "type": "redirect",
+      "label": "Garryowen (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ji/加里欧文.md"
+    },
+    "joy-to-the-world": {
+      "id": "joy-to-the-world",
+      "type": "chapter",
+      "label": "Joy to the World",
+      "labels": {
+        "zh": "普世欢腾"
+      },
+      "aliases": [
+        "普世欢腾"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "jo/joy-to-the-world.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "kayser-20-01": {
+      "id": "kayser-20-01",
+      "type": "chapter",
+      "label": "Kayser: Etude Op. 20 No. 1",
+      "labels": {
+        "zh": "开塞：练习曲 Op.20 第1首"
+      },
+      "aliases": [
+        "Etude Op. 20 No. 1 (Allegro moderato)",
+        "开塞：练习曲 Op.20 第1首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ka/kayser-20-01.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "kayser-20-02": {
+      "id": "kayser-20-02",
+      "type": "chapter",
+      "label": "Kayser: Etude Op. 20 No. 2",
+      "labels": {
+        "zh": "开塞：练习曲 Op.20 第2首"
+      },
+      "aliases": [
+        "Etude Op. 20 No. 2 (Andante, quasi Adagio)",
+        "开塞：练习曲 Op.20 第2首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ka/kayser-20-02.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "kayser-20-03": {
+      "id": "kayser-20-03",
+      "type": "chapter",
+      "label": "Kayser: Etude Op. 20 No. 3",
+      "labels": {
+        "zh": "开塞：练习曲 Op.20 第3首"
+      },
+      "aliases": [
+        "Etude Op. 20 No. 3 (Allegretto)",
+        "开塞：练习曲 Op.20 第3首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ka/kayser-20-03.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "kayser-20-06": {
+      "id": "kayser-20-06",
+      "type": "chapter",
+      "label": "Kayser: Etude Op. 20 No. 6",
+      "labels": {
+        "zh": "开塞：练习曲 Op.20 第6首"
+      },
+      "aliases": [
+        "Etude Op. 20 No. 6 (Allegro molto)",
+        "开塞：练习曲 Op.20 第6首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ka/kayser-20-06.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "kayser-20-07": {
+      "id": "kayser-20-07",
+      "type": "chapter",
+      "label": "Kayser: Etude Op. 20 No. 7",
+      "labels": {
+        "zh": "开塞：练习曲 Op.20 第7首"
+      },
+      "aliases": [
+        "Etude Op. 20 No. 7 (Allegro moderato)",
+        "开塞：练习曲 Op.20 第7首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ka/kayser-20-07.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "kayser-op20": {
+      "id": "kayser-op20",
+      "type": "collection",
+      "label": "Kayser: 36 Elementary and Progressive Studies, Op. 20",
+      "labels": {
+        "zh": "开塞 Op. 20 练习曲集"
+      },
+      "aliases": [
+        "开塞 Op. 20 练习曲集"
+      ],
+      "tags": [
+        "collection",
+        "etudes",
+        "violin"
+      ],
+      "path": "ka/kayser-op20.md"
+    },
+    "kayser": {
+      "id": "kayser",
+      "type": "composer",
+      "label": "Heinrich Ernst Kayser",
+      "labels": {
+        "zh": "开塞"
+      },
+      "aliases": [
+        "H. E. Kayser",
+        "Kayser",
+        "开塞"
+      ],
+      "tags": [
+        "composer",
+        "romantic"
+      ],
+      "path": "ka/kayser.md"
+    },
+    "开塞": {
+      "id": "开塞",
+      "type": "redirect",
+      "label": "Heinrich Ernst Kayser (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ka/开塞.md"
+    },
+    "开塞op20练习曲集": {
+      "id": "开塞op20练习曲集",
+      "type": "redirect",
+      "label": "Kayser: 36 Elementary and Progressive Studies, Op. 20 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ka/开塞op20练习曲集.md"
+    },
+    "开塞：练习曲 Op.20 第1首": {
+      "id": "开塞：练习曲 Op.20 第1首",
+      "type": "redirect",
+      "label": "Kayser: Etude Op. 20 No. 1 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ka/开塞：练习曲 Op.20 第1首.md"
+    },
+    "开塞：练习曲 Op.20 第2首": {
+      "id": "开塞：练习曲 Op.20 第2首",
+      "type": "redirect",
+      "label": "Kayser: Etude Op. 20 No. 2 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ka/开塞：练习曲 Op.20 第2首.md"
+    },
+    "开塞：练习曲 Op.20 第3首": {
+      "id": "开塞：练习曲 Op.20 第3首",
+      "type": "redirect",
+      "label": "Kayser: Etude Op. 20 No. 3 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ka/开塞：练习曲 Op.20 第3首.md"
+    },
+    "开塞：练习曲 Op.20 第6首": {
+      "id": "开塞：练习曲 Op.20 第6首",
+      "type": "redirect",
+      "label": "Kayser: Etude Op. 20 No. 6 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ka/开塞：练习曲 Op.20 第6首.md"
+    },
+    "开塞：练习曲 Op.20 第7首": {
+      "id": "开塞：练习曲 Op.20 第7首",
+      "type": "redirect",
+      "label": "Kayser: Etude Op. 20 No. 7 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ka/开塞：练习曲 Op.20 第7首.md"
+    },
+    "克莱采尔": {
+      "id": "克莱采尔",
+      "type": "redirect",
+      "label": "Rodolphe Kreutzer (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ke/克莱采尔.md"
+    },
+    "克莱采尔42首练习曲": {
+      "id": "克莱采尔42首练习曲",
+      "type": "redirect",
+      "label": "Kreutzer: 42 Studies or Caprices (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ke/克莱采尔42首练习曲.md"
+    },
+    "克莱采尔：练习曲第2首": {
+      "id": "克莱采尔：练习曲第2首",
+      "type": "redirect",
+      "label": "Kreutzer: Etude No. 2 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ke/克莱采尔：练习曲第2首.md"
+    },
+    "克莱采尔：练习曲第8首": {
+      "id": "克莱采尔：练习曲第8首",
+      "type": "redirect",
+      "label": "Kreutzer: Etude No. 8 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ke/克莱采尔：练习曲第8首.md"
+    },
+    "瞌睡的玛吉": {
+      "id": "瞌睡的玛吉",
+      "type": "redirect",
+      "label": "Drowsy Maggie (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ke/瞌睡的玛吉.md"
+    },
+    "科雷利": {
+      "id": "科雷利",
+      "type": "redirect",
+      "label": "Arcangelo Corelli (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ke/科雷利.md"
+    },
+    "kiss-the-maid": {
+      "id": "kiss-the-maid",
+      "type": "chapter",
+      "label": "Kiss the Maid Behind the Barrel",
+      "labels": {
+        "zh": "桶后吻姑娘"
+      },
+      "aliases": [
+        "桶后吻姑娘"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ki/kiss-the-maid.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "kreutzer-02": {
+      "id": "kreutzer-02",
+      "type": "chapter",
+      "label": "Kreutzer: Etude No. 2",
+      "labels": {
+        "zh": "克莱采尔：练习曲第2首"
+      },
+      "aliases": [
+        "Etude No. 2 (Allegro moderato)",
+        "克莱采尔：练习曲第2首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "kr/kreutzer-02.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "kreutzer-08": {
+      "id": "kreutzer-08",
+      "type": "chapter",
+      "label": "Kreutzer: Etude No. 8",
+      "labels": {
+        "zh": "克莱采尔：练习曲第8首"
+      },
+      "aliases": [
+        "Etude No. 8 (Allegro non troppo)",
+        "克莱采尔：练习曲第8首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "kr/kreutzer-08.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "kreutzer-42-etudes": {
+      "id": "kreutzer-42-etudes",
+      "type": "collection",
+      "label": "Kreutzer: 42 Studies or Caprices",
+      "labels": {
+        "zh": "克莱采尔 42 首练习曲"
+      },
+      "aliases": [
+        "克莱采尔 42 首练习曲"
+      ],
+      "tags": [
+        "collection",
+        "etudes",
+        "violin"
+      ],
+      "path": "kr/kreutzer-42-etudes.md"
+    },
+    "kreutzer": {
+      "id": "kreutzer",
+      "type": "composer",
+      "label": "Rodolphe Kreutzer",
+      "labels": {
+        "zh": "克莱采尔"
+      },
+      "aliases": [
+        "R. Kreutzer",
+        "Kreutzer",
+        "克莱采尔"
+      ],
+      "tags": [
+        "composer",
+        "classical"
+      ],
+      "path": "kr/kreutzer.md"
+    },
+    "快去婚礼": {
+      "id": "快去婚礼",
+      "type": "redirect",
+      "label": "Haste to the Wedding (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ku/快去婚礼.md"
+    },
+    "蓝山的小伙子": {
+      "id": "蓝山的小伙子",
+      "type": "redirect",
+      "label": "The Boys of Bluehill (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "la/蓝山的小伙子.md"
+    },
+    "lightly-row": {
+      "id": "lightly-row",
+      "type": "chapter",
+      "label": "Lightly Row",
+      "labels": {
+        "zh": "轻轻划"
+      },
+      "aliases": [
+        "轻轻划"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "li/lightly-row.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "liverpool-hornpipe": {
+      "id": "liverpool-hornpipe",
+      "type": "chapter",
+      "label": "Liverpool Hornpipe",
+      "labels": {
+        "zh": "利物浦角笛舞"
+      },
+      "aliases": [
+        "利物浦角笛舞"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "li/liverpool-hornpipe.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "利物浦角笛舞": {
+      "id": "利物浦角笛舞",
+      "type": "redirect",
+      "label": "Liverpool Hornpipe (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "li/利物浦角笛舞.md"
+    },
+    "铃儿响叮当": {
+      "id": "铃儿响叮当",
+      "type": "redirect",
+      "label": "Jingle Bells (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "li/铃儿响叮当.md"
+    },
+    "londonderry-hornpipe": {
+      "id": "londonderry-hornpipe",
+      "type": "chapter",
+      "label": "The Londonderry Hornpipe",
+      "labels": {
+        "zh": "伦敦德里角笛舞"
+      },
+      "aliases": [
+        "伦敦德里角笛舞"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "lo/londonderry-hornpipe.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "long-long-ago": {
+      "id": "long-long-ago",
+      "type": "chapter",
+      "label": "Bayly: Long, Long Ago",
+      "labels": {
+        "zh": "贝利：很久以前"
+      },
+      "aliases": [
+        "Long, Long Ago",
+        "贝利：很久以前"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "lo/long-long-ago.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "伦敦德里角笛舞": {
+      "id": "伦敦德里角笛舞",
+      "type": "redirect",
+      "label": "The Londonderry Hornpipe (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "lu/伦敦德里角笛舞.md"
+    },
+    "罗德": {
+      "id": "罗德",
+      "type": "redirect",
+      "label": "Pierre Rode (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "lu/罗德.md"
+    },
+    "罗德24首随想曲": {
+      "id": "罗德24首随想曲",
+      "type": "redirect",
+      "label": "Rode: 24 Caprices, Op. 22 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "lu/罗德24首随想曲.md"
+    },
+    "绿袖子": {
+      "id": "绿袖子",
+      "type": "redirect",
+      "label": "Greensleeves (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "lv/绿袖子.md"
+    },
+    "masons-apron": {
+      "id": "masons-apron",
+      "type": "chapter",
+      "label": "The Mason's Apron",
+      "labels": {
+        "zh": "石匠的围裙"
+      },
+      "aliases": [
+        "石匠的围裙"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ma/masons-apron.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "massenet-meditation": {
+      "id": "massenet-meditation",
+      "type": "chapter",
+      "label": "Massenet: Méditation from Thaïs",
+      "labels": {
+        "zh": "马斯涅《沉思》（选自歌剧《泰伊斯》）"
+      },
+      "aliases": [
+        "Méditation (Thaïs), transcription for violin and piano by M. P. Marsick",
+        "马斯涅《沉思》（选自歌剧《泰伊斯》）"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ma/massenet-meditation.md",
+      "vol_id": "1",
+      "vol_seq": 1
+    },
+    "massenet": {
+      "id": "massenet",
+      "type": "composer",
+      "label": "Jules Massenet",
+      "labels": {
+        "zh": "马斯涅"
+      },
+      "aliases": [
+        "J. Massenet",
+        "Massenet",
+        "马斯涅"
+      ],
+      "tags": [
+        "composer",
+        "romantic"
+      ],
+      "path": "ma/massenet.md"
+    },
+    "mazas-op36": {
+      "id": "mazas-op36",
+      "type": "collection",
+      "label": "Mazas: 75 Études, Op. 36",
+      "labels": {
+        "zh": "马扎斯 Op. 36 练习曲集"
+      },
+      "aliases": [
+        "马扎斯 Op. 36 练习曲集"
+      ],
+      "tags": [
+        "collection",
+        "etudes",
+        "violin"
+      ],
+      "path": "ma/mazas-op36.md"
+    },
+    "mazas": {
+      "id": "mazas",
+      "type": "composer",
+      "label": "Jacques Féréol Mazas",
+      "labels": {
+        "zh": "马扎斯"
+      },
+      "aliases": [
+        "J. F. Mazas",
+        "Mazas",
+        "马扎斯"
+      ],
+      "tags": [
+        "composer",
+        "classical-romantic"
+      ],
+      "path": "ma/mazas.md"
+    },
+    "曼尼马斯克": {
+      "id": "曼尼马斯克",
+      "type": "redirect",
+      "label": "Money Musk (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ma/曼尼马斯克.md"
+    },
+    "芒斯特之星": {
+      "id": "芒斯特之星",
+      "type": "redirect",
+      "label": "The Star of Munster (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ma/芒斯特之星.md"
+    },
+    "马扎斯": {
+      "id": "马扎斯",
+      "type": "redirect",
+      "label": "Jacques Féréol Mazas (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ma/马扎斯.md"
+    },
+    "马扎斯op36练习曲集": {
+      "id": "马扎斯op36练习曲集",
+      "type": "redirect",
+      "label": "Mazas: 75 Études, Op. 36 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ma/马扎斯op36练习曲集.md"
+    },
+    "马斯涅": {
+      "id": "马斯涅",
+      "type": "redirect",
+      "label": "Jules Massenet (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ma/马斯涅.md"
+    },
+    "马斯涅《沉思》（选自歌剧《泰伊斯》）": {
+      "id": "马斯涅《沉思》（选自歌剧《泰伊斯》）",
+      "type": "redirect",
+      "label": "Massenet: Méditation from Thaïs (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ma/马斯涅《沉思》（选自歌剧《泰伊斯》）.md"
+    },
+    "马洛的浪子": {
+      "id": "马洛的浪子",
+      "type": "redirect",
+      "label": "The Rakes of Mallow (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ma/马洛的浪子.md"
+    },
+    "麦克劳德小姐里尔舞": {
+      "id": "麦克劳德小姐里尔舞",
+      "type": "redirect",
+      "label": "Miss McLeod's Reel (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ma/麦克劳德小姐里尔舞.md"
+    },
+    "mendelssohn": {
+      "id": "mendelssohn",
+      "type": "composer",
+      "label": "Felix Mendelssohn",
+      "labels": {
+        "zh": "门德尔松"
+      },
+      "aliases": [
+        "F. Mendelssohn",
+        "Mendelssohn",
+        "门德尔松"
+      ],
+      "tags": [
+        "composer",
+        "romantic"
+      ],
+      "path": "me/mendelssohn.md"
+    },
+    "门德尔松": {
+      "id": "门德尔松",
+      "type": "redirect",
+      "label": "Felix Mendelssohn (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "me/门德尔松.md"
+    },
+    "门德尔松：听啊，天使高声唱": {
+      "id": "门德尔松：听啊，天使高声唱",
+      "type": "redirect",
+      "label": "Mendelssohn: Hark! The Herald Angels Sing (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "me/门德尔松：听啊，天使高声唱.md"
+    },
+    "minstrel-boy": {
+      "id": "minstrel-boy",
+      "type": "chapter",
+      "label": "The Minstrel Boy",
+      "labels": {
+        "zh": "吟游少年"
+      },
+      "aliases": [
+        "吟游少年"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "mi/minstrel-boy.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "miss-mcleods-reel": {
+      "id": "miss-mcleods-reel",
+      "type": "chapter",
+      "label": "Miss McLeod's Reel",
+      "labels": {
+        "zh": "麦克劳德小姐里尔舞"
+      },
+      "aliases": [
+        "麦克劳德小姐里尔舞"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "mi/miss-mcleods-reel.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "mo-li-hua": {
+      "id": "mo-li-hua",
       "type": "chapter",
       "label": "Mo Li Hua (Jasmine Flower)",
       "labels": {
@@ -1304,30 +1933,31 @@
         "work",
         "abc"
       ],
-      "path": "mo/茉莉花.md",
+      "path": "mo/mo-li-hua.md",
       "vol_id": "3",
       "vol_seq": 3
     },
-    "莫扎特": {
-      "id": "莫扎特",
-      "type": "composer",
-      "label": "Wolfgang Amadeus Mozart",
+    "money-musk": {
+      "id": "money-musk",
+      "type": "chapter",
+      "label": "Money Musk",
       "labels": {
-        "zh": "莫扎特"
+        "zh": "曼尼马斯克"
       },
       "aliases": [
-        "W. A. Mozart",
-        "Mozart",
-        "莫扎特"
+        "曼尼马斯克"
       ],
       "tags": [
-        "composer",
-        "classical"
+        "chapter",
+        "work",
+        "abc"
       ],
-      "path": "mo/莫扎特.md"
+      "path": "mo/money-musk.md",
+      "vol_id": "4",
+      "vol_seq": 4
     },
-    "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）": {
-      "id": "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）",
+    "mozart-nachtmusik-1": {
+      "id": "mozart-nachtmusik-1",
       "type": "chapter",
       "label": "Mozart: Eine kleine Nachtmusik, I. Allegro (violin 1)",
       "labels": {
@@ -1342,485 +1972,78 @@
         "work",
         "abc"
       ],
-      "path": "mo/莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）.md",
+      "path": "mo/mozart-nachtmusik-1.md",
       "vol_id": "1",
       "vol_seq": 1
+    },
+    "mozart": {
+      "id": "mozart",
+      "type": "composer",
+      "label": "Wolfgang Amadeus Mozart",
+      "labels": {
+        "zh": "莫扎特"
+      },
+      "aliases": [
+        "W. A. Mozart",
+        "Mozart",
+        "莫扎特"
+      ],
+      "tags": [
+        "composer",
+        "classical"
+      ],
+      "path": "mo/mozart.md"
+    },
+    "茉莉花": {
+      "id": "茉莉花",
+      "type": "redirect",
+      "label": "Mo Li Hua (Jasmine Flower) (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "mo/茉莉花.md"
+    },
+    "莫扎特": {
+      "id": "莫扎特",
+      "type": "redirect",
+      "label": "Wolfgang Amadeus Mozart (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "mo/莫扎特.md"
+    },
+    "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）": {
+      "id": "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）",
+      "type": "redirect",
+      "label": "Mozart: Eine kleine Nachtmusik, I. Allegro (violin 1) (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "mo/莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）.md"
     },
     "莫赫悬崖": {
       "id": "莫赫悬崖",
-      "type": "chapter",
-      "label": "The Cliffs of Moher",
-      "labels": {
-        "zh": "莫赫悬崖"
-      },
-      "aliases": [
-        "莫赫悬崖"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "mo/莫赫悬崖.md",
-      "vol_id": "4",
-      "vol_seq": 4
+      "type": "redirect",
+      "label": "The Cliffs of Moher (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "mo/莫赫悬崖.md"
     },
     "魔鬼之梦": {
       "id": "魔鬼之梦",
-      "type": "chapter",
-      "label": "Devil's Dream",
-      "labels": {
-        "zh": "魔鬼之梦"
-      },
-      "aliases": [
-        "魔鬼之梦"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "mo/魔鬼之梦.md",
-      "vol_id": "4",
-      "vol_seq": 4
+      "type": "redirect",
+      "label": "Devil's Dream (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "mo/魔鬼之梦.md"
     },
     "拿破仑撤退": {
       "id": "拿破仑撤退",
-      "type": "chapter",
-      "label": "Bonaparte's Retreat",
-      "labels": {
-        "zh": "拿破仑撤退"
-      },
-      "aliases": [
-        "拿破仑撤退"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "na/拿破仑撤退.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "帕格尼尼": {
-      "id": "帕格尼尼",
-      "type": "composer",
-      "label": "Niccolò Paganini",
-      "labels": {
-        "zh": "帕格尼尼"
-      },
-      "aliases": [
-        "N. Paganini",
-        "Paganini",
-        "帕格尼尼"
-      ],
-      "tags": [
-        "composer",
-        "romantic"
-      ],
-      "path": "pa/帕格尼尼.md"
-    },
-    "帕格尼尼第24首随想曲": {
-      "id": "帕格尼尼第24首随想曲",
       "type": "redirect",
-      "label": "Paganini: Caprice No. 24 (work page)",
-      "aliases": [
-        "帕格尼尼第24首随想曲"
-      ],
+      "label": "Bonaparte's Retreat (old URL)",
+      "aliases": [],
       "tags": [],
-      "path": "pa/帕格尼尼第24首随想曲.md"
+      "path": "na/拿破仑撤退.md"
     },
-    "帕格尼尼：第24首随想曲": {
-      "id": "帕格尼尼：第24首随想曲",
-      "type": "chapter",
-      "label": "Paganini: Caprice No. 24",
-      "labels": {
-        "zh": "帕格尼尼：第24首随想曲"
-      },
-      "aliases": [
-        "Caprice No. 24 (Theme, 11 variations and Finale)",
-        "帕格尼尼：第24首随想曲"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "pa/帕格尼尼：第24首随想曲.md",
-      "vol_id": "1",
-      "vol_seq": 1
-    },
-    "帕赫贝尔": {
-      "id": "帕赫贝尔",
-      "type": "composer",
-      "label": "Johann Pachelbel",
-      "labels": {
-        "zh": "帕赫贝尔"
-      },
-      "aliases": [
-        "J. Pachelbel",
-        "Pachelbel",
-        "帕赫贝尔"
-      ],
-      "tags": [
-        "composer",
-        "baroque"
-      ],
-      "path": "pa/帕赫贝尔.md"
-    },
-    "帕赫贝尔《D大调卡农》（第一小提琴）": {
-      "id": "帕赫贝尔《D大调卡农》（第一小提琴）",
-      "type": "chapter",
-      "label": "Pachelbel: Canon in D (violin 1)",
-      "labels": {
-        "zh": "帕赫贝尔《D大调卡农》（第一小提琴）"
-      },
-      "aliases": [
-        "Canon in D (Canon per 3 violini e basso), Violin I",
-        "帕赫贝尔《D大调卡农》（第一小提琴）"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "pa/帕赫贝尔《D大调卡农》（第一小提琴）.md",
-      "vol_id": "1",
-      "vol_seq": 1
-    },
-    "佩戴绿色": {
-      "id": "佩戴绿色",
-      "type": "chapter",
-      "label": "The Wearing of the Green",
-      "labels": {
-        "zh": "佩戴绿色"
-      },
-      "aliases": [
-        "佩戴绿色"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "pe/佩戴绿色.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "平安夜": {
-      "id": "平安夜",
-      "type": "chapter",
-      "label": "Silent Night",
-      "labels": {
-        "zh": "平安夜"
-      },
-      "aliases": [
-        "平安夜"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "pi/平安夜.md",
-      "vol_id": "3",
-      "vol_seq": 3
-    },
-    "普世欢腾": {
-      "id": "普世欢腾",
-      "type": "chapter",
-      "label": "Joy to the World",
-      "labels": {
-        "zh": "普世欢腾"
-      },
-      "aliases": [
-        "普世欢腾"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "pu/普世欢腾.md",
-      "vol_id": "3",
-      "vol_seq": 3
-    },
-    "奇异恩典": {
-      "id": "奇异恩典",
-      "type": "chapter",
-      "label": "Amazing Grace",
-      "labels": {
-        "zh": "奇异恩典"
-      },
-      "aliases": [
-        "奇异恩典"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "qi/奇异恩典.md",
-      "vol_id": "3",
-      "vol_seq": 3
-    },
-    "轻摇，可爱的马车": {
-      "id": "轻摇，可爱的马车",
-      "type": "chapter",
-      "label": "Swing Low, Sweet Chariot",
-      "labels": {
-        "zh": "轻摇，可爱的马车"
-      },
-      "aliases": [
-        "轻摇，可爱的马车"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "qi/轻摇，可爱的马车.md",
-      "vol_id": "3",
-      "vol_seq": 3
-    },
-    "轻轻划": {
-      "id": "轻轻划",
-      "type": "chapter",
-      "label": "Lightly Row",
-      "labels": {
-        "zh": "轻轻划"
-      },
-      "aliases": [
-        "轻轻划"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "qi/轻轻划.md",
-      "vol_id": "3",
-      "vol_seq": 3
-    },
-    "去加州": {
-      "id": "去加州",
-      "type": "chapter",
-      "label": "Off to California",
-      "labels": {
-        "zh": "去加州"
-      },
-      "aliases": [
-        "去加州"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "qu/去加州.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "萨拉萨蒂": {
-      "id": "萨拉萨蒂",
-      "type": "composer",
-      "label": "Pablo de Sarasate",
-      "labels": {
-        "zh": "萨拉萨蒂"
-      },
-      "aliases": [
-        "P. de Sarasate",
-        "Sarasate",
-        "萨拉萨蒂"
-      ],
-      "tags": [
-        "composer",
-        "romantic"
-      ],
-      "path": "sa/萨拉萨蒂.md"
-    },
-    "圣帕特里克节": {
-      "id": "圣帕特里克节",
-      "type": "chapter",
-      "label": "St. Patrick's Day",
-      "labels": {
-        "zh": "圣帕特里克节"
-      },
-      "aliases": [
-        "圣帕特里克节"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "sh/圣帕特里克节.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "圣桑": {
-      "id": "圣桑",
-      "type": "composer",
-      "label": "Camille Saint-Saëns",
-      "labels": {
-        "zh": "圣桑"
-      },
-      "aliases": [
-        "C. Saint-Saëns",
-        "Saint-Saens",
-        "圣桑"
-      ],
-      "tags": [
-        "composer",
-        "romantic"
-      ],
-      "path": "sh/圣桑.md"
-    },
-    "圣桑《天鹅》（小提琴版）": {
-      "id": "圣桑《天鹅》（小提琴版）",
-      "type": "chapter",
-      "label": "Saint-Saëns: The Swan (violin version)",
-      "labels": {
-        "zh": "圣桑《天鹅》（小提琴版）"
-      },
-      "aliases": [
-        "Le Cygne (Le Carnaval des animaux, No. 13), transcription pour violon ou flûte",
-        "圣桑《天鹅》（小提琴版）"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "sh/圣桑《天鹅》（小提琴版）.md",
-      "vol_id": "1",
-      "vol_seq": 1
-    },
-    "圣母颂巴赫古诺": {
-      "id": "圣母颂巴赫古诺",
-      "type": "redirect",
-      "label": "Bach–Gounod: Ave Maria (violin) (work page)",
-      "aliases": [
-        "圣母颂（巴赫/古诺）"
-      ],
-      "tags": [],
-      "path": "sh/圣母颂巴赫古诺.md"
-    },
-    "圣诞树（哦，枞树）": {
-      "id": "圣诞树（哦，枞树）",
-      "type": "chapter",
-      "label": "O Christmas Tree (O Tannenbaum)",
-      "labels": {
-        "zh": "圣诞树（哦，枞树）"
-      },
-      "aliases": [
-        "O Tannenbaum (O Faithful Pine)",
-        "圣诞树（哦，枞树）"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "sh/圣诞树（哦，枞树）.md",
-      "vol_id": "3",
-      "vol_seq": 3
-    },
-    "士兵的欢乐": {
-      "id": "士兵的欢乐",
-      "type": "chapter",
-      "label": "Soldier's Joy",
-      "labels": {
-        "zh": "士兵的欢乐"
-      },
-      "aliases": [
-        "士兵的欢乐"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "sh/士兵的欢乐.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "水手角笛舞": {
-      "id": "水手角笛舞",
-      "type": "chapter",
-      "label": "Sailor's Hornpipe",
-      "labels": {
-        "zh": "水手角笛舞"
-      },
-      "aliases": [
-        "水手角笛舞"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "sh/水手角笛舞.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "石匠的围裙": {
-      "id": "石匠的围裙",
-      "type": "chapter",
-      "label": "The Mason's Apron",
-      "labels": {
-        "zh": "石匠的围裙"
-      },
-      "aliases": [
-        "石匠的围裙"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "sh/石匠的围裙.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "舍夫契克": {
-      "id": "舍夫契克",
-      "type": "composer",
-      "label": "Otakar Ševčík",
-      "labels": {
-        "zh": "舍夫契克"
-      },
-      "aliases": [
-        "O. Ševčík",
-        "Sevcik",
-        "舍夫契克"
-      ],
-      "tags": [
-        "composer",
-        "romantic-modern"
-      ],
-      "path": "sh/舍夫契克.md"
-    },
-    "舍夫契克op1学校": {
-      "id": "舍夫契克op1学校",
-      "type": "collection",
-      "label": "Ševčík: School of Violin Technics, Op. 1",
-      "labels": {
-        "zh": "舍夫契克 Op. 1 学校"
-      },
-      "aliases": [
-        "舍夫契克 Op. 1 学校"
-      ],
-      "tags": [
-        "collection",
-        "etudes",
-        "violin"
-      ],
-      "path": "sh/舍夫契克op1学校.md"
-    },
-    "舒尔茨：来吧，孩子们": {
-      "id": "舒尔茨：来吧，孩子们",
+    "o-come-little-children": {
+      "id": "o-come-little-children",
       "type": "chapter",
       "label": "Schulz: O Come, Little Children",
       "labels": {
@@ -1835,7 +2058,598 @@
         "work",
         "abc"
       ],
-      "path": "sh/舒尔茨：来吧，孩子们.md",
+      "path": "oc/o-come-little-children.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "off-to-california": {
+      "id": "off-to-california",
+      "type": "chapter",
+      "label": "Off to California",
+      "labels": {
+        "zh": "去加州"
+      },
+      "aliases": [
+        "去加州"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "of/off-to-california.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "oh-susanna": {
+      "id": "oh-susanna",
+      "type": "chapter",
+      "label": "Foster: Oh! Susanna",
+      "labels": {
+        "zh": "福斯特：哦，苏珊娜"
+      },
+      "aliases": [
+        "Oh! Susanna",
+        "福斯特：哦，苏珊娜"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "oh/oh-susanna.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "old-macdonald": {
+      "id": "old-macdonald",
+      "type": "chapter",
+      "label": "Old MacDonald Had a Farm",
+      "labels": {
+        "zh": "王老先生有块地"
+      },
+      "aliases": [
+        "Old MacDonald (MacDonald's Farm)",
+        "王老先生有块地"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ol/old-macdonald.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "o-tannenbaum": {
+      "id": "o-tannenbaum",
+      "type": "chapter",
+      "label": "O Christmas Tree (O Tannenbaum)",
+      "labels": {
+        "zh": "圣诞树（哦，枞树）"
+      },
+      "aliases": [
+        "O Tannenbaum (O Faithful Pine)",
+        "圣诞树（哦，枞树）"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ot/o-tannenbaum.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "out-on-the-ocean": {
+      "id": "out-on-the-ocean",
+      "type": "chapter",
+      "label": "Out on the Ocean",
+      "labels": {
+        "zh": "在大海上"
+      },
+      "aliases": [
+        "在大海上"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ou/out-on-the-ocean.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "pachelbel-canon": {
+      "id": "pachelbel-canon",
+      "type": "chapter",
+      "label": "Pachelbel: Canon in D (violin 1)",
+      "labels": {
+        "zh": "帕赫贝尔《D大调卡农》（第一小提琴）"
+      },
+      "aliases": [
+        "Canon in D (Canon per 3 violini e basso), Violin I",
+        "帕赫贝尔《D大调卡农》（第一小提琴）"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "pa/pachelbel-canon.md",
+      "vol_id": "1",
+      "vol_seq": 1
+    },
+    "pachelbel": {
+      "id": "pachelbel",
+      "type": "composer",
+      "label": "Johann Pachelbel",
+      "labels": {
+        "zh": "帕赫贝尔"
+      },
+      "aliases": [
+        "J. Pachelbel",
+        "Pachelbel",
+        "帕赫贝尔"
+      ],
+      "tags": [
+        "composer",
+        "baroque"
+      ],
+      "path": "pa/pachelbel.md"
+    },
+    "paganini-caprice-24": {
+      "id": "paganini-caprice-24",
+      "type": "chapter",
+      "label": "Paganini: Caprice No. 24",
+      "labels": {
+        "zh": "帕格尼尼：第24首随想曲"
+      },
+      "aliases": [
+        "Caprice No. 24 (Theme, 11 variations and Finale)",
+        "帕格尼尼：第24首随想曲"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "pa/paganini-caprice-24.md",
+      "vol_id": "1",
+      "vol_seq": 1
+    },
+    "paganini": {
+      "id": "paganini",
+      "type": "composer",
+      "label": "Niccolò Paganini",
+      "labels": {
+        "zh": "帕格尼尼"
+      },
+      "aliases": [
+        "N. Paganini",
+        "Paganini",
+        "帕格尼尼"
+      ],
+      "tags": [
+        "composer",
+        "romantic"
+      ],
+      "path": "pa/paganini.md"
+    },
+    "帕格尼尼": {
+      "id": "帕格尼尼",
+      "type": "redirect",
+      "label": "Niccolò Paganini (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "pa/帕格尼尼.md"
+    },
+    "帕格尼尼第24首随想曲": {
+      "id": "帕格尼尼第24首随想曲",
+      "type": "redirect",
+      "label": "Paganini: Caprice No. 24 (work page)",
+      "aliases": [
+        "帕格尼尼第24首随想曲"
+      ],
+      "tags": [],
+      "path": "pa/帕格尼尼第24首随想曲.md"
+    },
+    "帕格尼尼：第24首随想曲": {
+      "id": "帕格尼尼：第24首随想曲",
+      "type": "redirect",
+      "label": "Paganini: Caprice No. 24 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "pa/帕格尼尼：第24首随想曲.md"
+    },
+    "帕赫贝尔": {
+      "id": "帕赫贝尔",
+      "type": "redirect",
+      "label": "Johann Pachelbel (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "pa/帕赫贝尔.md"
+    },
+    "帕赫贝尔《D大调卡农》（第一小提琴）": {
+      "id": "帕赫贝尔《D大调卡农》（第一小提琴）",
+      "type": "redirect",
+      "label": "Pachelbel: Canon in D (violin 1) (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "pa/帕赫贝尔《D大调卡农》（第一小提琴）.md"
+    },
+    "佩戴绿色": {
+      "id": "佩戴绿色",
+      "type": "redirect",
+      "label": "The Wearing of the Green (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "pe/佩戴绿色.md"
+    },
+    "平安夜": {
+      "id": "平安夜",
+      "type": "redirect",
+      "label": "Silent Night (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "pi/平安夜.md"
+    },
+    "普世欢腾": {
+      "id": "普世欢腾",
+      "type": "redirect",
+      "label": "Joy to the World (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "pu/普世欢腾.md"
+    },
+    "奇异恩典": {
+      "id": "奇异恩典",
+      "type": "redirect",
+      "label": "Amazing Grace (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "qi/奇异恩典.md"
+    },
+    "轻摇，可爱的马车": {
+      "id": "轻摇，可爱的马车",
+      "type": "redirect",
+      "label": "Swing Low, Sweet Chariot (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "qi/轻摇，可爱的马车.md"
+    },
+    "轻轻划": {
+      "id": "轻轻划",
+      "type": "redirect",
+      "label": "Lightly Row (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "qi/轻轻划.md"
+    },
+    "去加州": {
+      "id": "去加州",
+      "type": "redirect",
+      "label": "Off to California (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "qu/去加州.md"
+    },
+    "rakes-of-mallow": {
+      "id": "rakes-of-mallow",
+      "type": "chapter",
+      "label": "The Rakes of Mallow",
+      "labels": {
+        "zh": "马洛的浪子"
+      },
+      "aliases": [
+        "马洛的浪子"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "ra/rakes-of-mallow.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "red-haired-girl": {
+      "id": "red-haired-girl",
+      "type": "chapter",
+      "label": "The Red Haired Girl",
+      "labels": {
+        "zh": "红发姑娘"
+      },
+      "aliases": [
+        "红发姑娘"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "re/red-haired-girl.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "rode-op22": {
+      "id": "rode-op22",
+      "type": "collection",
+      "label": "Rode: 24 Caprices, Op. 22",
+      "labels": {
+        "zh": "罗德 24 首随想曲"
+      },
+      "aliases": [
+        "罗德 24 首随想曲"
+      ],
+      "tags": [
+        "collection",
+        "etudes",
+        "violin"
+      ],
+      "path": "ro/rode-op22.md"
+    },
+    "rode": {
+      "id": "rode",
+      "type": "composer",
+      "label": "Pierre Rode",
+      "labels": {
+        "zh": "罗德"
+      },
+      "aliases": [
+        "P. Rode",
+        "Rode",
+        "罗德"
+      ],
+      "tags": [
+        "composer",
+        "classical"
+      ],
+      "path": "ro/rode.md"
+    },
+    "sailors-hornpipe": {
+      "id": "sailors-hornpipe",
+      "type": "chapter",
+      "label": "Sailor's Hornpipe",
+      "labels": {
+        "zh": "水手角笛舞"
+      },
+      "aliases": [
+        "水手角笛舞"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "sa/sailors-hornpipe.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "saint-saens-swan": {
+      "id": "saint-saens-swan",
+      "type": "chapter",
+      "label": "Saint-Saëns: The Swan (violin version)",
+      "labels": {
+        "zh": "圣桑《天鹅》（小提琴版）"
+      },
+      "aliases": [
+        "Le Cygne (Le Carnaval des animaux, No. 13), transcription pour violon ou flûte",
+        "圣桑《天鹅》（小提琴版）"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "sa/saint-saens-swan.md",
+      "vol_id": "1",
+      "vol_seq": 1
+    },
+    "saint-saens": {
+      "id": "saint-saens",
+      "type": "composer",
+      "label": "Camille Saint-Saëns",
+      "labels": {
+        "zh": "圣桑"
+      },
+      "aliases": [
+        "C. Saint-Saëns",
+        "Saint-Saens",
+        "圣桑"
+      ],
+      "tags": [
+        "composer",
+        "romantic"
+      ],
+      "path": "sa/saint-saens.md"
+    },
+    "sarasate": {
+      "id": "sarasate",
+      "type": "composer",
+      "label": "Pablo de Sarasate",
+      "labels": {
+        "zh": "萨拉萨蒂"
+      },
+      "aliases": [
+        "P. de Sarasate",
+        "Sarasate",
+        "萨拉萨蒂"
+      ],
+      "tags": [
+        "composer",
+        "romantic"
+      ],
+      "path": "sa/sarasate.md"
+    },
+    "萨拉萨蒂": {
+      "id": "萨拉萨蒂",
+      "type": "redirect",
+      "label": "Pablo de Sarasate (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "sa/萨拉萨蒂.md"
+    },
+    "sevcik-op1": {
+      "id": "sevcik-op1",
+      "type": "collection",
+      "label": "Ševčík: School of Violin Technics, Op. 1",
+      "labels": {
+        "zh": "舍夫契克 Op. 1 学校"
+      },
+      "aliases": [
+        "舍夫契克 Op. 1 学校"
+      ],
+      "tags": [
+        "collection",
+        "etudes",
+        "violin"
+      ],
+      "path": "se/sevcik-op1.md"
+    },
+    "sevcik": {
+      "id": "sevcik",
+      "type": "composer",
+      "label": "Otakar Ševčík",
+      "labels": {
+        "zh": "舍夫契克"
+      },
+      "aliases": [
+        "O. Ševčík",
+        "Sevcik",
+        "舍夫契克"
+      ],
+      "tags": [
+        "composer",
+        "romantic-modern"
+      ],
+      "path": "se/sevcik.md"
+    },
+    "shenandoah": {
+      "id": "shenandoah",
+      "type": "chapter",
+      "label": "Shenandoah",
+      "labels": {
+        "zh": "谢南多厄河"
+      },
+      "aliases": [
+        "谢南多厄河"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "sh/shenandoah.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "圣帕特里克节": {
+      "id": "圣帕特里克节",
+      "type": "redirect",
+      "label": "St. Patrick's Day (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "sh/圣帕特里克节.md"
+    },
+    "圣桑": {
+      "id": "圣桑",
+      "type": "redirect",
+      "label": "Camille Saint-Saëns (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "sh/圣桑.md"
+    },
+    "圣桑《天鹅》（小提琴版）": {
+      "id": "圣桑《天鹅》（小提琴版）",
+      "type": "redirect",
+      "label": "Saint-Saëns: The Swan (violin version) (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "sh/圣桑《天鹅》（小提琴版）.md"
+    },
+    "圣母颂巴赫古诺": {
+      "id": "圣母颂巴赫古诺",
+      "type": "redirect",
+      "label": "Bach–Gounod: Ave Maria (violin) (work page)",
+      "aliases": [
+        "圣母颂（巴赫/古诺）"
+      ],
+      "tags": [],
+      "path": "sh/圣母颂巴赫古诺.md"
+    },
+    "圣诞树（哦，枞树）": {
+      "id": "圣诞树（哦，枞树）",
+      "type": "redirect",
+      "label": "O Christmas Tree (O Tannenbaum) (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "sh/圣诞树（哦，枞树）.md"
+    },
+    "士兵的欢乐": {
+      "id": "士兵的欢乐",
+      "type": "redirect",
+      "label": "Soldier's Joy (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "sh/士兵的欢乐.md"
+    },
+    "水手角笛舞": {
+      "id": "水手角笛舞",
+      "type": "redirect",
+      "label": "Sailor's Hornpipe (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "sh/水手角笛舞.md"
+    },
+    "石匠的围裙": {
+      "id": "石匠的围裙",
+      "type": "redirect",
+      "label": "The Mason's Apron (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "sh/石匠的围裙.md"
+    },
+    "舍夫契克": {
+      "id": "舍夫契克",
+      "type": "redirect",
+      "label": "Otakar Ševčík (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "sh/舍夫契克.md"
+    },
+    "舍夫契克op1学校": {
+      "id": "舍夫契克op1学校",
+      "type": "redirect",
+      "label": "Ševčík: School of Violin Technics, Op. 1 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "sh/舍夫契克op1学校.md"
+    },
+    "舒尔茨：来吧，孩子们": {
+      "id": "舒尔茨：来吧，孩子们",
+      "type": "redirect",
+      "label": "Schulz: O Come, Little Children (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "sh/舒尔茨：来吧，孩子们.md"
+    },
+    "silent-night": {
+      "id": "silent-night",
+      "type": "chapter",
+      "label": "Silent Night",
+      "labels": {
+        "zh": "平安夜"
+      },
+      "aliases": [
+        "平安夜"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "si/silent-night.md",
       "vol_id": "3",
       "vol_seq": 3
     },
@@ -1859,8 +2673,122 @@
       "tags": [],
       "path": "si/四季春rv269.md"
     },
-    "塔蒂尼": {
-      "id": "塔蒂尼",
+    "soldiers-joy": {
+      "id": "soldiers-joy",
+      "type": "chapter",
+      "label": "Soldier's Joy",
+      "labels": {
+        "zh": "士兵的欢乐"
+      },
+      "aliases": [
+        "士兵的欢乐"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "so/soldiers-joy.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "st-patricks-day": {
+      "id": "st-patricks-day",
+      "type": "chapter",
+      "label": "St. Patrick's Day",
+      "labels": {
+        "zh": "圣帕特里克节"
+      },
+      "aliases": [
+        "圣帕特里克节"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "st/st-patricks-day.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "star-of-munster": {
+      "id": "star-of-munster",
+      "type": "chapter",
+      "label": "The Star of Munster",
+      "labels": {
+        "zh": "芒斯特之星"
+      },
+      "aliases": [
+        "芒斯特之星"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "st/star-of-munster.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "sur-le-pont-davignon": {
+      "id": "sur-le-pont-davignon",
+      "type": "chapter",
+      "label": "Sur le pont d'Avignon",
+      "labels": {
+        "zh": "在阿维尼翁桥上"
+      },
+      "aliases": [
+        "在阿维尼翁桥上"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "su/sur-le-pont-davignon.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "swallowtail": {
+      "id": "swallowtail",
+      "type": "chapter",
+      "label": "The Swallow's Tail",
+      "labels": {
+        "zh": "燕尾"
+      },
+      "aliases": [
+        "燕尾"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "sw/swallowtail.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "swing-low": {
+      "id": "swing-low",
+      "type": "chapter",
+      "label": "Swing Low, Sweet Chariot",
+      "labels": {
+        "zh": "轻摇，可爱的马车"
+      },
+      "aliases": [
+        "轻摇，可爱的马车"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "sw/swing-low.md",
+      "vol_id": "3",
+      "vol_seq": 3
+    },
+    "tartini": {
+      "id": "tartini",
       "type": "composer",
       "label": "Giuseppe Tartini",
       "labels": {
@@ -1874,7 +2802,33 @@
         "composer",
         "baroque"
       ],
+      "path": "ta/tartini.md"
+    },
+    "塔蒂尼": {
+      "id": "塔蒂尼",
+      "type": "redirect",
+      "label": "Giuseppe Tartini (old URL)",
+      "aliases": [],
+      "tags": [],
       "path": "ta/塔蒂尼.md"
+    },
+    "tchaikovsky": {
+      "id": "tchaikovsky",
+      "type": "composer",
+      "label": "Pyotr Ilyich Tchaikovsky",
+      "labels": {
+        "zh": "柴可夫斯基"
+      },
+      "aliases": [
+        "P. I. Tchaikovsky",
+        "Tchaikovsky",
+        "柴可夫斯基"
+      ],
+      "tags": [
+        "composer",
+        "romantic"
+      ],
+      "path": "tc/tchaikovsky.md"
     },
     "天鹅圣桑": {
       "id": "天鹅圣桑",
@@ -1890,34 +2844,12 @@
       "id": "_TOC_",
       "type": "overview",
       "label": "Book Contents",
-      "labels": {
-        "zh": "Book Contents"
-      },
       "aliases": [],
       "tags": [],
       "path": "to/_TOC_.md"
     },
-    "桶后吻姑娘": {
-      "id": "桶后吻姑娘",
-      "type": "chapter",
-      "label": "Kiss the Maid Behind the Barrel",
-      "labels": {
-        "zh": "桶后吻姑娘"
-      },
-      "aliases": [
-        "桶后吻姑娘"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "to/桶后吻姑娘.md",
-      "vol_id": "4",
-      "vol_seq": 4
-    },
-    "托宾的最爱": {
-      "id": "托宾的最爱",
+    "tobins-favorite": {
+      "id": "tobins-favorite",
       "type": "chapter",
       "label": "Tobin's Favorite",
       "labels": {
@@ -1931,88 +2863,28 @@
         "work",
         "abc"
       ],
-      "path": "tu/托宾的最爱.md",
+      "path": "to/tobins-favorite.md",
       "vol_id": "4",
       "vol_seq": 4
     },
-    "王老先生有块地": {
-      "id": "王老先生有块地",
-      "type": "chapter",
-      "label": "Old MacDonald Had a Farm",
-      "labels": {
-        "zh": "王老先生有块地"
-      },
-      "aliases": [
-        "Old MacDonald (MacDonald's Farm)",
-        "王老先生有块地"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wa/王老先生有块地.md",
-      "vol_id": "3",
-      "vol_seq": 3
+    "桶后吻姑娘": {
+      "id": "桶后吻姑娘",
+      "type": "redirect",
+      "label": "Kiss the Maid Behind the Barrel (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "to/桶后吻姑娘.md"
     },
-    "维尼亚夫斯基": {
-      "id": "维尼亚夫斯基",
-      "type": "composer",
-      "label": "Henryk Wieniawski",
-      "labels": {
-        "zh": "维尼亚夫斯基"
-      },
-      "aliases": [
-        "H. Wieniawski",
-        "Wieniawski",
-        "维尼亚夫斯基"
-      ],
-      "tags": [
-        "composer",
-        "romantic"
-      ],
-      "path": "we/维尼亚夫斯基.md"
+    "托宾的最爱": {
+      "id": "托宾的最爱",
+      "type": "redirect",
+      "label": "Tobin's Favorite (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "tu/托宾的最爱.md"
     },
-    "维瓦尔第": {
-      "id": "维瓦尔第",
-      "type": "composer",
-      "label": "Antonio Vivaldi",
-      "labels": {
-        "zh": "维瓦尔第"
-      },
-      "aliases": [
-        "A. Vivaldi",
-        "Vivaldi",
-        "维瓦尔第"
-      ],
-      "tags": [
-        "composer",
-        "baroque"
-      ],
-      "path": "we/维瓦尔第.md"
-    },
-    "维瓦尔第：《冬》第二乐章 广板": {
-      "id": "维瓦尔第：《冬》第二乐章 广板",
-      "type": "chapter",
-      "label": "Vivaldi: Winter, II. Largo",
-      "labels": {
-        "zh": "维瓦尔第：《冬》第二乐章 广板"
-      },
-      "aliases": [
-        "Winter (L'inverno), II. Largo",
-        "维瓦尔第：《冬》第二乐章 广板"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "we/维瓦尔第：《冬》第二乐章 广板.md",
-      "vol_id": "1",
-      "vol_seq": 1
-    },
-    "维瓦尔第：《四季·春》第一乐章 快板": {
-      "id": "维瓦尔第：《四季·春》第一乐章 快板",
+    "vivaldi-spring-1": {
+      "id": "vivaldi-spring-1",
       "type": "chapter",
       "label": "Vivaldi: Spring (La primavera), I. Allegro",
       "labels": {
@@ -2027,247 +2899,127 @@
         "work",
         "abc"
       ],
-      "path": "we/维瓦尔第：《四季·春》第一乐章 快板.md",
+      "path": "vi/vivaldi-spring-1.md",
       "vol_id": "1",
       "vol_seq": 1
     },
-    "沃尔法特": {
-      "id": "沃尔法特",
-      "type": "composer",
-      "label": "Franz Wohlfahrt",
+    "vivaldi-winter-2": {
+      "id": "vivaldi-winter-2",
+      "type": "chapter",
+      "label": "Vivaldi: Winter, II. Largo",
       "labels": {
-        "zh": "沃尔法特"
+        "zh": "维瓦尔第：《冬》第二乐章 广板"
       },
       "aliases": [
-        "F. Wohlfahrt",
-        "Wohlfahrt",
-        "沃尔法特"
+        "Winter (L'inverno), II. Largo",
+        "维瓦尔第：《冬》第二乐章 广板"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "vi/vivaldi-winter-2.md",
+      "vol_id": "1",
+      "vol_seq": 1
+    },
+    "vivaldi": {
+      "id": "vivaldi",
+      "type": "composer",
+      "label": "Antonio Vivaldi",
+      "labels": {
+        "zh": "维瓦尔第"
+      },
+      "aliases": [
+        "A. Vivaldi",
+        "Vivaldi",
+        "维瓦尔第"
+      ],
+      "tags": [
+        "composer",
+        "baroque"
+      ],
+      "path": "vi/vivaldi.md"
+    },
+    "王老先生有块地": {
+      "id": "王老先生有块地",
+      "type": "redirect",
+      "label": "Old MacDonald Had a Farm (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wa/王老先生有块地.md"
+    },
+    "wearing-of-the-green": {
+      "id": "wearing-of-the-green",
+      "type": "chapter",
+      "label": "The Wearing of the Green",
+      "labels": {
+        "zh": "佩戴绿色"
+      },
+      "aliases": [
+        "佩戴绿色"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "we/wearing-of-the-green.md",
+      "vol_id": "4",
+      "vol_seq": 4
+    },
+    "维尼亚夫斯基": {
+      "id": "维尼亚夫斯基",
+      "type": "redirect",
+      "label": "Henryk Wieniawski (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "we/维尼亚夫斯基.md"
+    },
+    "维瓦尔第": {
+      "id": "维瓦尔第",
+      "type": "redirect",
+      "label": "Antonio Vivaldi (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "we/维瓦尔第.md"
+    },
+    "维瓦尔第：《冬》第二乐章 广板": {
+      "id": "维瓦尔第：《冬》第二乐章 广板",
+      "type": "redirect",
+      "label": "Vivaldi: Winter, II. Largo (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "we/维瓦尔第：《冬》第二乐章 广板.md"
+    },
+    "维瓦尔第：《四季·春》第一乐章 快板": {
+      "id": "维瓦尔第：《四季·春》第一乐章 快板",
+      "type": "redirect",
+      "label": "Vivaldi: Spring (La primavera), I. Allegro (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "we/维瓦尔第：《四季·春》第一乐章 快板.md"
+    },
+    "wieniawski": {
+      "id": "wieniawski",
+      "type": "composer",
+      "label": "Henryk Wieniawski",
+      "labels": {
+        "zh": "维尼亚夫斯基"
+      },
+      "aliases": [
+        "H. Wieniawski",
+        "Wieniawski",
+        "维尼亚夫斯基"
       ],
       "tags": [
         "composer",
         "romantic"
       ],
-      "path": "wo/沃尔法特.md"
+      "path": "wi/wieniawski.md"
     },
-    "沃尔法特op45练习曲集": {
-      "id": "沃尔法特op45练习曲集",
-      "type": "collection",
-      "label": "Wohlfahrt: 60 Studies, Op. 45",
-      "labels": {
-        "zh": "沃尔法特 Op. 45 练习曲集"
-      },
-      "aliases": [
-        "沃尔法特 Op. 45 练习曲集"
-      ],
-      "tags": [
-        "collection",
-        "etudes",
-        "violin"
-      ],
-      "path": "wo/沃尔法特op45练习曲集.md"
-    },
-    "沃尔法特：练习曲 Op.45 第10首": {
-      "id": "沃尔法特：练习曲 Op.45 第10首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 10",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第10首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 10 (Moderato)",
-        "沃尔法特：练习曲 Op.45 第10首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第10首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第11首": {
-      "id": "沃尔法特：练习曲 Op.45 第11首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 11",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第11首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 11 (Moderato)",
-        "沃尔法特：练习曲 Op.45 第11首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第11首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第12首": {
-      "id": "沃尔法特：练习曲 Op.45 第12首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 12",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第12首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 12 (Allegro)",
-        "沃尔法特：练习曲 Op.45 第12首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第12首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第13首": {
-      "id": "沃尔法特：练习曲 Op.45 第13首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 13",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第13首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 13 (Moderato)",
-        "沃尔法特：练习曲 Op.45 第13首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第13首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第14首": {
-      "id": "沃尔法特：练习曲 Op.45 第14首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 14",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第14首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 14 (Allegro non tanto)",
-        "沃尔法特：练习曲 Op.45 第14首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第14首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第15首": {
-      "id": "沃尔法特：练习曲 Op.45 第15首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 15",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第15首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 15 (Allegro)",
-        "沃尔法特：练习曲 Op.45 第15首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第15首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第16首": {
-      "id": "沃尔法特：练习曲 Op.45 第16首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 16",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第16首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 16 (Moderato)",
-        "沃尔法特：练习曲 Op.45 第16首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第16首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第17首": {
-      "id": "沃尔法特：练习曲 Op.45 第17首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 17",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第17首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 17 (Moderato assai)",
-        "沃尔法特：练习曲 Op.45 第17首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第17首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第18首": {
-      "id": "沃尔法特：练习曲 Op.45 第18首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 18",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第18首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 18 (Allegro)",
-        "沃尔法特：练习曲 Op.45 第18首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第18首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第19首": {
-      "id": "沃尔法特：练习曲 Op.45 第19首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 19",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第19首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 19 (Moderato)",
-        "沃尔法特：练习曲 Op.45 第19首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第19首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第1首": {
-      "id": "沃尔法特：练习曲 Op.45 第1首",
+    "wohlfahrt-45-01": {
+      "id": "wohlfahrt-45-01",
       "type": "chapter",
       "label": "Wohlfahrt: Etude Op. 45 No. 1",
       "labels": {
@@ -2282,172 +3034,12 @@
         "work",
         "abc"
       ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第1首.md",
+      "path": "wo/wohlfahrt-45-01.md",
       "vol_id": "2",
       "vol_seq": 2
     },
-    "沃尔法特：练习曲 Op.45 第20首": {
-      "id": "沃尔法特：练习曲 Op.45 第20首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 20",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第20首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 20 (Allegro)",
-        "沃尔法特：练习曲 Op.45 第20首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第20首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第21首": {
-      "id": "沃尔法特：练习曲 Op.45 第21首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 21",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第21首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 21 (Allegro)",
-        "沃尔法特：练习曲 Op.45 第21首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第21首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第22首": {
-      "id": "沃尔法特：练习曲 Op.45 第22首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 22",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第22首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 22 (Allegro)",
-        "沃尔法特：练习曲 Op.45 第22首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第22首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第23首": {
-      "id": "沃尔法特：练习曲 Op.45 第23首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 23",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第23首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 23 (Moderato)",
-        "沃尔法特：练习曲 Op.45 第23首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第23首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第24首": {
-      "id": "沃尔法特：练习曲 Op.45 第24首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 24",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第24首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 24 (Moderato assai)",
-        "沃尔法特：练习曲 Op.45 第24首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第24首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第25首": {
-      "id": "沃尔法特：练习曲 Op.45 第25首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 25",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第25首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 25 (Allegro)",
-        "沃尔法特：练习曲 Op.45 第25首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第25首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第26首": {
-      "id": "沃尔法特：练习曲 Op.45 第26首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 26",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第26首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 26 (Allegro)",
-        "沃尔法特：练习曲 Op.45 第26首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第26首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第27首": {
-      "id": "沃尔法特：练习曲 Op.45 第27首",
-      "type": "chapter",
-      "label": "Wohlfahrt: Etude Op. 45 No. 27",
-      "labels": {
-        "zh": "沃尔法特：练习曲 Op.45 第27首"
-      },
-      "aliases": [
-        "Etude Op. 45 No. 27 (Allegro)",
-        "沃尔法特：练习曲 Op.45 第27首"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第27首.md",
-      "vol_id": "2",
-      "vol_seq": 2
-    },
-    "沃尔法特：练习曲 Op.45 第2首": {
-      "id": "沃尔法特：练习曲 Op.45 第2首",
+    "wohlfahrt-45-02": {
+      "id": "wohlfahrt-45-02",
       "type": "chapter",
       "label": "Wohlfahrt: Etude Op. 45 No. 2",
       "labels": {
@@ -2462,12 +3054,12 @@
         "work",
         "abc"
       ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第2首.md",
+      "path": "wo/wohlfahrt-45-02.md",
       "vol_id": "2",
       "vol_seq": 2
     },
-    "沃尔法特：练习曲 Op.45 第3首": {
-      "id": "沃尔法特：练习曲 Op.45 第3首",
+    "wohlfahrt-45-03": {
+      "id": "wohlfahrt-45-03",
       "type": "chapter",
       "label": "Wohlfahrt: Etude Op. 45 No. 3",
       "labels": {
@@ -2482,12 +3074,12 @@
         "work",
         "abc"
       ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第3首.md",
+      "path": "wo/wohlfahrt-45-03.md",
       "vol_id": "2",
       "vol_seq": 2
     },
-    "沃尔法特：练习曲 Op.45 第4首": {
-      "id": "沃尔法特：练习曲 Op.45 第4首",
+    "wohlfahrt-45-04": {
+      "id": "wohlfahrt-45-04",
       "type": "chapter",
       "label": "Wohlfahrt: Etude Op. 45 No. 4",
       "labels": {
@@ -2502,12 +3094,12 @@
         "work",
         "abc"
       ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第4首.md",
+      "path": "wo/wohlfahrt-45-04.md",
       "vol_id": "2",
       "vol_seq": 2
     },
-    "沃尔法特：练习曲 Op.45 第5首": {
-      "id": "沃尔法特：练习曲 Op.45 第5首",
+    "wohlfahrt-45-05": {
+      "id": "wohlfahrt-45-05",
       "type": "chapter",
       "label": "Wohlfahrt: Etude Op. 45 No. 5",
       "labels": {
@@ -2522,12 +3114,12 @@
         "work",
         "abc"
       ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第5首.md",
+      "path": "wo/wohlfahrt-45-05.md",
       "vol_id": "2",
       "vol_seq": 2
     },
-    "沃尔法特：练习曲 Op.45 第6首": {
-      "id": "沃尔法特：练习曲 Op.45 第6首",
+    "wohlfahrt-45-06": {
+      "id": "wohlfahrt-45-06",
       "type": "chapter",
       "label": "Wohlfahrt: Etude Op. 45 No. 6",
       "labels": {
@@ -2542,12 +3134,12 @@
         "work",
         "abc"
       ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第6首.md",
+      "path": "wo/wohlfahrt-45-06.md",
       "vol_id": "2",
       "vol_seq": 2
     },
-    "沃尔法特：练习曲 Op.45 第7首": {
-      "id": "沃尔法特：练习曲 Op.45 第7首",
+    "wohlfahrt-45-07": {
+      "id": "wohlfahrt-45-07",
       "type": "chapter",
       "label": "Wohlfahrt: Etude Op. 45 No. 7",
       "labels": {
@@ -2562,12 +3154,12 @@
         "work",
         "abc"
       ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第7首.md",
+      "path": "wo/wohlfahrt-45-07.md",
       "vol_id": "2",
       "vol_seq": 2
     },
-    "沃尔法特：练习曲 Op.45 第8首": {
-      "id": "沃尔法特：练习曲 Op.45 第8首",
+    "wohlfahrt-45-08": {
+      "id": "wohlfahrt-45-08",
       "type": "chapter",
       "label": "Wohlfahrt: Etude Op. 45 No. 8",
       "labels": {
@@ -2582,12 +3174,12 @@
         "work",
         "abc"
       ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第8首.md",
+      "path": "wo/wohlfahrt-45-08.md",
       "vol_id": "2",
       "vol_seq": 2
     },
-    "沃尔法特：练习曲 Op.45 第9首": {
-      "id": "沃尔法特：练习曲 Op.45 第9首",
+    "wohlfahrt-45-09": {
+      "id": "wohlfahrt-45-09",
       "type": "chapter",
       "label": "Wohlfahrt: Etude Op. 45 No. 9",
       "labels": {
@@ -2602,24 +3194,643 @@
         "work",
         "abc"
       ],
-      "path": "wo/沃尔法特：练习曲 Op.45 第9首.md",
+      "path": "wo/wohlfahrt-45-09.md",
       "vol_id": "2",
       "vol_seq": 2
     },
-    "小提琴练习曲与教程目录": {
-      "id": "小提琴练习曲与教程目录",
-      "type": "list",
-      "label": "Violin Études and Methods",
+    "wohlfahrt-45-10": {
+      "id": "wohlfahrt-45-10",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 10",
       "labels": {
-        "zh": "小提琴练习曲与教程目录"
+        "zh": "沃尔法特：练习曲 Op.45 第10首"
       },
       "aliases": [
-        "小提琴练习曲与教程目录"
+        "Etude Op. 45 No. 10 (Moderato)",
+        "沃尔法特：练习曲 Op.45 第10首"
       ],
       "tags": [
-        "list",
-        "index"
+        "chapter",
+        "work",
+        "abc"
       ],
+      "path": "wo/wohlfahrt-45-10.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-11": {
+      "id": "wohlfahrt-45-11",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 11",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第11首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 11 (Moderato)",
+        "沃尔法特：练习曲 Op.45 第11首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-11.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-12": {
+      "id": "wohlfahrt-45-12",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 12",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第12首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 12 (Allegro)",
+        "沃尔法特：练习曲 Op.45 第12首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-12.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-13": {
+      "id": "wohlfahrt-45-13",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 13",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第13首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 13 (Moderato)",
+        "沃尔法特：练习曲 Op.45 第13首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-13.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-14": {
+      "id": "wohlfahrt-45-14",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 14",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第14首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 14 (Allegro non tanto)",
+        "沃尔法特：练习曲 Op.45 第14首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-14.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-15": {
+      "id": "wohlfahrt-45-15",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 15",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第15首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 15 (Allegro)",
+        "沃尔法特：练习曲 Op.45 第15首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-15.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-16": {
+      "id": "wohlfahrt-45-16",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 16",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第16首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 16 (Moderato)",
+        "沃尔法特：练习曲 Op.45 第16首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-16.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-17": {
+      "id": "wohlfahrt-45-17",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 17",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第17首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 17 (Moderato assai)",
+        "沃尔法特：练习曲 Op.45 第17首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-17.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-18": {
+      "id": "wohlfahrt-45-18",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 18",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第18首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 18 (Allegro)",
+        "沃尔法特：练习曲 Op.45 第18首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-18.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-19": {
+      "id": "wohlfahrt-45-19",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 19",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第19首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 19 (Moderato)",
+        "沃尔法特：练习曲 Op.45 第19首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-19.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-20": {
+      "id": "wohlfahrt-45-20",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 20",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第20首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 20 (Allegro)",
+        "沃尔法特：练习曲 Op.45 第20首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-20.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-21": {
+      "id": "wohlfahrt-45-21",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 21",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第21首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 21 (Allegro)",
+        "沃尔法特：练习曲 Op.45 第21首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-21.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-22": {
+      "id": "wohlfahrt-45-22",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 22",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第22首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 22 (Allegro)",
+        "沃尔法特：练习曲 Op.45 第22首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-22.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-23": {
+      "id": "wohlfahrt-45-23",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 23",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第23首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 23 (Moderato)",
+        "沃尔法特：练习曲 Op.45 第23首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-23.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-24": {
+      "id": "wohlfahrt-45-24",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 24",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第24首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 24 (Moderato assai)",
+        "沃尔法特：练习曲 Op.45 第24首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-24.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-25": {
+      "id": "wohlfahrt-45-25",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 25",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第25首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 25 (Allegro)",
+        "沃尔法特：练习曲 Op.45 第25首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-25.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-26": {
+      "id": "wohlfahrt-45-26",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 26",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第26首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 26 (Allegro)",
+        "沃尔法特：练习曲 Op.45 第26首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-26.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-45-27": {
+      "id": "wohlfahrt-45-27",
+      "type": "chapter",
+      "label": "Wohlfahrt: Etude Op. 45 No. 27",
+      "labels": {
+        "zh": "沃尔法特：练习曲 Op.45 第27首"
+      },
+      "aliases": [
+        "Etude Op. 45 No. 27 (Allegro)",
+        "沃尔法特：练习曲 Op.45 第27首"
+      ],
+      "tags": [
+        "chapter",
+        "work",
+        "abc"
+      ],
+      "path": "wo/wohlfahrt-45-27.md",
+      "vol_id": "2",
+      "vol_seq": 2
+    },
+    "wohlfahrt-op45": {
+      "id": "wohlfahrt-op45",
+      "type": "collection",
+      "label": "Wohlfahrt: 60 Studies, Op. 45",
+      "labels": {
+        "zh": "沃尔法特 Op. 45 练习曲集"
+      },
+      "aliases": [
+        "沃尔法特 Op. 45 练习曲集"
+      ],
+      "tags": [
+        "collection",
+        "etudes",
+        "violin"
+      ],
+      "path": "wo/wohlfahrt-op45.md"
+    },
+    "wohlfahrt": {
+      "id": "wohlfahrt",
+      "type": "composer",
+      "label": "Franz Wohlfahrt",
+      "labels": {
+        "zh": "沃尔法特"
+      },
+      "aliases": [
+        "F. Wohlfahrt",
+        "Wohlfahrt",
+        "沃尔法特"
+      ],
+      "tags": [
+        "composer",
+        "romantic"
+      ],
+      "path": "wo/wohlfahrt.md"
+    },
+    "沃尔法特": {
+      "id": "沃尔法特",
+      "type": "redirect",
+      "label": "Franz Wohlfahrt (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特.md"
+    },
+    "沃尔法特op45练习曲集": {
+      "id": "沃尔法特op45练习曲集",
+      "type": "redirect",
+      "label": "Wohlfahrt: 60 Studies, Op. 45 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特op45练习曲集.md"
+    },
+    "沃尔法特：练习曲 Op.45 第10首": {
+      "id": "沃尔法特：练习曲 Op.45 第10首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 10 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第10首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第11首": {
+      "id": "沃尔法特：练习曲 Op.45 第11首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 11 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第11首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第12首": {
+      "id": "沃尔法特：练习曲 Op.45 第12首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 12 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第12首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第13首": {
+      "id": "沃尔法特：练习曲 Op.45 第13首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 13 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第13首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第14首": {
+      "id": "沃尔法特：练习曲 Op.45 第14首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 14 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第14首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第15首": {
+      "id": "沃尔法特：练习曲 Op.45 第15首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 15 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第15首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第16首": {
+      "id": "沃尔法特：练习曲 Op.45 第16首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 16 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第16首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第17首": {
+      "id": "沃尔法特：练习曲 Op.45 第17首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 17 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第17首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第18首": {
+      "id": "沃尔法特：练习曲 Op.45 第18首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 18 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第18首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第19首": {
+      "id": "沃尔法特：练习曲 Op.45 第19首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 19 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第19首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第1首": {
+      "id": "沃尔法特：练习曲 Op.45 第1首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 1 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第1首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第20首": {
+      "id": "沃尔法特：练习曲 Op.45 第20首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 20 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第20首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第21首": {
+      "id": "沃尔法特：练习曲 Op.45 第21首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 21 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第21首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第22首": {
+      "id": "沃尔法特：练习曲 Op.45 第22首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 22 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第22首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第23首": {
+      "id": "沃尔法特：练习曲 Op.45 第23首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 23 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第23首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第24首": {
+      "id": "沃尔法特：练习曲 Op.45 第24首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 24 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第24首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第25首": {
+      "id": "沃尔法特：练习曲 Op.45 第25首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 25 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第25首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第26首": {
+      "id": "沃尔法特：练习曲 Op.45 第26首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 26 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第26首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第27首": {
+      "id": "沃尔法特：练习曲 Op.45 第27首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 27 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第27首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第2首": {
+      "id": "沃尔法特：练习曲 Op.45 第2首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 2 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第2首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第3首": {
+      "id": "沃尔法特：练习曲 Op.45 第3首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 3 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第3首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第4首": {
+      "id": "沃尔法特：练习曲 Op.45 第4首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 4 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第4首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第5首": {
+      "id": "沃尔法特：练习曲 Op.45 第5首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 5 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第5首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第6首": {
+      "id": "沃尔法特：练习曲 Op.45 第6首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 6 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第6首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第7首": {
+      "id": "沃尔法特：练习曲 Op.45 第7首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 7 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第7首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第8首": {
+      "id": "沃尔法特：练习曲 Op.45 第8首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 8 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第8首.md"
+    },
+    "沃尔法特：练习曲 Op.45 第9首": {
+      "id": "沃尔法特：练习曲 Op.45 第9首",
+      "type": "redirect",
+      "label": "Wohlfahrt: Etude Op. 45 No. 9 (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "wo/沃尔法特：练习曲 Op.45 第9首.md"
+    },
+    "小提琴练习曲与教程目录": {
+      "id": "小提琴练习曲与教程目录",
+      "type": "redirect",
+      "label": "Violin Études and Methods (old URL)",
+      "aliases": [],
+      "tags": [],
       "path": "xi/小提琴练习曲与教程目录.md"
     },
     "弦乐小夜曲k525": {
@@ -2634,25 +3845,14 @@
     },
     "谢南多厄河": {
       "id": "谢南多厄河",
-      "type": "chapter",
-      "label": "Shenandoah",
-      "labels": {
-        "zh": "谢南多厄河"
-      },
-      "aliases": [
-        "谢南多厄河"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "xi/谢南多厄河.md",
-      "vol_id": "3",
-      "vol_seq": 3
+      "type": "redirect",
+      "label": "Shenandoah (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "xi/谢南多厄河.md"
     },
-    "扬基歌": {
-      "id": "扬基歌",
+    "yankee-doodle": {
+      "id": "yankee-doodle",
       "type": "chapter",
       "label": "Yankee Doodle",
       "labels": {
@@ -2666,164 +3866,81 @@
         "work",
         "abc"
       ],
-      "path": "ya/扬基歌.md",
+      "path": "ya/yankee-doodle.md",
       "vol_id": "3",
       "vol_seq": 3
+    },
+    "扬基歌": {
+      "id": "扬基歌",
+      "type": "redirect",
+      "label": "Yankee Doodle (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ya/扬基歌.md"
     },
     "燕尾": {
       "id": "燕尾",
-      "type": "chapter",
-      "label": "The Swallow's Tail",
-      "labels": {
-        "zh": "燕尾"
-      },
-      "aliases": [
-        "燕尾"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "ya/燕尾.md",
-      "vol_id": "4",
-      "vol_seq": 4
+      "type": "redirect",
+      "label": "The Swallow's Tail (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "ya/燕尾.md"
     },
     "吟游少年": {
       "id": "吟游少年",
-      "type": "chapter",
-      "label": "The Minstrel Boy",
-      "labels": {
-        "zh": "吟游少年"
-      },
-      "aliases": [
-        "吟游少年"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "yi/吟游少年.md",
-      "vol_id": "4",
-      "vol_seq": 4
+      "type": "redirect",
+      "label": "The Minstrel Boy (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "yi/吟游少年.md"
     },
     "友谊地久天长": {
       "id": "友谊地久天长",
-      "type": "chapter",
-      "label": "Auld Lang Syne",
-      "labels": {
-        "zh": "友谊地久天长"
-      },
-      "aliases": [
-        "友谊地久天长"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "yo/友谊地久天长.md",
-      "vol_id": "3",
-      "vol_seq": 3
+      "type": "redirect",
+      "label": "Auld Lang Syne (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "yo/友谊地久天长.md"
     },
     "在大海上": {
       "id": "在大海上",
-      "type": "chapter",
-      "label": "Out on the Ocean",
-      "labels": {
-        "zh": "在大海上"
-      },
-      "aliases": [
-        "在大海上"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "za/在大海上.md",
-      "vol_id": "4",
-      "vol_seq": 4
+      "type": "redirect",
+      "label": "Out on the Ocean (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "za/在大海上.md"
     },
     "在月光下": {
       "id": "在月光下",
-      "type": "chapter",
-      "label": "Au clair de la lune",
-      "labels": {
-        "zh": "在月光下"
-      },
-      "aliases": [
-        "Au clair de la lune (At Pierrot's Door)",
-        "在月光下"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "za/在月光下.md",
-      "vol_id": "3",
-      "vol_seq": 3
+      "type": "redirect",
+      "label": "Au clair de la lune (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "za/在月光下.md"
     },
     "在阿维尼翁桥上": {
       "id": "在阿维尼翁桥上",
-      "type": "chapter",
-      "label": "Sur le pont d'Avignon",
-      "labels": {
-        "zh": "在阿维尼翁桥上"
-      },
-      "aliases": [
-        "在阿维尼翁桥上"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "za/在阿维尼翁桥上.md",
-      "vol_id": "3",
-      "vol_seq": 3
+      "type": "redirect",
+      "label": "Sur le pont d'Avignon (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "za/在阿维尼翁桥上.md"
     },
     "祝你生日快乐": {
       "id": "祝你生日快乐",
-      "type": "chapter",
-      "label": "Happy Birthday to You",
-      "labels": {
-        "zh": "祝你生日快乐"
-      },
-      "aliases": [
-        "Happy Birthday to You (Good-Morning to All)",
-        "祝你生日快乐"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "zh/祝你生日快乐.md",
-      "vol_id": "3",
-      "vol_seq": 3
+      "type": "redirect",
+      "label": "Happy Birthday to You (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "zh/祝你生日快乐.md"
     },
     "装饰大厅": {
       "id": "装饰大厅",
-      "type": "chapter",
-      "label": "Deck the Halls",
-      "labels": {
-        "zh": "装饰大厅"
-      },
-      "aliases": [
-        "Deck the Hall",
-        "装饰大厅"
-      ],
-      "tags": [
-        "chapter",
-        "work",
-        "abc"
-      ],
-      "path": "zh/装饰大厅.md",
-      "vol_id": "3",
-      "vol_seq": 3
+      "type": "redirect",
+      "label": "Deck the Halls (old URL)",
+      "aliases": [],
+      "tags": [],
+      "path": "zh/装饰大厅.md"
     }
   },
   "alias_index": {
@@ -2833,348 +3950,1290 @@
     "about": "about",
     "About this site": "about",
     "关于本站": "about",
-    "爱丁堡之花": "爱丁堡之花",
-    "阿肯色旅人": "阿肯色旅人",
-    "巴赫": "巴赫",
-    "Johann Sebastian Bach": "巴赫",
-    "J. S. Bach": "巴赫",
-    "Bach": "巴赫",
-    "约翰·塞巴斯蒂安·巴赫": "巴赫",
-    "巴赫·古诺《圣母颂》（小提琴）": "巴赫·古诺《圣母颂》（小提琴）",
-    "Ave Maria (Méditation sur le 1er Prélude de J. S. Bach), violin part": "巴赫·古诺《圣母颂》（小提琴）",
-    "巴赫/古诺《圣母颂》（小提琴）": "巴赫·古诺《圣母颂》（小提琴）",
-    "巴赫·威廉密《G弦上的咏叹调》": "巴赫·威廉密《G弦上的咏叹调》",
-    "Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)": "巴赫·威廉密《G弦上的咏叹调》",
-    "巴赫/威廉密《G弦上的咏叹调》": "巴赫·威廉密《G弦上的咏叹调》",
-    "巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特": "巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特",
-    "Gavotte en Rondeau (Partita No. 3 in E major, BWV 1006)": "巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特",
-    "贝利：很久以前": "贝利：很久以前",
-    "Long, Long Ago": "贝利：很久以前",
-    "贝多芬": "贝多芬",
-    "Ludwig van Beethoven": "贝多芬",
-    "L. van Beethoven": "贝多芬",
-    "Beethoven": "贝多芬",
-    "贝多芬：F大调第二浪漫曲 Op. 50": "贝多芬：F大调第二浪漫曲 Op. 50",
-    "Romance No. 2 in F major, Op. 50 (solo violin)": "贝多芬：F大调第二浪漫曲 Op. 50",
-    "勃拉姆斯": "勃拉姆斯",
-    "Johannes Brahms": "勃拉姆斯",
-    "J. Brahms": "勃拉姆斯",
-    "Brahms": "勃拉姆斯",
-    "勃拉姆斯：摇篮曲": "勃拉姆斯：摇篮曲",
-    "Cradle Song (Wiegenlied, Op. 49 No. 4)": "勃拉姆斯：摇篮曲",
-    "布拉尼朝圣者": "布拉尼朝圣者",
-    "布拉尼的树林": "布拉尼的树林",
-    "柴可夫斯基": "柴可夫斯基",
-    "Pyotr Ilyich Tchaikovsky": "柴可夫斯基",
-    "P. I. Tchaikovsky": "柴可夫斯基",
-    "Tchaikovsky": "柴可夫斯基",
+    "爱丁堡之花": "flowers-of-edinburgh",
+    "The Flowers of Edinburgh (old URL)": "爱丁堡之花",
+    "阿肯色旅人": "arkansas-traveller",
+    "Arkansas Traveller (old URL)": "阿肯色旅人",
+    "amazing-grace": "amazing-grace",
+    "奇异恩典": "amazing-grace",
+    "arkansas-traveller": "arkansas-traveller",
+    "au-clair-de-la-lune": "au-clair-de-la-lune",
+    "Au clair de la lune (At Pierrot's Door)": "au-clair-de-la-lune",
+    "在月光下": "au-clair-de-la-lune",
+    "auld-lang-syne": "auld-lang-syne",
+    "友谊地久天长": "auld-lang-syne",
+    "bach-air-g-string": "bach-air-g-string",
+    "Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)": "bach-air-g-string",
+    "巴赫/威廉密《G弦上的咏叹调》": "bach-air-g-string",
+    "巴赫·威廉密《G弦上的咏叹调》": "bach-air-g-string",
+    "bach-gavotte-en-rondeau": "bach-gavotte-en-rondeau",
+    "Gavotte en Rondeau (Partita No. 3 in E major, BWV 1006)": "bach-gavotte-en-rondeau",
+    "巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特": "bach-gavotte-en-rondeau",
+    "bach": "bach",
+    "Johann Sebastian Bach": "bach",
+    "J. S. Bach": "bach",
+    "Bach": "bach",
+    "巴赫": "bach",
+    "约翰·塞巴斯蒂安·巴赫": "bach",
+    "Johann Sebastian Bach (old URL)": "巴赫",
+    "巴赫·古诺《圣母颂》（小提琴）": "gounod-ave-maria",
+    "Bach–Gounod: Ave Maria (violin) (old URL)": "巴赫·古诺《圣母颂》（小提琴）",
+    "Bach–Wilhelmj: Air on the G String (old URL)": "巴赫·威廉密《G弦上的咏叹调》",
+    "Bach: Gavotte en Rondeau (Partita No. 3, BWV 1006) (old URL)": "巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特",
+    "beethoven-romance-2": "beethoven-romance-2",
+    "Romance No. 2 in F major, Op. 50 (solo violin)": "beethoven-romance-2",
+    "贝多芬：F大调第二浪漫曲 Op. 50": "beethoven-romance-2",
+    "beethoven": "beethoven",
+    "Ludwig van Beethoven": "beethoven",
+    "L. van Beethoven": "beethoven",
+    "Beethoven": "beethoven",
+    "贝多芬": "beethoven",
+    "贝利：很久以前": "long-long-ago",
+    "Bayly: Long, Long Ago (old URL)": "贝利：很久以前",
+    "Ludwig van Beethoven (old URL)": "贝多芬",
+    "Beethoven: Romance No. 2 in F, Op. 50 (old URL)": "贝多芬：F大调第二浪漫曲 Op. 50",
+    "blarney-pilgrim": "blarney-pilgrim",
+    "布拉尼朝圣者": "blarney-pilgrim",
+    "bonapartes-retreat": "bonapartes-retreat",
+    "拿破仑撤退": "bonapartes-retreat",
+    "boys-of-bluehill": "boys-of-bluehill",
+    "蓝山的小伙子": "boys-of-bluehill",
+    "勃拉姆斯": "brahms",
+    "Johannes Brahms (old URL)": "勃拉姆斯",
+    "勃拉姆斯：摇篮曲": "brahms-lullaby",
+    "Brahms: Lullaby (Op. 49 No. 4) (old URL)": "勃拉姆斯：摇篮曲",
+    "brahms-lullaby": "brahms-lullaby",
+    "Cradle Song (Wiegenlied, Op. 49 No. 4)": "brahms-lullaby",
+    "brahms": "brahms",
+    "Johannes Brahms": "brahms",
+    "J. Brahms": "brahms",
+    "Brahms": "brahms",
+    "The Blarney Pilgrim (old URL)": "布拉尼朝圣者",
+    "布拉尼的树林": "groves-of-blarney",
+    "The Groves of Blarney (old URL)": "布拉尼的树林",
+    "柴可夫斯基": "tchaikovsky",
+    "Pyotr Ilyich Tchaikovsky (old URL)": "柴可夫斯基",
     "沉思泰伊斯": "沉思泰伊斯",
     "Massenet: Méditation from Thaïs (work page)": "沉思泰伊斯",
     "沉思（选自《泰伊斯》）": "沉思泰伊斯",
+    "cliffs-of-moher": "cliffs-of-moher",
+    "莫赫悬崖": "cliffs-of-moher",
+    "composer-index": "composer-index",
+    "Index of Classical Violin Composers": "composer-index",
+    "古典小提琴作曲家索引": "composer-index",
+    "corelli": "corelli",
+    "Arcangelo Corelli": "corelli",
+    "Corelli": "corelli",
+    "科雷利": "corelli",
+    "cuckoo-hornpipe": "cuckoo-hornpipe",
+    "杜鹃角笛舞": "cuckoo-hornpipe",
+    "cuckoos-nest": "cuckoos-nest",
+    "杜鹃窝": "cuckoos-nest",
     "d大调卡农帕赫贝尔": "d大调卡农帕赫贝尔",
     "Pachelbel: Canon in D (violin 1) (work page)": "d大调卡农帕赫贝尔",
     "D大调卡农（帕赫贝尔）": "d大调卡农帕赫贝尔",
-    "德沃夏克": "德沃夏克",
-    "Antonín Dvořák": "德沃夏克",
-    "A. Dvořák": "德沃夏克",
-    "Dvorak": "德沃夏克",
+    "deck-the-halls": "deck-the-halls",
+    "Deck the Hall": "deck-the-halls",
+    "装饰大厅": "deck-the-halls",
+    "devils-dream": "devils-dream",
+    "魔鬼之梦": "devils-dream",
+    "德沃夏克": "dvorak",
+    "Antonín Dvořák (old URL)": "德沃夏克",
     "第三无伴奏小提琴组曲": "第三无伴奏小提琴组曲",
     "Bach: Gavotte en Rondeau (Partita No. 3, BWV 1006) (work page)": "第三无伴奏小提琴组曲",
     "E大调第三无伴奏小提琴组曲 BWV 1006": "第三无伴奏小提琴组曲",
-    "东特": "东特",
-    "Jacob Dont": "东特",
-    "J. Dont": "东特",
-    "Dont": "东特",
+    "dont-op37": "dont-op37",
+    "Dont: 24 Preparatory Exercises, Op. 37": "dont-op37",
+    "东特 Op. 37 预备练习": "dont-op37",
+    "dont": "dont",
+    "Jacob Dont": "dont",
+    "J. Dont": "dont",
+    "Dont": "dont",
+    "东特": "dont",
+    "Jacob Dont (old URL)": "东特",
     "东特op37预备练习": "东特op37预备练习",
-    "Dont: 24 Preparatory Exercises, Op. 37": "东特op37预备练习",
-    "东特 Op. 37 预备练习": "东特op37预备练习",
-    "杜朗角笛舞": "杜朗角笛舞",
-    "杜鹃窝": "杜鹃窝",
-    "杜鹃角笛舞": "杜鹃角笛舞",
+    "Dont: 24 Preparatory Exercises, Op. 37 (old URL)": "东特op37预备练习",
+    "drowsy-maggie": "drowsy-maggie",
+    "瞌睡的玛吉": "drowsy-maggie",
+    "durangs-hornpipe": "durangs-hornpipe",
+    "杜朗角笛舞": "durangs-hornpipe",
+    "Durang's Hornpipe (old URL)": "杜朗角笛舞",
+    "The Cuckoo's Nest (old URL)": "杜鹃窝",
+    "Cuckoo Hornpipe (old URL)": "杜鹃角笛舞",
+    "dvorak": "dvorak",
+    "Antonín Dvořák": "dvorak",
+    "A. Dvořák": "dvorak",
+    "Dvorak": "dvorak",
+    "etudes-and-methods": "etudes-and-methods",
+    "Violin Études and Methods": "etudes-and-methods",
+    "小提琴练习曲与教程目录": "etudes-and-methods",
     "f大调第二浪漫曲": "f大调第二浪漫曲",
     "Beethoven: Romance No. 2 in F, Op. 50 (work page)": "f大调第二浪漫曲",
     "F大调第二小提琴浪漫曲 Op. 50": "f大调第二浪漫曲",
-    "丰收归来": "丰收归来",
-    "费奥里洛": "费奥里洛",
-    "Federigo Fiorillo": "费奥里洛",
-    "F. Fiorillo": "费奥里洛",
-    "Fiorillo": "费奥里洛",
+    "丰收归来": "harvest-home",
+    "Harvest Home (old URL)": "丰收归来",
+    "费奥里洛": "fiorillo",
+    "Federigo Fiorillo (old URL)": "费奥里洛",
     "费奥里洛36首练习曲": "费奥里洛36首练习曲",
-    "Fiorillo: 36 Studies (Caprices), Op. 3": "费奥里洛36首练习曲",
-    "费奥里洛 36 首练习曲": "费奥里洛36首练习曲",
+    "Fiorillo: 36 Studies (Caprices), Op. 3 (old URL)": "费奥里洛36首练习曲",
     "费奥里洛第14首练习曲": "费奥里洛第14首练习曲",
     "Fiorillo: Etude No. 14 (Op. 3) (work page)": "费奥里洛第14首练习曲",
     "费奥里洛练习曲第14首": "费奥里洛第14首练习曲",
-    "费奥里洛：练习曲第14首": "费奥里洛：练习曲第14首",
-    "Etude No. 14 (36 Caprices, Op. 3)": "费奥里洛：练习曲第14首",
-    "费希尔角笛舞": "费希尔角笛舞",
-    "弗兰克": "弗兰克",
-    "César Franck": "弗兰克",
-    "C. Franck": "弗兰克",
-    "Franck": "弗兰克",
-    "弗兰克：A大调小提琴奏鸣曲 第一乐章": "弗兰克：A大调小提琴奏鸣曲 第一乐章",
-    "Violin Sonata in A major, I. Allegretto ben moderato": "弗兰克：A大调小提琴奏鸣曲 第一乐章",
-    "福斯特：哦，苏珊娜": "福斯特：哦，苏珊娜",
-    "Oh! Susanna": "福斯特：哦，苏珊娜",
+    "费奥里洛：练习曲第14首": "fiorillo-14",
+    "Fiorillo: Etude No. 14 (Op. 3) (old URL)": "费奥里洛：练习曲第14首",
+    "费希尔角笛舞": "fishers-hornpipe",
+    "Fisher's Hornpipe (old URL)": "费希尔角笛舞",
+    "fiorillo-14": "fiorillo-14",
+    "Etude No. 14 (36 Caprices, Op. 3)": "fiorillo-14",
+    "fiorillo-op3": "fiorillo-op3",
+    "Fiorillo: 36 Studies (Caprices), Op. 3": "fiorillo-op3",
+    "费奥里洛 36 首练习曲": "fiorillo-op3",
+    "fiorillo": "fiorillo",
+    "Federigo Fiorillo": "fiorillo",
+    "F. Fiorillo": "fiorillo",
+    "Fiorillo": "fiorillo",
+    "fishers-hornpipe": "fishers-hornpipe",
+    "flowers-of-edinburgh": "flowers-of-edinburgh",
+    "franck-sonata-1": "franck-sonata-1",
+    "Violin Sonata in A major, I. Allegretto ben moderato": "franck-sonata-1",
+    "弗兰克：A大调小提琴奏鸣曲 第一乐章": "franck-sonata-1",
+    "franck": "franck",
+    "César Franck": "franck",
+    "C. Franck": "franck",
+    "Franck": "franck",
+    "弗兰克": "franck",
+    "César Franck (old URL)": "弗兰克",
+    "Franck: Violin Sonata in A major, I (old URL)": "弗兰克：A大调小提琴奏鸣曲 第一乐章",
+    "福斯特：哦，苏珊娜": "oh-susanna",
+    "Foster: Oh! Susanna (old URL)": "福斯特：哦，苏珊娜",
     "g弦上的咏叹调": "g弦上的咏叹调",
     "Bach–Wilhelmj: Air on the G String (work page)": "g弦上的咏叹调",
     "G弦上的咏叹调（威廉密改编）": "g弦上的咏叹调",
-    "古典小提琴作曲家索引": "古典小提琴作曲家索引",
-    "Index of Classical Violin Composers": "古典小提琴作曲家索引",
-    "古诺": "古诺",
-    "Charles Gounod": "古诺",
-    "Ch. Gounod": "古诺",
-    "Gounod": "古诺",
-    "亨德尔": "亨德尔",
-    "George Frideric Handel": "亨德尔",
-    "G. F. Handel": "亨德尔",
-    "Handel": "亨德尔",
-    "红发姑娘": "红发姑娘",
-    "加里欧文": "加里欧文",
-    "开塞": "开塞",
-    "Heinrich Ernst Kayser": "开塞",
-    "H. E. Kayser": "开塞",
-    "Kayser": "开塞",
+    "garryowen": "garryowen",
+    "加里欧文": "garryowen",
+    "gounod-ave-maria": "gounod-ave-maria",
+    "Ave Maria (Méditation sur le 1er Prélude de J. S. Bach), violin part": "gounod-ave-maria",
+    "巴赫/古诺《圣母颂》（小提琴）": "gounod-ave-maria",
+    "gounod": "gounod",
+    "Charles Gounod": "gounod",
+    "Ch. Gounod": "gounod",
+    "Gounod": "gounod",
+    "古诺": "gounod",
+    "greensleeves": "greensleeves",
+    "绿袖子": "greensleeves",
+    "groves-of-blarney": "groves-of-blarney",
+    "Index of Classical Violin Composers (old URL)": "古典小提琴作曲家索引",
+    "Charles Gounod (old URL)": "古诺",
+    "handel": "handel",
+    "George Frideric Handel": "handel",
+    "G. F. Handel": "handel",
+    "Handel": "handel",
+    "亨德尔": "handel",
+    "happy-birthday": "happy-birthday",
+    "Happy Birthday to You (Good-Morning to All)": "happy-birthday",
+    "祝你生日快乐": "happy-birthday",
+    "hark-the-herald": "hark-the-herald",
+    "Hark! The Herald Angels Sing": "hark-the-herald",
+    "门德尔松：听啊，天使高声唱": "hark-the-herald",
+    "harvest-home": "harvest-home",
+    "haste-to-the-wedding": "haste-to-the-wedding",
+    "快去婚礼": "haste-to-the-wedding",
+    "George Frideric Handel (old URL)": "亨德尔",
+    "红发姑娘": "red-haired-girl",
+    "The Red Haired Girl (old URL)": "红发姑娘",
+    "jingle-bells": "jingle-bells",
+    "铃儿响叮当": "jingle-bells",
+    "Garryowen (old URL)": "加里欧文",
+    "joy-to-the-world": "joy-to-the-world",
+    "普世欢腾": "joy-to-the-world",
+    "kayser-20-01": "kayser-20-01",
+    "Etude Op. 20 No. 1 (Allegro moderato)": "kayser-20-01",
+    "开塞：练习曲 Op.20 第1首": "kayser-20-01",
+    "kayser-20-02": "kayser-20-02",
+    "Etude Op. 20 No. 2 (Andante, quasi Adagio)": "kayser-20-02",
+    "开塞：练习曲 Op.20 第2首": "kayser-20-02",
+    "kayser-20-03": "kayser-20-03",
+    "Etude Op. 20 No. 3 (Allegretto)": "kayser-20-03",
+    "开塞：练习曲 Op.20 第3首": "kayser-20-03",
+    "kayser-20-06": "kayser-20-06",
+    "Etude Op. 20 No. 6 (Allegro molto)": "kayser-20-06",
+    "开塞：练习曲 Op.20 第6首": "kayser-20-06",
+    "kayser-20-07": "kayser-20-07",
+    "Etude Op. 20 No. 7 (Allegro moderato)": "kayser-20-07",
+    "开塞：练习曲 Op.20 第7首": "kayser-20-07",
+    "kayser-op20": "kayser-op20",
+    "Kayser: 36 Elementary and Progressive Studies, Op. 20": "kayser-op20",
+    "开塞 Op. 20 练习曲集": "kayser-op20",
+    "kayser": "kayser",
+    "Heinrich Ernst Kayser": "kayser",
+    "H. E. Kayser": "kayser",
+    "Kayser": "kayser",
+    "开塞": "kayser",
+    "Heinrich Ernst Kayser (old URL)": "开塞",
     "开塞op20练习曲集": "开塞op20练习曲集",
-    "Kayser: 36 Elementary and Progressive Studies, Op. 20": "开塞op20练习曲集",
-    "开塞 Op. 20 练习曲集": "开塞op20练习曲集",
-    "开塞：练习曲 Op.20 第1首": "开塞：练习曲 Op.20 第1首",
-    "Etude Op. 20 No. 1 (Allegro moderato)": "开塞：练习曲 Op.20 第1首",
-    "开塞：练习曲 Op.20 第2首": "开塞：练习曲 Op.20 第2首",
-    "Etude Op. 20 No. 2 (Andante, quasi Adagio)": "开塞：练习曲 Op.20 第2首",
-    "开塞：练习曲 Op.20 第3首": "开塞：练习曲 Op.20 第3首",
-    "Etude Op. 20 No. 3 (Allegretto)": "开塞：练习曲 Op.20 第3首",
-    "开塞：练习曲 Op.20 第6首": "开塞：练习曲 Op.20 第6首",
-    "Etude Op. 20 No. 6 (Allegro molto)": "开塞：练习曲 Op.20 第6首",
-    "开塞：练习曲 Op.20 第7首": "开塞：练习曲 Op.20 第7首",
-    "Etude Op. 20 No. 7 (Allegro moderato)": "开塞：练习曲 Op.20 第7首",
-    "克莱采尔": "克莱采尔",
-    "Rodolphe Kreutzer": "克莱采尔",
-    "R. Kreutzer": "克莱采尔",
-    "Kreutzer": "克莱采尔",
+    "Kayser: 36 Elementary and Progressive Studies, Op. 20 (old URL)": "开塞op20练习曲集",
+    "Kayser: Etude Op. 20 No. 1 (old URL)": "开塞：练习曲 Op.20 第1首",
+    "Kayser: Etude Op. 20 No. 2 (old URL)": "开塞：练习曲 Op.20 第2首",
+    "Kayser: Etude Op. 20 No. 3 (old URL)": "开塞：练习曲 Op.20 第3首",
+    "Kayser: Etude Op. 20 No. 6 (old URL)": "开塞：练习曲 Op.20 第6首",
+    "Kayser: Etude Op. 20 No. 7 (old URL)": "开塞：练习曲 Op.20 第7首",
+    "克莱采尔": "kreutzer",
+    "Rodolphe Kreutzer (old URL)": "克莱采尔",
     "克莱采尔42首练习曲": "克莱采尔42首练习曲",
-    "Kreutzer: 42 Studies or Caprices": "克莱采尔42首练习曲",
-    "克莱采尔 42 首练习曲": "克莱采尔42首练习曲",
-    "克莱采尔：练习曲第2首": "克莱采尔：练习曲第2首",
-    "Etude No. 2 (Allegro moderato)": "克莱采尔：练习曲第2首",
-    "克莱采尔：练习曲第8首": "克莱采尔：练习曲第8首",
-    "Etude No. 8 (Allegro non troppo)": "克莱采尔：练习曲第8首",
-    "瞌睡的玛吉": "瞌睡的玛吉",
-    "科雷利": "科雷利",
-    "Arcangelo Corelli": "科雷利",
-    "Corelli": "科雷利",
-    "快去婚礼": "快去婚礼",
-    "蓝山的小伙子": "蓝山的小伙子",
-    "利物浦角笛舞": "利物浦角笛舞",
-    "铃儿响叮当": "铃儿响叮当",
-    "伦敦德里角笛舞": "伦敦德里角笛舞",
-    "罗德": "罗德",
-    "Pierre Rode": "罗德",
-    "P. Rode": "罗德",
-    "Rode": "罗德",
+    "Kreutzer: 42 Studies or Caprices (old URL)": "克莱采尔42首练习曲",
+    "克莱采尔：练习曲第2首": "kreutzer-02",
+    "Kreutzer: Etude No. 2 (old URL)": "克莱采尔：练习曲第2首",
+    "克莱采尔：练习曲第8首": "kreutzer-08",
+    "Kreutzer: Etude No. 8 (old URL)": "克莱采尔：练习曲第8首",
+    "Drowsy Maggie (old URL)": "瞌睡的玛吉",
+    "Arcangelo Corelli (old URL)": "科雷利",
+    "kiss-the-maid": "kiss-the-maid",
+    "桶后吻姑娘": "kiss-the-maid",
+    "kreutzer-02": "kreutzer-02",
+    "Etude No. 2 (Allegro moderato)": "kreutzer-02",
+    "kreutzer-08": "kreutzer-08",
+    "Etude No. 8 (Allegro non troppo)": "kreutzer-08",
+    "kreutzer-42-etudes": "kreutzer-42-etudes",
+    "Kreutzer: 42 Studies or Caprices": "kreutzer-42-etudes",
+    "克莱采尔 42 首练习曲": "kreutzer-42-etudes",
+    "kreutzer": "kreutzer",
+    "Rodolphe Kreutzer": "kreutzer",
+    "R. Kreutzer": "kreutzer",
+    "Kreutzer": "kreutzer",
+    "Haste to the Wedding (old URL)": "快去婚礼",
+    "The Boys of Bluehill (old URL)": "蓝山的小伙子",
+    "lightly-row": "lightly-row",
+    "轻轻划": "lightly-row",
+    "liverpool-hornpipe": "liverpool-hornpipe",
+    "利物浦角笛舞": "liverpool-hornpipe",
+    "Liverpool Hornpipe (old URL)": "利物浦角笛舞",
+    "Jingle Bells (old URL)": "铃儿响叮当",
+    "londonderry-hornpipe": "londonderry-hornpipe",
+    "伦敦德里角笛舞": "londonderry-hornpipe",
+    "long-long-ago": "long-long-ago",
+    "Long, Long Ago": "long-long-ago",
+    "The Londonderry Hornpipe (old URL)": "伦敦德里角笛舞",
+    "罗德": "rode",
+    "Pierre Rode (old URL)": "罗德",
     "罗德24首随想曲": "罗德24首随想曲",
-    "Rode: 24 Caprices, Op. 22": "罗德24首随想曲",
-    "罗德 24 首随想曲": "罗德24首随想曲",
-    "绿袖子": "绿袖子",
-    "曼尼马斯克": "曼尼马斯克",
-    "芒斯特之星": "芒斯特之星",
-    "马扎斯": "马扎斯",
-    "Jacques Féréol Mazas": "马扎斯",
-    "J. F. Mazas": "马扎斯",
-    "Mazas": "马扎斯",
+    "Rode: 24 Caprices, Op. 22 (old URL)": "罗德24首随想曲",
+    "Greensleeves (old URL)": "绿袖子",
+    "masons-apron": "masons-apron",
+    "石匠的围裙": "masons-apron",
+    "massenet-meditation": "massenet-meditation",
+    "Méditation (Thaïs), transcription for violin and piano by M. P. Marsick": "massenet-meditation",
+    "马斯涅《沉思》（选自歌剧《泰伊斯》）": "massenet-meditation",
+    "massenet": "massenet",
+    "Jules Massenet": "massenet",
+    "J. Massenet": "massenet",
+    "Massenet": "massenet",
+    "马斯涅": "massenet",
+    "mazas-op36": "mazas-op36",
+    "Mazas: 75 Études, Op. 36": "mazas-op36",
+    "马扎斯 Op. 36 练习曲集": "mazas-op36",
+    "mazas": "mazas",
+    "Jacques Féréol Mazas": "mazas",
+    "J. F. Mazas": "mazas",
+    "Mazas": "mazas",
+    "马扎斯": "mazas",
+    "曼尼马斯克": "money-musk",
+    "Money Musk (old URL)": "曼尼马斯克",
+    "芒斯特之星": "star-of-munster",
+    "The Star of Munster (old URL)": "芒斯特之星",
+    "Jacques Féréol Mazas (old URL)": "马扎斯",
     "马扎斯op36练习曲集": "马扎斯op36练习曲集",
-    "Mazas: 75 Études, Op. 36": "马扎斯op36练习曲集",
-    "马扎斯 Op. 36 练习曲集": "马扎斯op36练习曲集",
-    "马斯涅": "马斯涅",
-    "Jules Massenet": "马斯涅",
-    "J. Massenet": "马斯涅",
-    "Massenet": "马斯涅",
-    "马斯涅《沉思》（选自歌剧《泰伊斯》）": "马斯涅《沉思》（选自歌剧《泰伊斯》）",
-    "Méditation (Thaïs), transcription for violin and piano by M. P. Marsick": "马斯涅《沉思》（选自歌剧《泰伊斯》）",
-    "马洛的浪子": "马洛的浪子",
-    "麦克劳德小姐里尔舞": "麦克劳德小姐里尔舞",
-    "门德尔松": "门德尔松",
-    "Felix Mendelssohn": "门德尔松",
-    "F. Mendelssohn": "门德尔松",
-    "Mendelssohn": "门德尔松",
-    "门德尔松：听啊，天使高声唱": "门德尔松：听啊，天使高声唱",
-    "Hark! The Herald Angels Sing": "门德尔松：听啊，天使高声唱",
-    "茉莉花": "茉莉花",
-    "Moo-lee-wha (Jasmine Flower)": "茉莉花",
-    "莫扎特": "莫扎特",
-    "Wolfgang Amadeus Mozart": "莫扎特",
-    "W. A. Mozart": "莫扎特",
-    "Mozart": "莫扎特",
-    "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）": "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）",
-    "Eine kleine Nachtmusik K. 525, I. Allegro (Violin I)": "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）",
-    "莫赫悬崖": "莫赫悬崖",
-    "魔鬼之梦": "魔鬼之梦",
-    "拿破仑撤退": "拿破仑撤退",
-    "帕格尼尼": "帕格尼尼",
-    "Niccolò Paganini": "帕格尼尼",
-    "N. Paganini": "帕格尼尼",
-    "Paganini": "帕格尼尼",
+    "Mazas: 75 Études, Op. 36 (old URL)": "马扎斯op36练习曲集",
+    "Jules Massenet (old URL)": "马斯涅",
+    "Massenet: Méditation from Thaïs (old URL)": "马斯涅《沉思》（选自歌剧《泰伊斯》）",
+    "马洛的浪子": "rakes-of-mallow",
+    "The Rakes of Mallow (old URL)": "马洛的浪子",
+    "麦克劳德小姐里尔舞": "miss-mcleods-reel",
+    "Miss McLeod's Reel (old URL)": "麦克劳德小姐里尔舞",
+    "mendelssohn": "mendelssohn",
+    "Felix Mendelssohn": "mendelssohn",
+    "F. Mendelssohn": "mendelssohn",
+    "Mendelssohn": "mendelssohn",
+    "门德尔松": "mendelssohn",
+    "Felix Mendelssohn (old URL)": "门德尔松",
+    "Mendelssohn: Hark! The Herald Angels Sing (old URL)": "门德尔松：听啊，天使高声唱",
+    "minstrel-boy": "minstrel-boy",
+    "吟游少年": "minstrel-boy",
+    "miss-mcleods-reel": "miss-mcleods-reel",
+    "mo-li-hua": "mo-li-hua",
+    "Moo-lee-wha (Jasmine Flower)": "mo-li-hua",
+    "茉莉花": "mo-li-hua",
+    "money-musk": "money-musk",
+    "mozart-nachtmusik-1": "mozart-nachtmusik-1",
+    "Eine kleine Nachtmusik K. 525, I. Allegro (Violin I)": "mozart-nachtmusik-1",
+    "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）": "mozart-nachtmusik-1",
+    "mozart": "mozart",
+    "Wolfgang Amadeus Mozart": "mozart",
+    "W. A. Mozart": "mozart",
+    "Mozart": "mozart",
+    "莫扎特": "mozart",
+    "Mo Li Hua (Jasmine Flower) (old URL)": "茉莉花",
+    "Wolfgang Amadeus Mozart (old URL)": "莫扎特",
+    "Mozart: Eine kleine Nachtmusik, I. Allegro (violin 1) (old URL)": "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）",
+    "The Cliffs of Moher (old URL)": "莫赫悬崖",
+    "Devil's Dream (old URL)": "魔鬼之梦",
+    "Bonaparte's Retreat (old URL)": "拿破仑撤退",
+    "o-come-little-children": "o-come-little-children",
+    "O Come, Little Children (Ihr Kinderlein, kommet)": "o-come-little-children",
+    "舒尔茨：来吧，孩子们": "o-come-little-children",
+    "off-to-california": "off-to-california",
+    "去加州": "off-to-california",
+    "oh-susanna": "oh-susanna",
+    "Oh! Susanna": "oh-susanna",
+    "old-macdonald": "old-macdonald",
+    "Old MacDonald (MacDonald's Farm)": "old-macdonald",
+    "王老先生有块地": "old-macdonald",
+    "o-tannenbaum": "o-tannenbaum",
+    "O Tannenbaum (O Faithful Pine)": "o-tannenbaum",
+    "圣诞树（哦，枞树）": "o-tannenbaum",
+    "out-on-the-ocean": "out-on-the-ocean",
+    "在大海上": "out-on-the-ocean",
+    "pachelbel-canon": "pachelbel-canon",
+    "Canon in D (Canon per 3 violini e basso), Violin I": "pachelbel-canon",
+    "帕赫贝尔《D大调卡农》（第一小提琴）": "pachelbel-canon",
+    "pachelbel": "pachelbel",
+    "Johann Pachelbel": "pachelbel",
+    "J. Pachelbel": "pachelbel",
+    "Pachelbel": "pachelbel",
+    "帕赫贝尔": "pachelbel",
+    "paganini-caprice-24": "paganini-caprice-24",
+    "Caprice No. 24 (Theme, 11 variations and Finale)": "paganini-caprice-24",
+    "帕格尼尼：第24首随想曲": "paganini-caprice-24",
+    "paganini": "paganini",
+    "Niccolò Paganini": "paganini",
+    "N. Paganini": "paganini",
+    "Paganini": "paganini",
+    "帕格尼尼": "paganini",
+    "Niccolò Paganini (old URL)": "帕格尼尼",
     "帕格尼尼第24首随想曲": "帕格尼尼第24首随想曲",
     "Paganini: Caprice No. 24 (work page)": "帕格尼尼第24首随想曲",
-    "帕格尼尼：第24首随想曲": "帕格尼尼：第24首随想曲",
-    "Caprice No. 24 (Theme, 11 variations and Finale)": "帕格尼尼：第24首随想曲",
-    "帕赫贝尔": "帕赫贝尔",
-    "Johann Pachelbel": "帕赫贝尔",
-    "J. Pachelbel": "帕赫贝尔",
-    "Pachelbel": "帕赫贝尔",
-    "帕赫贝尔《D大调卡农》（第一小提琴）": "帕赫贝尔《D大调卡农》（第一小提琴）",
-    "Canon in D (Canon per 3 violini e basso), Violin I": "帕赫贝尔《D大调卡农》（第一小提琴）",
-    "佩戴绿色": "佩戴绿色",
-    "平安夜": "平安夜",
-    "普世欢腾": "普世欢腾",
-    "奇异恩典": "奇异恩典",
-    "轻摇，可爱的马车": "轻摇，可爱的马车",
-    "轻轻划": "轻轻划",
-    "去加州": "去加州",
-    "萨拉萨蒂": "萨拉萨蒂",
-    "Pablo de Sarasate": "萨拉萨蒂",
-    "P. de Sarasate": "萨拉萨蒂",
-    "Sarasate": "萨拉萨蒂",
-    "圣帕特里克节": "圣帕特里克节",
-    "圣桑": "圣桑",
-    "Camille Saint-Saëns": "圣桑",
-    "C. Saint-Saëns": "圣桑",
-    "Saint-Saens": "圣桑",
-    "圣桑《天鹅》（小提琴版）": "圣桑《天鹅》（小提琴版）",
-    "Le Cygne (Le Carnaval des animaux, No. 13), transcription pour violon ou flûte": "圣桑《天鹅》（小提琴版）",
+    "Paganini: Caprice No. 24 (old URL)": "帕格尼尼：第24首随想曲",
+    "Johann Pachelbel (old URL)": "帕赫贝尔",
+    "Pachelbel: Canon in D (violin 1) (old URL)": "帕赫贝尔《D大调卡农》（第一小提琴）",
+    "佩戴绿色": "wearing-of-the-green",
+    "The Wearing of the Green (old URL)": "佩戴绿色",
+    "平安夜": "silent-night",
+    "Silent Night (old URL)": "平安夜",
+    "Joy to the World (old URL)": "普世欢腾",
+    "Amazing Grace (old URL)": "奇异恩典",
+    "轻摇，可爱的马车": "swing-low",
+    "Swing Low, Sweet Chariot (old URL)": "轻摇，可爱的马车",
+    "Lightly Row (old URL)": "轻轻划",
+    "Off to California (old URL)": "去加州",
+    "rakes-of-mallow": "rakes-of-mallow",
+    "red-haired-girl": "red-haired-girl",
+    "rode-op22": "rode-op22",
+    "Rode: 24 Caprices, Op. 22": "rode-op22",
+    "罗德 24 首随想曲": "rode-op22",
+    "rode": "rode",
+    "Pierre Rode": "rode",
+    "P. Rode": "rode",
+    "Rode": "rode",
+    "sailors-hornpipe": "sailors-hornpipe",
+    "水手角笛舞": "sailors-hornpipe",
+    "saint-saens-swan": "saint-saens-swan",
+    "Le Cygne (Le Carnaval des animaux, No. 13), transcription pour violon ou flûte": "saint-saens-swan",
+    "圣桑《天鹅》（小提琴版）": "saint-saens-swan",
+    "saint-saens": "saint-saens",
+    "Camille Saint-Saëns": "saint-saens",
+    "C. Saint-Saëns": "saint-saens",
+    "Saint-Saens": "saint-saens",
+    "圣桑": "saint-saens",
+    "sarasate": "sarasate",
+    "Pablo de Sarasate": "sarasate",
+    "P. de Sarasate": "sarasate",
+    "Sarasate": "sarasate",
+    "萨拉萨蒂": "sarasate",
+    "Pablo de Sarasate (old URL)": "萨拉萨蒂",
+    "sevcik-op1": "sevcik-op1",
+    "Ševčík: School of Violin Technics, Op. 1": "sevcik-op1",
+    "舍夫契克 Op. 1 学校": "sevcik-op1",
+    "sevcik": "sevcik",
+    "Otakar Ševčík": "sevcik",
+    "O. Ševčík": "sevcik",
+    "Sevcik": "sevcik",
+    "舍夫契克": "sevcik",
+    "shenandoah": "shenandoah",
+    "谢南多厄河": "shenandoah",
+    "圣帕特里克节": "st-patricks-day",
+    "St. Patrick's Day (old URL)": "圣帕特里克节",
+    "Camille Saint-Saëns (old URL)": "圣桑",
+    "Saint-Saëns: The Swan (violin version) (old URL)": "圣桑《天鹅》（小提琴版）",
     "圣母颂巴赫古诺": "圣母颂巴赫古诺",
     "Bach–Gounod: Ave Maria (violin) (work page)": "圣母颂巴赫古诺",
     "圣母颂（巴赫/古诺）": "圣母颂巴赫古诺",
-    "圣诞树（哦，枞树）": "圣诞树（哦，枞树）",
-    "O Tannenbaum (O Faithful Pine)": "圣诞树（哦，枞树）",
-    "士兵的欢乐": "士兵的欢乐",
-    "水手角笛舞": "水手角笛舞",
-    "石匠的围裙": "石匠的围裙",
-    "舍夫契克": "舍夫契克",
-    "Otakar Ševčík": "舍夫契克",
-    "O. Ševčík": "舍夫契克",
-    "Sevcik": "舍夫契克",
+    "O Christmas Tree (O Tannenbaum) (old URL)": "圣诞树（哦，枞树）",
+    "士兵的欢乐": "soldiers-joy",
+    "Soldier's Joy (old URL)": "士兵的欢乐",
+    "Sailor's Hornpipe (old URL)": "水手角笛舞",
+    "The Mason's Apron (old URL)": "石匠的围裙",
+    "Otakar Ševčík (old URL)": "舍夫契克",
     "舍夫契克op1学校": "舍夫契克op1学校",
-    "Ševčík: School of Violin Technics, Op. 1": "舍夫契克op1学校",
-    "舍夫契克 Op. 1 学校": "舍夫契克op1学校",
-    "舒尔茨：来吧，孩子们": "舒尔茨：来吧，孩子们",
-    "O Come, Little Children (Ihr Kinderlein, kommet)": "舒尔茨：来吧，孩子们",
+    "Ševčík: School of Violin Technics, Op. 1 (old URL)": "舍夫契克op1学校",
+    "Schulz: O Come, Little Children (old URL)": "舒尔茨：来吧，孩子们",
+    "silent-night": "silent-night",
     "四季冬rv297": "四季冬rv297",
     "Vivaldi: Winter, II. Largo (work page)": "四季冬rv297",
     "四季·冬 RV 297": "四季冬rv297",
     "四季春rv269": "四季春rv269",
     "Vivaldi: Spring (La primavera), I. Allegro (work page)": "四季春rv269",
     "四季·春 RV 269": "四季春rv269",
-    "塔蒂尼": "塔蒂尼",
-    "Giuseppe Tartini": "塔蒂尼",
-    "Tartini": "塔蒂尼",
+    "soldiers-joy": "soldiers-joy",
+    "st-patricks-day": "st-patricks-day",
+    "star-of-munster": "star-of-munster",
+    "sur-le-pont-davignon": "sur-le-pont-davignon",
+    "在阿维尼翁桥上": "sur-le-pont-davignon",
+    "swallowtail": "swallowtail",
+    "燕尾": "swallowtail",
+    "swing-low": "swing-low",
+    "tartini": "tartini",
+    "Giuseppe Tartini": "tartini",
+    "Tartini": "tartini",
+    "塔蒂尼": "tartini",
+    "Giuseppe Tartini (old URL)": "塔蒂尼",
+    "tchaikovsky": "tchaikovsky",
+    "Pyotr Ilyich Tchaikovsky": "tchaikovsky",
+    "P. I. Tchaikovsky": "tchaikovsky",
+    "Tchaikovsky": "tchaikovsky",
     "天鹅圣桑": "天鹅圣桑",
     "Saint-Saëns: The Swan (violin version) (work page)": "天鹅圣桑",
     "天鹅（圣桑）": "天鹅圣桑",
     "_TOC_": "_TOC_",
     "Book Contents": "_TOC_",
-    "桶后吻姑娘": "桶后吻姑娘",
-    "托宾的最爱": "托宾的最爱",
-    "王老先生有块地": "王老先生有块地",
-    "Old MacDonald (MacDonald's Farm)": "王老先生有块地",
-    "维尼亚夫斯基": "维尼亚夫斯基",
-    "Henryk Wieniawski": "维尼亚夫斯基",
-    "H. Wieniawski": "维尼亚夫斯基",
-    "Wieniawski": "维尼亚夫斯基",
-    "维瓦尔第": "维瓦尔第",
-    "Antonio Vivaldi": "维瓦尔第",
-    "A. Vivaldi": "维瓦尔第",
-    "Vivaldi": "维瓦尔第",
-    "维瓦尔第：《冬》第二乐章 广板": "维瓦尔第：《冬》第二乐章 广板",
-    "Winter (L'inverno), II. Largo": "维瓦尔第：《冬》第二乐章 广板",
-    "维瓦尔第：《四季·春》第一乐章 快板": "维瓦尔第：《四季·春》第一乐章 快板",
-    "Spring (La primavera) RV 269, I. Allegro (Violino principale)": "维瓦尔第：《四季·春》第一乐章 快板",
-    "沃尔法特": "沃尔法特",
-    "Franz Wohlfahrt": "沃尔法特",
-    "F. Wohlfahrt": "沃尔法特",
-    "Wohlfahrt": "沃尔法特",
+    "tobins-favorite": "tobins-favorite",
+    "托宾的最爱": "tobins-favorite",
+    "Kiss the Maid Behind the Barrel (old URL)": "桶后吻姑娘",
+    "Tobin's Favorite (old URL)": "托宾的最爱",
+    "vivaldi-spring-1": "vivaldi-spring-1",
+    "Spring (La primavera) RV 269, I. Allegro (Violino principale)": "vivaldi-spring-1",
+    "维瓦尔第：《四季·春》第一乐章 快板": "vivaldi-spring-1",
+    "vivaldi-winter-2": "vivaldi-winter-2",
+    "Winter (L'inverno), II. Largo": "vivaldi-winter-2",
+    "维瓦尔第：《冬》第二乐章 广板": "vivaldi-winter-2",
+    "vivaldi": "vivaldi",
+    "Antonio Vivaldi": "vivaldi",
+    "A. Vivaldi": "vivaldi",
+    "Vivaldi": "vivaldi",
+    "维瓦尔第": "vivaldi",
+    "Old MacDonald Had a Farm (old URL)": "王老先生有块地",
+    "wearing-of-the-green": "wearing-of-the-green",
+    "维尼亚夫斯基": "wieniawski",
+    "Henryk Wieniawski (old URL)": "维尼亚夫斯基",
+    "Antonio Vivaldi (old URL)": "维瓦尔第",
+    "Vivaldi: Winter, II. Largo (old URL)": "维瓦尔第：《冬》第二乐章 广板",
+    "Vivaldi: Spring (La primavera), I. Allegro (old URL)": "维瓦尔第：《四季·春》第一乐章 快板",
+    "wieniawski": "wieniawski",
+    "Henryk Wieniawski": "wieniawski",
+    "H. Wieniawski": "wieniawski",
+    "Wieniawski": "wieniawski",
+    "wohlfahrt-45-01": "wohlfahrt-45-01",
+    "Etude Op. 45 No. 1 (Allegro moderato)": "wohlfahrt-45-01",
+    "沃尔法特：练习曲 Op.45 第1首": "wohlfahrt-45-01",
+    "wohlfahrt-45-02": "wohlfahrt-45-02",
+    "Etude Op. 45 No. 2 (Allegro moderato)": "wohlfahrt-45-02",
+    "沃尔法特：练习曲 Op.45 第2首": "wohlfahrt-45-02",
+    "wohlfahrt-45-03": "wohlfahrt-45-03",
+    "Etude Op. 45 No. 3 (Moderato)": "wohlfahrt-45-03",
+    "沃尔法特：练习曲 Op.45 第3首": "wohlfahrt-45-03",
+    "wohlfahrt-45-04": "wohlfahrt-45-04",
+    "Etude Op. 45 No. 4 (Allegretto)": "wohlfahrt-45-04",
+    "沃尔法特：练习曲 Op.45 第4首": "wohlfahrt-45-04",
+    "wohlfahrt-45-05": "wohlfahrt-45-05",
+    "Etude Op. 45 No. 5 (Moderato)": "wohlfahrt-45-05",
+    "沃尔法特：练习曲 Op.45 第5首": "wohlfahrt-45-05",
+    "wohlfahrt-45-06": "wohlfahrt-45-06",
+    "Etude Op. 45 No. 6 (Moderato)": "wohlfahrt-45-06",
+    "沃尔法特：练习曲 Op.45 第6首": "wohlfahrt-45-06",
+    "wohlfahrt-45-07": "wohlfahrt-45-07",
+    "Etude Op. 45 No. 7 (Allegro moderato)": "wohlfahrt-45-07",
+    "沃尔法特：练习曲 Op.45 第7首": "wohlfahrt-45-07",
+    "wohlfahrt-45-08": "wohlfahrt-45-08",
+    "Etude Op. 45 No. 8 (Largo)": "wohlfahrt-45-08",
+    "沃尔法特：练习曲 Op.45 第8首": "wohlfahrt-45-08",
+    "wohlfahrt-45-09": "wohlfahrt-45-09",
+    "Etude Op. 45 No. 9 (Allegretto)": "wohlfahrt-45-09",
+    "沃尔法特：练习曲 Op.45 第9首": "wohlfahrt-45-09",
+    "wohlfahrt-45-10": "wohlfahrt-45-10",
+    "Etude Op. 45 No. 10 (Moderato)": "wohlfahrt-45-10",
+    "沃尔法特：练习曲 Op.45 第10首": "wohlfahrt-45-10",
+    "wohlfahrt-45-11": "wohlfahrt-45-11",
+    "Etude Op. 45 No. 11 (Moderato)": "wohlfahrt-45-11",
+    "沃尔法特：练习曲 Op.45 第11首": "wohlfahrt-45-11",
+    "wohlfahrt-45-12": "wohlfahrt-45-12",
+    "Etude Op. 45 No. 12 (Allegro)": "wohlfahrt-45-12",
+    "沃尔法特：练习曲 Op.45 第12首": "wohlfahrt-45-12",
+    "wohlfahrt-45-13": "wohlfahrt-45-13",
+    "Etude Op. 45 No. 13 (Moderato)": "wohlfahrt-45-13",
+    "沃尔法特：练习曲 Op.45 第13首": "wohlfahrt-45-13",
+    "wohlfahrt-45-14": "wohlfahrt-45-14",
+    "Etude Op. 45 No. 14 (Allegro non tanto)": "wohlfahrt-45-14",
+    "沃尔法特：练习曲 Op.45 第14首": "wohlfahrt-45-14",
+    "wohlfahrt-45-15": "wohlfahrt-45-15",
+    "Etude Op. 45 No. 15 (Allegro)": "wohlfahrt-45-15",
+    "沃尔法特：练习曲 Op.45 第15首": "wohlfahrt-45-15",
+    "wohlfahrt-45-16": "wohlfahrt-45-16",
+    "Etude Op. 45 No. 16 (Moderato)": "wohlfahrt-45-16",
+    "沃尔法特：练习曲 Op.45 第16首": "wohlfahrt-45-16",
+    "wohlfahrt-45-17": "wohlfahrt-45-17",
+    "Etude Op. 45 No. 17 (Moderato assai)": "wohlfahrt-45-17",
+    "沃尔法特：练习曲 Op.45 第17首": "wohlfahrt-45-17",
+    "wohlfahrt-45-18": "wohlfahrt-45-18",
+    "Etude Op. 45 No. 18 (Allegro)": "wohlfahrt-45-18",
+    "沃尔法特：练习曲 Op.45 第18首": "wohlfahrt-45-18",
+    "wohlfahrt-45-19": "wohlfahrt-45-19",
+    "Etude Op. 45 No. 19 (Moderato)": "wohlfahrt-45-19",
+    "沃尔法特：练习曲 Op.45 第19首": "wohlfahrt-45-19",
+    "wohlfahrt-45-20": "wohlfahrt-45-20",
+    "Etude Op. 45 No. 20 (Allegro)": "wohlfahrt-45-20",
+    "沃尔法特：练习曲 Op.45 第20首": "wohlfahrt-45-20",
+    "wohlfahrt-45-21": "wohlfahrt-45-21",
+    "Etude Op. 45 No. 21 (Allegro)": "wohlfahrt-45-21",
+    "沃尔法特：练习曲 Op.45 第21首": "wohlfahrt-45-21",
+    "wohlfahrt-45-22": "wohlfahrt-45-22",
+    "Etude Op. 45 No. 22 (Allegro)": "wohlfahrt-45-22",
+    "沃尔法特：练习曲 Op.45 第22首": "wohlfahrt-45-22",
+    "wohlfahrt-45-23": "wohlfahrt-45-23",
+    "Etude Op. 45 No. 23 (Moderato)": "wohlfahrt-45-23",
+    "沃尔法特：练习曲 Op.45 第23首": "wohlfahrt-45-23",
+    "wohlfahrt-45-24": "wohlfahrt-45-24",
+    "Etude Op. 45 No. 24 (Moderato assai)": "wohlfahrt-45-24",
+    "沃尔法特：练习曲 Op.45 第24首": "wohlfahrt-45-24",
+    "wohlfahrt-45-25": "wohlfahrt-45-25",
+    "Etude Op. 45 No. 25 (Allegro)": "wohlfahrt-45-25",
+    "沃尔法特：练习曲 Op.45 第25首": "wohlfahrt-45-25",
+    "wohlfahrt-45-26": "wohlfahrt-45-26",
+    "Etude Op. 45 No. 26 (Allegro)": "wohlfahrt-45-26",
+    "沃尔法特：练习曲 Op.45 第26首": "wohlfahrt-45-26",
+    "wohlfahrt-45-27": "wohlfahrt-45-27",
+    "Etude Op. 45 No. 27 (Allegro)": "wohlfahrt-45-27",
+    "沃尔法特：练习曲 Op.45 第27首": "wohlfahrt-45-27",
+    "wohlfahrt-op45": "wohlfahrt-op45",
+    "Wohlfahrt: 60 Studies, Op. 45": "wohlfahrt-op45",
+    "沃尔法特 Op. 45 练习曲集": "wohlfahrt-op45",
+    "wohlfahrt": "wohlfahrt",
+    "Franz Wohlfahrt": "wohlfahrt",
+    "F. Wohlfahrt": "wohlfahrt",
+    "Wohlfahrt": "wohlfahrt",
+    "沃尔法特": "wohlfahrt",
+    "Franz Wohlfahrt (old URL)": "沃尔法特",
     "沃尔法特op45练习曲集": "沃尔法特op45练习曲集",
-    "Wohlfahrt: 60 Studies, Op. 45": "沃尔法特op45练习曲集",
-    "沃尔法特 Op. 45 练习曲集": "沃尔法特op45练习曲集",
-    "沃尔法特：练习曲 Op.45 第10首": "沃尔法特：练习曲 Op.45 第10首",
-    "Etude Op. 45 No. 10 (Moderato)": "沃尔法特：练习曲 Op.45 第10首",
-    "沃尔法特：练习曲 Op.45 第11首": "沃尔法特：练习曲 Op.45 第11首",
-    "Etude Op. 45 No. 11 (Moderato)": "沃尔法特：练习曲 Op.45 第11首",
-    "沃尔法特：练习曲 Op.45 第12首": "沃尔法特：练习曲 Op.45 第12首",
-    "Etude Op. 45 No. 12 (Allegro)": "沃尔法特：练习曲 Op.45 第12首",
-    "沃尔法特：练习曲 Op.45 第13首": "沃尔法特：练习曲 Op.45 第13首",
-    "Etude Op. 45 No. 13 (Moderato)": "沃尔法特：练习曲 Op.45 第13首",
-    "沃尔法特：练习曲 Op.45 第14首": "沃尔法特：练习曲 Op.45 第14首",
-    "Etude Op. 45 No. 14 (Allegro non tanto)": "沃尔法特：练习曲 Op.45 第14首",
-    "沃尔法特：练习曲 Op.45 第15首": "沃尔法特：练习曲 Op.45 第15首",
-    "Etude Op. 45 No. 15 (Allegro)": "沃尔法特：练习曲 Op.45 第15首",
-    "沃尔法特：练习曲 Op.45 第16首": "沃尔法特：练习曲 Op.45 第16首",
-    "Etude Op. 45 No. 16 (Moderato)": "沃尔法特：练习曲 Op.45 第16首",
-    "沃尔法特：练习曲 Op.45 第17首": "沃尔法特：练习曲 Op.45 第17首",
-    "Etude Op. 45 No. 17 (Moderato assai)": "沃尔法特：练习曲 Op.45 第17首",
-    "沃尔法特：练习曲 Op.45 第18首": "沃尔法特：练习曲 Op.45 第18首",
-    "Etude Op. 45 No. 18 (Allegro)": "沃尔法特：练习曲 Op.45 第18首",
-    "沃尔法特：练习曲 Op.45 第19首": "沃尔法特：练习曲 Op.45 第19首",
-    "Etude Op. 45 No. 19 (Moderato)": "沃尔法特：练习曲 Op.45 第19首",
-    "沃尔法特：练习曲 Op.45 第1首": "沃尔法特：练习曲 Op.45 第1首",
-    "Etude Op. 45 No. 1 (Allegro moderato)": "沃尔法特：练习曲 Op.45 第1首",
-    "沃尔法特：练习曲 Op.45 第20首": "沃尔法特：练习曲 Op.45 第20首",
-    "Etude Op. 45 No. 20 (Allegro)": "沃尔法特：练习曲 Op.45 第20首",
-    "沃尔法特：练习曲 Op.45 第21首": "沃尔法特：练习曲 Op.45 第21首",
-    "Etude Op. 45 No. 21 (Allegro)": "沃尔法特：练习曲 Op.45 第21首",
-    "沃尔法特：练习曲 Op.45 第22首": "沃尔法特：练习曲 Op.45 第22首",
-    "Etude Op. 45 No. 22 (Allegro)": "沃尔法特：练习曲 Op.45 第22首",
-    "沃尔法特：练习曲 Op.45 第23首": "沃尔法特：练习曲 Op.45 第23首",
-    "Etude Op. 45 No. 23 (Moderato)": "沃尔法特：练习曲 Op.45 第23首",
-    "沃尔法特：练习曲 Op.45 第24首": "沃尔法特：练习曲 Op.45 第24首",
-    "Etude Op. 45 No. 24 (Moderato assai)": "沃尔法特：练习曲 Op.45 第24首",
-    "沃尔法特：练习曲 Op.45 第25首": "沃尔法特：练习曲 Op.45 第25首",
-    "Etude Op. 45 No. 25 (Allegro)": "沃尔法特：练习曲 Op.45 第25首",
-    "沃尔法特：练习曲 Op.45 第26首": "沃尔法特：练习曲 Op.45 第26首",
-    "Etude Op. 45 No. 26 (Allegro)": "沃尔法特：练习曲 Op.45 第26首",
-    "沃尔法特：练习曲 Op.45 第27首": "沃尔法特：练习曲 Op.45 第27首",
-    "Etude Op. 45 No. 27 (Allegro)": "沃尔法特：练习曲 Op.45 第27首",
-    "沃尔法特：练习曲 Op.45 第2首": "沃尔法特：练习曲 Op.45 第2首",
-    "Etude Op. 45 No. 2 (Allegro moderato)": "沃尔法特：练习曲 Op.45 第2首",
-    "沃尔法特：练习曲 Op.45 第3首": "沃尔法特：练习曲 Op.45 第3首",
-    "Etude Op. 45 No. 3 (Moderato)": "沃尔法特：练习曲 Op.45 第3首",
-    "沃尔法特：练习曲 Op.45 第4首": "沃尔法特：练习曲 Op.45 第4首",
-    "Etude Op. 45 No. 4 (Allegretto)": "沃尔法特：练习曲 Op.45 第4首",
-    "沃尔法特：练习曲 Op.45 第5首": "沃尔法特：练习曲 Op.45 第5首",
-    "Etude Op. 45 No. 5 (Moderato)": "沃尔法特：练习曲 Op.45 第5首",
-    "沃尔法特：练习曲 Op.45 第6首": "沃尔法特：练习曲 Op.45 第6首",
-    "Etude Op. 45 No. 6 (Moderato)": "沃尔法特：练习曲 Op.45 第6首",
-    "沃尔法特：练习曲 Op.45 第7首": "沃尔法特：练习曲 Op.45 第7首",
-    "Etude Op. 45 No. 7 (Allegro moderato)": "沃尔法特：练习曲 Op.45 第7首",
-    "沃尔法特：练习曲 Op.45 第8首": "沃尔法特：练习曲 Op.45 第8首",
-    "Etude Op. 45 No. 8 (Largo)": "沃尔法特：练习曲 Op.45 第8首",
-    "沃尔法特：练习曲 Op.45 第9首": "沃尔法特：练习曲 Op.45 第9首",
-    "Etude Op. 45 No. 9 (Allegretto)": "沃尔法特：练习曲 Op.45 第9首",
-    "小提琴练习曲与教程目录": "小提琴练习曲与教程目录",
-    "Violin Études and Methods": "小提琴练习曲与教程目录",
+    "Wohlfahrt: 60 Studies, Op. 45 (old URL)": "沃尔法特op45练习曲集",
+    "Wohlfahrt: Etude Op. 45 No. 10 (old URL)": "沃尔法特：练习曲 Op.45 第10首",
+    "Wohlfahrt: Etude Op. 45 No. 11 (old URL)": "沃尔法特：练习曲 Op.45 第11首",
+    "Wohlfahrt: Etude Op. 45 No. 12 (old URL)": "沃尔法特：练习曲 Op.45 第12首",
+    "Wohlfahrt: Etude Op. 45 No. 13 (old URL)": "沃尔法特：练习曲 Op.45 第13首",
+    "Wohlfahrt: Etude Op. 45 No. 14 (old URL)": "沃尔法特：练习曲 Op.45 第14首",
+    "Wohlfahrt: Etude Op. 45 No. 15 (old URL)": "沃尔法特：练习曲 Op.45 第15首",
+    "Wohlfahrt: Etude Op. 45 No. 16 (old URL)": "沃尔法特：练习曲 Op.45 第16首",
+    "Wohlfahrt: Etude Op. 45 No. 17 (old URL)": "沃尔法特：练习曲 Op.45 第17首",
+    "Wohlfahrt: Etude Op. 45 No. 18 (old URL)": "沃尔法特：练习曲 Op.45 第18首",
+    "Wohlfahrt: Etude Op. 45 No. 19 (old URL)": "沃尔法特：练习曲 Op.45 第19首",
+    "Wohlfahrt: Etude Op. 45 No. 1 (old URL)": "沃尔法特：练习曲 Op.45 第1首",
+    "Wohlfahrt: Etude Op. 45 No. 20 (old URL)": "沃尔法特：练习曲 Op.45 第20首",
+    "Wohlfahrt: Etude Op. 45 No. 21 (old URL)": "沃尔法特：练习曲 Op.45 第21首",
+    "Wohlfahrt: Etude Op. 45 No. 22 (old URL)": "沃尔法特：练习曲 Op.45 第22首",
+    "Wohlfahrt: Etude Op. 45 No. 23 (old URL)": "沃尔法特：练习曲 Op.45 第23首",
+    "Wohlfahrt: Etude Op. 45 No. 24 (old URL)": "沃尔法特：练习曲 Op.45 第24首",
+    "Wohlfahrt: Etude Op. 45 No. 25 (old URL)": "沃尔法特：练习曲 Op.45 第25首",
+    "Wohlfahrt: Etude Op. 45 No. 26 (old URL)": "沃尔法特：练习曲 Op.45 第26首",
+    "Wohlfahrt: Etude Op. 45 No. 27 (old URL)": "沃尔法特：练习曲 Op.45 第27首",
+    "Wohlfahrt: Etude Op. 45 No. 2 (old URL)": "沃尔法特：练习曲 Op.45 第2首",
+    "Wohlfahrt: Etude Op. 45 No. 3 (old URL)": "沃尔法特：练习曲 Op.45 第3首",
+    "Wohlfahrt: Etude Op. 45 No. 4 (old URL)": "沃尔法特：练习曲 Op.45 第4首",
+    "Wohlfahrt: Etude Op. 45 No. 5 (old URL)": "沃尔法特：练习曲 Op.45 第5首",
+    "Wohlfahrt: Etude Op. 45 No. 6 (old URL)": "沃尔法特：练习曲 Op.45 第6首",
+    "Wohlfahrt: Etude Op. 45 No. 7 (old URL)": "沃尔法特：练习曲 Op.45 第7首",
+    "Wohlfahrt: Etude Op. 45 No. 8 (old URL)": "沃尔法特：练习曲 Op.45 第8首",
+    "Wohlfahrt: Etude Op. 45 No. 9 (old URL)": "沃尔法特：练习曲 Op.45 第9首",
+    "Violin Études and Methods (old URL)": "小提琴练习曲与教程目录",
     "弦乐小夜曲k525": "弦乐小夜曲k525",
     "Mozart: Eine kleine Nachtmusik, I. Allegro (violin 1) (work page)": "弦乐小夜曲k525",
     "G大调弦乐小夜曲 K. 525": "弦乐小夜曲k525",
-    "谢南多厄河": "谢南多厄河",
-    "扬基歌": "扬基歌",
-    "燕尾": "燕尾",
-    "吟游少年": "吟游少年",
-    "友谊地久天长": "友谊地久天长",
-    "在大海上": "在大海上",
-    "在月光下": "在月光下",
-    "Au clair de la lune (At Pierrot's Door)": "在月光下",
-    "在阿维尼翁桥上": "在阿维尼翁桥上",
-    "祝你生日快乐": "祝你生日快乐",
-    "Happy Birthday to You (Good-Morning to All)": "祝你生日快乐",
-    "装饰大厅": "装饰大厅",
-    "Deck the Hall": "装饰大厅"
+    "Shenandoah (old URL)": "谢南多厄河",
+    "yankee-doodle": "yankee-doodle",
+    "扬基歌": "yankee-doodle",
+    "Yankee Doodle (old URL)": "扬基歌",
+    "The Swallow's Tail (old URL)": "燕尾",
+    "The Minstrel Boy (old URL)": "吟游少年",
+    "Auld Lang Syne (old URL)": "友谊地久天长",
+    "Out on the Ocean (old URL)": "在大海上",
+    "Au clair de la lune (old URL)": "在月光下",
+    "Sur le pont d'Avignon (old URL)": "在阿维尼翁桥上",
+    "Happy Birthday to You (old URL)": "祝你生日快乐",
+    "Deck the Halls (old URL)": "装饰大厅"
   },
-  "page_count": 155,
-  "generated": "2026-12-25T01:50:36Z",
+  "page_count": 295,
+  "generated": "2026-12-25T02:23:05Z",
   "provenance": {
     "sources": [
       "docs/wiki/pages/**/*.md"
     ],
-    "source_generated": "2026-12-25T01:49:56Z"
-  }
+    "source_generated": "2026-12-25T02:23:03Z"
+  },
+  "alias_conflicts": [
+    {
+      "alias": "阿肯色旅人",
+      "kept": "arkansas-traveller",
+      "dropped": "阿肯色旅人"
+    },
+    {
+      "alias": "巴赫",
+      "kept": "bach",
+      "dropped": "巴赫"
+    },
+    {
+      "alias": "巴赫·威廉密《G弦上的咏叹调》",
+      "kept": "bach-air-g-string",
+      "dropped": "巴赫·威廉密《G弦上的咏叹调》"
+    },
+    {
+      "alias": "巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特",
+      "kept": "bach-gavotte-en-rondeau",
+      "dropped": "巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特"
+    },
+    {
+      "alias": "贝多芬",
+      "kept": "beethoven",
+      "dropped": "贝多芬"
+    },
+    {
+      "alias": "贝多芬：F大调第二浪漫曲 Op. 50",
+      "kept": "beethoven-romance-2",
+      "dropped": "贝多芬：F大调第二浪漫曲 Op. 50"
+    },
+    {
+      "alias": "勃拉姆斯：摇篮曲",
+      "kept": "brahms-lullaby",
+      "dropped": "勃拉姆斯：摇篮曲"
+    },
+    {
+      "alias": "勃拉姆斯",
+      "kept": "brahms",
+      "dropped": "勃拉姆斯"
+    },
+    {
+      "alias": "布拉尼朝圣者",
+      "kept": "blarney-pilgrim",
+      "dropped": "布拉尼朝圣者"
+    },
+    {
+      "alias": "东特",
+      "kept": "dont",
+      "dropped": "东特"
+    },
+    {
+      "alias": "杜朗角笛舞",
+      "kept": "durangs-hornpipe",
+      "dropped": "杜朗角笛舞"
+    },
+    {
+      "alias": "杜鹃窝",
+      "kept": "cuckoos-nest",
+      "dropped": "杜鹃窝"
+    },
+    {
+      "alias": "杜鹃角笛舞",
+      "kept": "cuckoo-hornpipe",
+      "dropped": "杜鹃角笛舞"
+    },
+    {
+      "alias": "德沃夏克",
+      "kept": "dvorak",
+      "dropped": "德沃夏克"
+    },
+    {
+      "alias": "费奥里洛：练习曲第14首",
+      "kept": "fiorillo-14",
+      "dropped": "费奥里洛：练习曲第14首"
+    },
+    {
+      "alias": "费奥里洛",
+      "kept": "fiorillo",
+      "dropped": "费奥里洛"
+    },
+    {
+      "alias": "费希尔角笛舞",
+      "kept": "fishers-hornpipe",
+      "dropped": "费希尔角笛舞"
+    },
+    {
+      "alias": "爱丁堡之花",
+      "kept": "flowers-of-edinburgh",
+      "dropped": "爱丁堡之花"
+    },
+    {
+      "alias": "弗兰克",
+      "kept": "franck",
+      "dropped": "弗兰克"
+    },
+    {
+      "alias": "弗兰克：A大调小提琴奏鸣曲 第一乐章",
+      "kept": "franck-sonata-1",
+      "dropped": "弗兰克：A大调小提琴奏鸣曲 第一乐章"
+    },
+    {
+      "alias": "巴赫·古诺《圣母颂》（小提琴）",
+      "kept": "gounod-ave-maria",
+      "dropped": "巴赫·古诺《圣母颂》（小提琴）"
+    },
+    {
+      "alias": "布拉尼的树林",
+      "kept": "groves-of-blarney",
+      "dropped": "布拉尼的树林"
+    },
+    {
+      "alias": "古典小提琴作曲家索引",
+      "kept": "composer-index",
+      "dropped": "古典小提琴作曲家索引"
+    },
+    {
+      "alias": "古诺",
+      "kept": "gounod",
+      "dropped": "古诺"
+    },
+    {
+      "alias": "丰收归来",
+      "kept": "harvest-home",
+      "dropped": "丰收归来"
+    },
+    {
+      "alias": "亨德尔",
+      "kept": "handel",
+      "dropped": "亨德尔"
+    },
+    {
+      "alias": "加里欧文",
+      "kept": "garryowen",
+      "dropped": "加里欧文"
+    },
+    {
+      "alias": "开塞",
+      "kept": "kayser",
+      "dropped": "开塞"
+    },
+    {
+      "alias": "开塞：练习曲 Op.20 第1首",
+      "kept": "kayser-20-01",
+      "dropped": "开塞：练习曲 Op.20 第1首"
+    },
+    {
+      "alias": "开塞：练习曲 Op.20 第2首",
+      "kept": "kayser-20-02",
+      "dropped": "开塞：练习曲 Op.20 第2首"
+    },
+    {
+      "alias": "开塞：练习曲 Op.20 第3首",
+      "kept": "kayser-20-03",
+      "dropped": "开塞：练习曲 Op.20 第3首"
+    },
+    {
+      "alias": "开塞：练习曲 Op.20 第6首",
+      "kept": "kayser-20-06",
+      "dropped": "开塞：练习曲 Op.20 第6首"
+    },
+    {
+      "alias": "开塞：练习曲 Op.20 第7首",
+      "kept": "kayser-20-07",
+      "dropped": "开塞：练习曲 Op.20 第7首"
+    },
+    {
+      "alias": "瞌睡的玛吉",
+      "kept": "drowsy-maggie",
+      "dropped": "瞌睡的玛吉"
+    },
+    {
+      "alias": "科雷利",
+      "kept": "corelli",
+      "dropped": "科雷利"
+    },
+    {
+      "alias": "克莱采尔：练习曲第2首",
+      "kept": "kreutzer-02",
+      "dropped": "克莱采尔：练习曲第2首"
+    },
+    {
+      "alias": "克莱采尔：练习曲第8首",
+      "kept": "kreutzer-08",
+      "dropped": "克莱采尔：练习曲第8首"
+    },
+    {
+      "alias": "克莱采尔",
+      "kept": "kreutzer",
+      "dropped": "克莱采尔"
+    },
+    {
+      "alias": "快去婚礼",
+      "kept": "haste-to-the-wedding",
+      "dropped": "快去婚礼"
+    },
+    {
+      "alias": "蓝山的小伙子",
+      "kept": "boys-of-bluehill",
+      "dropped": "蓝山的小伙子"
+    },
+    {
+      "alias": "利物浦角笛舞",
+      "kept": "liverpool-hornpipe",
+      "dropped": "利物浦角笛舞"
+    },
+    {
+      "alias": "铃儿响叮当",
+      "kept": "jingle-bells",
+      "dropped": "铃儿响叮当"
+    },
+    {
+      "alias": "贝利：很久以前",
+      "kept": "long-long-ago",
+      "dropped": "贝利：很久以前"
+    },
+    {
+      "alias": "伦敦德里角笛舞",
+      "kept": "londonderry-hornpipe",
+      "dropped": "伦敦德里角笛舞"
+    },
+    {
+      "alias": "绿袖子",
+      "kept": "greensleeves",
+      "dropped": "绿袖子"
+    },
+    {
+      "alias": "马扎斯",
+      "kept": "mazas",
+      "dropped": "马扎斯"
+    },
+    {
+      "alias": "马斯涅",
+      "kept": "massenet",
+      "dropped": "马斯涅"
+    },
+    {
+      "alias": "马斯涅《沉思》（选自歌剧《泰伊斯》）",
+      "kept": "massenet-meditation",
+      "dropped": "马斯涅《沉思》（选自歌剧《泰伊斯》）"
+    },
+    {
+      "alias": "门德尔松",
+      "kept": "mendelssohn",
+      "dropped": "门德尔松"
+    },
+    {
+      "alias": "门德尔松：听啊，天使高声唱",
+      "kept": "hark-the-herald",
+      "dropped": "门德尔松：听啊，天使高声唱"
+    },
+    {
+      "alias": "麦克劳德小姐里尔舞",
+      "kept": "miss-mcleods-reel",
+      "dropped": "麦克劳德小姐里尔舞"
+    },
+    {
+      "alias": "曼尼马斯克",
+      "kept": "money-musk",
+      "dropped": "曼尼马斯克"
+    },
+    {
+      "alias": "茉莉花",
+      "kept": "mo-li-hua",
+      "dropped": "茉莉花"
+    },
+    {
+      "alias": "莫扎特",
+      "kept": "mozart",
+      "dropped": "莫扎特"
+    },
+    {
+      "alias": "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）",
+      "kept": "mozart-nachtmusik-1",
+      "dropped": "莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）"
+    },
+    {
+      "alias": "莫赫悬崖",
+      "kept": "cliffs-of-moher",
+      "dropped": "莫赫悬崖"
+    },
+    {
+      "alias": "魔鬼之梦",
+      "kept": "devils-dream",
+      "dropped": "魔鬼之梦"
+    },
+    {
+      "alias": "拿破仑撤退",
+      "kept": "bonapartes-retreat",
+      "dropped": "拿破仑撤退"
+    },
+    {
+      "alias": "福斯特：哦，苏珊娜",
+      "kept": "oh-susanna",
+      "dropped": "福斯特：哦，苏珊娜"
+    },
+    {
+      "alias": "帕格尼尼",
+      "kept": "paganini",
+      "dropped": "帕格尼尼"
+    },
+    {
+      "alias": "帕格尼尼：第24首随想曲",
+      "kept": "paganini-caprice-24",
+      "dropped": "帕格尼尼：第24首随想曲"
+    },
+    {
+      "alias": "帕赫贝尔",
+      "kept": "pachelbel",
+      "dropped": "帕赫贝尔"
+    },
+    {
+      "alias": "帕赫贝尔《D大调卡农》（第一小提琴）",
+      "kept": "pachelbel-canon",
+      "dropped": "帕赫贝尔《D大调卡农》（第一小提琴）"
+    },
+    {
+      "alias": "普世欢腾",
+      "kept": "joy-to-the-world",
+      "dropped": "普世欢腾"
+    },
+    {
+      "alias": "奇异恩典",
+      "kept": "amazing-grace",
+      "dropped": "奇异恩典"
+    },
+    {
+      "alias": "轻轻划",
+      "kept": "lightly-row",
+      "dropped": "轻轻划"
+    },
+    {
+      "alias": "去加州",
+      "kept": "off-to-california",
+      "dropped": "去加州"
+    },
+    {
+      "alias": "马洛的浪子",
+      "kept": "rakes-of-mallow",
+      "dropped": "马洛的浪子"
+    },
+    {
+      "alias": "红发姑娘",
+      "kept": "red-haired-girl",
+      "dropped": "红发姑娘"
+    },
+    {
+      "alias": "罗德",
+      "kept": "rode",
+      "dropped": "罗德"
+    },
+    {
+      "alias": "萨拉萨蒂",
+      "kept": "sarasate",
+      "dropped": "萨拉萨蒂"
+    },
+    {
+      "alias": "圣桑",
+      "kept": "saint-saens",
+      "dropped": "圣桑"
+    },
+    {
+      "alias": "圣桑《天鹅》（小提琴版）",
+      "kept": "saint-saens-swan",
+      "dropped": "圣桑《天鹅》（小提琴版）"
+    },
+    {
+      "alias": "圣诞树（哦，枞树）",
+      "kept": "o-tannenbaum",
+      "dropped": "圣诞树（哦，枞树）"
+    },
+    {
+      "alias": "水手角笛舞",
+      "kept": "sailors-hornpipe",
+      "dropped": "水手角笛舞"
+    },
+    {
+      "alias": "石匠的围裙",
+      "kept": "masons-apron",
+      "dropped": "石匠的围裙"
+    },
+    {
+      "alias": "舍夫契克",
+      "kept": "sevcik",
+      "dropped": "舍夫契克"
+    },
+    {
+      "alias": "舒尔茨：来吧，孩子们",
+      "kept": "o-come-little-children",
+      "dropped": "舒尔茨：来吧，孩子们"
+    },
+    {
+      "alias": "平安夜",
+      "kept": "silent-night",
+      "dropped": "平安夜"
+    },
+    {
+      "alias": "士兵的欢乐",
+      "kept": "soldiers-joy",
+      "dropped": "士兵的欢乐"
+    },
+    {
+      "alias": "圣帕特里克节",
+      "kept": "st-patricks-day",
+      "dropped": "圣帕特里克节"
+    },
+    {
+      "alias": "芒斯特之星",
+      "kept": "star-of-munster",
+      "dropped": "芒斯特之星"
+    },
+    {
+      "alias": "轻摇，可爱的马车",
+      "kept": "swing-low",
+      "dropped": "轻摇，可爱的马车"
+    },
+    {
+      "alias": "塔蒂尼",
+      "kept": "tartini",
+      "dropped": "塔蒂尼"
+    },
+    {
+      "alias": "柴可夫斯基",
+      "kept": "tchaikovsky",
+      "dropped": "柴可夫斯基"
+    },
+    {
+      "alias": "桶后吻姑娘",
+      "kept": "kiss-the-maid",
+      "dropped": "桶后吻姑娘"
+    },
+    {
+      "alias": "托宾的最爱",
+      "kept": "tobins-favorite",
+      "dropped": "托宾的最爱"
+    },
+    {
+      "alias": "王老先生有块地",
+      "kept": "old-macdonald",
+      "dropped": "王老先生有块地"
+    },
+    {
+      "alias": "佩戴绿色",
+      "kept": "wearing-of-the-green",
+      "dropped": "佩戴绿色"
+    },
+    {
+      "alias": "维瓦尔第",
+      "kept": "vivaldi",
+      "dropped": "维瓦尔第"
+    },
+    {
+      "alias": "维瓦尔第：《冬》第二乐章 广板",
+      "kept": "vivaldi-winter-2",
+      "dropped": "维瓦尔第：《冬》第二乐章 广板"
+    },
+    {
+      "alias": "维瓦尔第：《四季·春》第一乐章 快板",
+      "kept": "vivaldi-spring-1",
+      "dropped": "维瓦尔第：《四季·春》第一乐章 快板"
+    },
+    {
+      "alias": "维尼亚夫斯基",
+      "kept": "wieniawski",
+      "dropped": "维尼亚夫斯基"
+    },
+    {
+      "alias": "沃尔法特",
+      "kept": "wohlfahrt",
+      "dropped": "沃尔法特"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第10首",
+      "kept": "wohlfahrt-45-10",
+      "dropped": "沃尔法特：练习曲 Op.45 第10首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第11首",
+      "kept": "wohlfahrt-45-11",
+      "dropped": "沃尔法特：练习曲 Op.45 第11首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第12首",
+      "kept": "wohlfahrt-45-12",
+      "dropped": "沃尔法特：练习曲 Op.45 第12首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第13首",
+      "kept": "wohlfahrt-45-13",
+      "dropped": "沃尔法特：练习曲 Op.45 第13首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第14首",
+      "kept": "wohlfahrt-45-14",
+      "dropped": "沃尔法特：练习曲 Op.45 第14首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第15首",
+      "kept": "wohlfahrt-45-15",
+      "dropped": "沃尔法特：练习曲 Op.45 第15首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第16首",
+      "kept": "wohlfahrt-45-16",
+      "dropped": "沃尔法特：练习曲 Op.45 第16首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第17首",
+      "kept": "wohlfahrt-45-17",
+      "dropped": "沃尔法特：练习曲 Op.45 第17首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第18首",
+      "kept": "wohlfahrt-45-18",
+      "dropped": "沃尔法特：练习曲 Op.45 第18首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第19首",
+      "kept": "wohlfahrt-45-19",
+      "dropped": "沃尔法特：练习曲 Op.45 第19首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第1首",
+      "kept": "wohlfahrt-45-01",
+      "dropped": "沃尔法特：练习曲 Op.45 第1首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第20首",
+      "kept": "wohlfahrt-45-20",
+      "dropped": "沃尔法特：练习曲 Op.45 第20首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第21首",
+      "kept": "wohlfahrt-45-21",
+      "dropped": "沃尔法特：练习曲 Op.45 第21首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第22首",
+      "kept": "wohlfahrt-45-22",
+      "dropped": "沃尔法特：练习曲 Op.45 第22首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第23首",
+      "kept": "wohlfahrt-45-23",
+      "dropped": "沃尔法特：练习曲 Op.45 第23首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第24首",
+      "kept": "wohlfahrt-45-24",
+      "dropped": "沃尔法特：练习曲 Op.45 第24首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第25首",
+      "kept": "wohlfahrt-45-25",
+      "dropped": "沃尔法特：练习曲 Op.45 第25首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第26首",
+      "kept": "wohlfahrt-45-26",
+      "dropped": "沃尔法特：练习曲 Op.45 第26首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第27首",
+      "kept": "wohlfahrt-45-27",
+      "dropped": "沃尔法特：练习曲 Op.45 第27首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第2首",
+      "kept": "wohlfahrt-45-02",
+      "dropped": "沃尔法特：练习曲 Op.45 第2首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第3首",
+      "kept": "wohlfahrt-45-03",
+      "dropped": "沃尔法特：练习曲 Op.45 第3首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第4首",
+      "kept": "wohlfahrt-45-04",
+      "dropped": "沃尔法特：练习曲 Op.45 第4首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第5首",
+      "kept": "wohlfahrt-45-05",
+      "dropped": "沃尔法特：练习曲 Op.45 第5首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第6首",
+      "kept": "wohlfahrt-45-06",
+      "dropped": "沃尔法特：练习曲 Op.45 第6首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第7首",
+      "kept": "wohlfahrt-45-07",
+      "dropped": "沃尔法特：练习曲 Op.45 第7首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第8首",
+      "kept": "wohlfahrt-45-08",
+      "dropped": "沃尔法特：练习曲 Op.45 第8首"
+    },
+    {
+      "alias": "沃尔法特：练习曲 Op.45 第9首",
+      "kept": "wohlfahrt-45-09",
+      "dropped": "沃尔法特：练习曲 Op.45 第9首"
+    },
+    {
+      "alias": "小提琴练习曲与教程目录",
+      "kept": "etudes-and-methods",
+      "dropped": "小提琴练习曲与教程目录"
+    },
+    {
+      "alias": "谢南多厄河",
+      "kept": "shenandoah",
+      "dropped": "谢南多厄河"
+    },
+    {
+      "alias": "扬基歌",
+      "kept": "yankee-doodle",
+      "dropped": "扬基歌"
+    },
+    {
+      "alias": "燕尾",
+      "kept": "swallowtail",
+      "dropped": "燕尾"
+    },
+    {
+      "alias": "吟游少年",
+      "kept": "minstrel-boy",
+      "dropped": "吟游少年"
+    },
+    {
+      "alias": "友谊地久天长",
+      "kept": "auld-lang-syne",
+      "dropped": "友谊地久天长"
+    },
+    {
+      "alias": "在大海上",
+      "kept": "out-on-the-ocean",
+      "dropped": "在大海上"
+    },
+    {
+      "alias": "在月光下",
+      "kept": "au-clair-de-la-lune",
+      "dropped": "在月光下"
+    },
+    {
+      "alias": "在阿维尼翁桥上",
+      "kept": "sur-le-pont-davignon",
+      "dropped": "在阿维尼翁桥上"
+    },
+    {
+      "alias": "祝你生日快乐",
+      "kept": "happy-birthday",
+      "dropped": "祝你生日快乐"
+    },
+    {
+      "alias": "装饰大厅",
+      "kept": "deck-the-halls",
+      "dropped": "装饰大厅"
+    }
+  ]
 }

@@ -4,7 +4,7 @@ type: redirect
 label: 'Pachelbel: Canon in D (violin 1) (work page)'
 aliases:
 - 'D大调卡农（帕赫贝尔）'
-redirect: '帕赫贝尔《D大调卡农》（第一小提琴）'
+redirect: pachelbel-canon
 ---
 
-#REDIRECT [[帕赫贝尔《D大调卡农》（第一小提琴）]]
+#REDIRECT [[pachelbel-canon]]

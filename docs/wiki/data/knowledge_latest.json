@@ -5,8 +5,8 @@
   "page_score_k": 50.0,
   "covered_pn": 0,
   "corpus_pn": 412,
-  "page_count": 155,
-  "total_bytes": 568926,
+  "page_count": 295,
+  "total_bytes": 577941,
   "link_hit_rate": 1.0,
   "top10_pages": [
     {
@@ -14,48 +14,48 @@
       "k": 10.5
     },
     {
-      "pid": "古典小提琴作曲家索引",
+      "pid": "composer-index",
       "k": 2.7
     },
     {
-      "pid": "沃尔法特",
+      "pid": "wohlfahrt-op45",
       "k": 2.7
     },
     {
-      "pid": "沃尔法特op45练习曲集",
+      "pid": "wohlfahrt",
       "k": 2.7
     },
     {
-      "pid": "小提琴练习曲与教程目录",
+      "pid": "etudes-and-methods",
       "k": 0.8
     },
     {
-      "pid": "开塞",
+      "pid": "kayser-op20",
       "k": 0.5
     },
     {
-      "pid": "开塞op20练习曲集",
+      "pid": "kayser",
       "k": 0.5
     },
     {
-      "pid": "巴赫",
+      "pid": "bach",
       "k": 0.3
     },
     {
-      "pid": "克莱采尔",
+      "pid": "kreutzer-42-etudes",
       "k": 0.2
     },
     {
-      "pid": "克莱采尔42首练习曲",
+      "pid": "kreutzer",
       "k": 0.2
     }
   ],
-  "generated": "2026-12-25T01:50:49Z",
+  "generated": "2026-12-25T02:23:07Z",
   "provenance": {
     "sources": [
       "pages.json",
       "docs/wiki/pages/**/*.md"
     ],
-    "source_generated": "2026-12-25T01:50:36Z"
+    "source_generated": "2026-12-25T02:23:05Z"
   }
 }
