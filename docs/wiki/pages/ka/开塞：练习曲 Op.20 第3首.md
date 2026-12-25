@@ -1,47 +1,43 @@
 ---
-id: 开塞：练习曲 Op.20 第3首
+id: '开塞：练习曲 Op.20 第3首'
 type: chapter
-label: 开塞：练习曲 Op.20 第3首
+label: 'Kayser: Etude Op. 20 No. 3'
+zh_name: '开塞：练习曲 Op.20 第3首'
 aliases:
-- Etude Op. 20 No. 3 (Allegretto)
+- '开塞：练习曲 Op.20 第3首'
+- 'Etude Op. 20 No. 3 (Allegretto)'
 tags:
 - chapter
 - work
 - abc
-description: 开塞：练习曲 Op.20 第3首（Etude Op. 20 No. 3 (Allegretto)）— H. E. Kayser；ABC 谱与版本信息
+description: 'Kayser: Etude Op. 20 No. 3 — H. E. Kayser; score on the page, ABC download and edition notes'
 chapter: 3
 vol_seq: 2
 vol_id: '2'
-vol_title: 练习曲与教程
+vol_title: 'Études and Methods'
 order: 16
 work_id: kayser-20-03
-en_name: Etude Op. 20 No. 3 (Allegretto)
-composer: H. E. Kayser
+en_name: 'Etude Op. 20 No. 3 (Allegretto)'
+composer: 'H. E. Kayser'
 opus: ''
-key: F
-meter: 2/4
+key: 'F'
+meter: '2/4'
 rhythm: ''
-source: G. Schirmer, New York, 1915 (ed. L. Svecenski), Book I, p. 3; archive.org
-  imslp-violin-studies-op20-kayser-heinrich-ernst (IMSLP PMLP73098)
+source: 'G. Schirmer, New York, 1915 (ed. L. Svecenski), Book I, p. 3; archive.org imslp-violin-studies-op20-kayser-heinrich-ernst (IMSLP PMLP73098)'
 transcriber: ''
-license: 公有领域（Public Domain）
+license: 'Public domain'
 format: ABC
 abc: data/abc/kayser-20-03.abc
+abc_download: 'https://baojie.github.io/violin/wiki/data/abc/kayser-20-03.abc'
 pn_prefix: "2-003"
 ---
+# Kayser: Etude Op. 20 No. 3
 
+[2-003-001] Etude Op. 20 No. 3 (Allegretto). Composer: H. E. Kayser; Key: F; Time signature: 2/4.
 
-# 开塞：练习曲 Op.20 第3首
+## Score
 
-[2-003-001] 英文名：Etude Op. 20 No. 3 (Allegretto)；作曲家：H. E. Kayser；调性：F；拍号：2/4。
-
-## 版本与来源
-
-- [2-003-002] 来源版本：G. Schirmer, New York, 1915 (ed. L. Svecenski), Book I, p. 3; archive.org imslp-violin-studies-op20-kayser-heinrich-ernst (IMSLP PMLP73098)
-- 许可证：公有领域（Public Domain）
-- 原始 ABC 文件：`corpus/raw/kayser-20-03.abc`
-
-## 乐谱（ABC）
+The staff notation below is drawn from the ABC source on this page; open the source to read or copy it.
 
 ```abc pn=2-003-C001
 % en: Kayser: Etude Op. 20 No. 3
@@ -68,6 +64,13 @@ F2Ac f2cf | a2ge f2Ad | f2_ec d2bg | f2=ed c2BG | F2Ac G2FG | A2GE F2A,D |
 F2_EC D2B,G, | C2AF =E2DE | F2GB A2eg | f2gb a2eg | f2[A,F]2 [A,F]2[A,F]2 | [A,F]2EG F2EG | F6 z2 |]
 ```
 
-## 版权说明
+Download: [kayser-20-03.abc](https://baojie.github.io/violin/wiki/data/abc/kayser-20-03.abc) (ABC text, ready to import into a practice app).
 
-[2-003-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+## Edition and source
+
+- [2-003-002] Source edition: G. Schirmer, New York, 1915 (ed. L. Svecenski), Book I, p. 3; archive.org imslp-violin-studies-op20-kayser-heinrich-ernst (IMSLP PMLP73098)
+- License: Public domain
+
+## Copyright
+
+[2-003-003] The composer and any arranger died more than 70 years ago and the source edition was published before 1931, so the music is in the public domain; the transcription was made from a public-domain edition. Where the source carries a Creative Commons license, the encoding is shared under that license with attribution.

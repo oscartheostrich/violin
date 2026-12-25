@@ -1,13 +1,13 @@
 {
   "metric_version": 2,
-  "K": 16.3,
+  "K": 15.5,
   "k_basis": "page_score",
   "page_score_k": 50.0,
   "covered_pn": 0,
   "corpus_pn": 431,
   "page_count": 155,
-  "total_bytes": 298356,
-  "link_hit_rate": 0.9649,
+  "total_bytes": 322424,
+  "link_hit_rate": 0.9942,
   "top10_pages": [
     {
       "pid": "_TOC_",
@@ -22,20 +22,16 @@
       "k": 0.8
     },
     {
+      "pid": "巴赫",
+      "k": 0.3
+    },
+    {
       "pid": "克莱采尔",
       "k": 0.2
     },
     {
       "pid": "维瓦尔第",
       "k": 0.2
-    },
-    {
-      "pid": "a大调小提琴奏鸣曲弗兰克",
-      "k": 0.1
-    },
-    {
-      "pid": "巴赫",
-      "k": 0.1
     },
     {
       "pid": "贝多芬",
@@ -46,16 +42,20 @@
       "k": 0.1
     },
     {
-      "pid": "沉思泰伊斯",
+      "pid": "费奥里洛",
+      "k": 0.1
+    },
+    {
+      "pid": "弗兰克",
       "k": 0.1
     }
   ],
-  "generated": "2026-12-25T01:15:17Z",
+  "generated": "2026-12-25T01:22:30Z",
   "provenance": {
     "sources": [
       "pages.json",
       "docs/wiki/pages/**/*.md"
     ],
-    "source_generated": "2026-12-25T01:15:16Z"
+    "source_generated": "2026-12-25T01:22:29Z"
   }
 }

@@ -1,48 +1,52 @@
 ---
-id: 莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）
+id: '莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）'
 type: chapter
-label: 莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）
+label: 'Mozart: Eine kleine Nachtmusik, I. Allegro (violin 1)'
+zh_name: '莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）'
 aliases:
-- Eine kleine Nachtmusik K. 525, I. Allegro (Violin I)
+- '莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）'
+- 'Eine kleine Nachtmusik K. 525, I. Allegro (Violin I)'
 tags:
 - chapter
 - work
 - abc
-description: 莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）（Eine kleine Nachtmusik K. 525, I. Allegro (Violin
-  I)）— W. A. Mozart；ABC 谱与版本信息
+description: 'Mozart: Eine kleine Nachtmusik, I. Allegro (violin 1) — W. A. Mozart; score on the page, ABC download and edition notes'
 chapter: 8
 vol_seq: 1
 vol_id: '1'
-vol_title: 古典名曲
+vol_title: 'Classical Favourites'
 order: 8
 work_id: mozart-nachtmusik-1
-en_name: Eine kleine Nachtmusik K. 525, I. Allegro (Violin I)
-composer: W. A. Mozart
+en_name: 'Eine kleine Nachtmusik K. 525, I. Allegro (Violin I)'
+composer: 'W. A. Mozart'
 opus: ''
-key: G
-meter: C
+key: 'G'
+meter: 'C'
 rhythm: ''
-source: 'Mutopia (public domain, from IMSLP); checked against Breitkopf-based full
-  score (IMSLP #01776)'
+source: 'Mutopia (public domain, from IMSLP); checked against Breitkopf-based full score (IMSLP #01776)'
 transcriber: ''
-license: 公有领域（Public Domain）
+instrument: Violin
+genre: 'Serenade for strings'
+movements: 'Four movements'
+difficulty: 'Intermediate'
+imslp: 'https://imslp.org/wiki/Eine_kleine_Nachtmusik,_K.525_(Mozart,_Wolfgang_Amadeus)'
+license: 'Public domain'
 format: ABC
 abc: data/abc/mozart-nachtmusik-1.abc
+abc_download: 'https://baojie.github.io/violin/wiki/data/abc/mozart-nachtmusik-1.abc'
 pn_prefix: "1-008"
 ---
+# Mozart: Eine kleine Nachtmusik, I. Allegro (violin 1)
 
+[1-008-001] Eine kleine Nachtmusik K. 525, I. Allegro (Violin I). Composer: W. A. Mozart; Key: G; Time signature: C.
 
-# 莫扎特《G大调弦乐小夜曲》第一乐章（第一小提琴）
+## About the work
 
-[1-008-001] 英文名：Eine kleine Nachtmusik K. 525, I. Allegro (Violin I)；作曲家：W. A. Mozart；调性：G；拍号：C。
+Mozart finished Eine kleine Nachtmusik, K. 525, in 1787. This page gives the first violin part of the first movement, from a public-domain Mutopia transcription checked against the full score (IMSLP #01776). Mozart died in 1791; the work is in the public domain.
 
-## 版本与来源
+## Score
 
-- [1-008-002] 来源版本：Mutopia (public domain, from IMSLP); checked against Breitkopf-based full score (IMSLP #01776)
-- 许可证：公有领域（Public Domain）
-- 原始 ABC 文件：`corpus/raw/mozart-nachtmusik-1.abc`
-
-## 乐谱（ABC）
+The staff notation below is drawn from the ABC source on this page; open the source to read or copy it.
 
 ```abc pn=1-008-C001
 % en: Mozart: Eine kleine Nachtmusik, I. Allegro (violin 1)
@@ -92,6 +96,17 @@ g2 d2 g2 b2 d'4 [DAf]4 | [DBg]4 z2 d2 B2 G2 B2 d2 | g2 d2 g2 b2 d'4 [DAf]4 | [DB
 [DBg]4 [G,G]3 [G,G] [G,G]4 z4 |]
 ```
 
-## 版权说明
+Download: [mozart-nachtmusik-1.abc](https://baojie.github.io/violin/wiki/data/abc/mozart-nachtmusik-1.abc) (ABC text, ready to import into a practice app).
 
-[1-008-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+## Edition and source
+
+- [1-008-002] Source edition: Mutopia (public domain, from IMSLP); checked against Breitkopf-based full score (IMSLP #01776)
+- License: Public domain
+
+## Original editions
+
+- IMSLP: https://imslp.org/wiki/Eine_kleine_Nachtmusik,_K.525_(Mozart,_Wolfgang_Amadeus)
+
+## Copyright
+
+[1-008-003] The composer and any arranger died more than 70 years ago and the source edition was published before 1931, so the music is in the public domain; the transcription was made from a public-domain edition. Where the source carries a Creative Commons license, the encoding is shared under that license with attribution.

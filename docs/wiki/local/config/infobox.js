@@ -36,7 +36,7 @@ export const FIELD_LABELS = {
   vol_title: 'Volume',
   abc_download: 'Download ABC',
 };
-export const INFOBOX_SKIP = new Set(['id', 'type', 'quality', 'tags', 'coords', 'aliases', 'chapter', 'vol_seq', 'vol_id', 'order']);
+export const INFOBOX_SKIP = new Set(['id', 'type', 'quality', 'tags', 'coords', 'aliases', 'chapter', 'vol_seq', 'vol_id', 'order', 'pn_prefix', 'abc']);
 export const FIELD_GROUPS = [
   { label: 'Overview', fields: ['label', 'zh_name', 'description', 'en_name', 'composer', 'opus', 'catalog', 'year', 'genre'] },
   { label: 'Composer', fields: ['composer_en', 'born', 'died', 'nationality', 'era'] },

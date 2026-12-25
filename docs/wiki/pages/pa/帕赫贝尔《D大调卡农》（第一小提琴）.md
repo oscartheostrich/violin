@@ -1,48 +1,53 @@
 ---
-id: 帕赫贝尔《D大调卡农》（第一小提琴）
+id: '帕赫贝尔《D大调卡农》（第一小提琴）'
 type: chapter
-label: 帕赫贝尔《D大调卡农》（第一小提琴）
+label: 'Pachelbel: Canon in D (violin 1)'
+zh_name: '帕赫贝尔《D大调卡农》（第一小提琴）'
 aliases:
-- Canon in D (Canon per 3 violini e basso), Violin I
+- '帕赫贝尔《D大调卡农》（第一小提琴）'
+- 'Canon in D (Canon per 3 violini e basso), Violin I'
 tags:
 - chapter
 - work
 - abc
-description: 帕赫贝尔《D大调卡农》（第一小提琴）（Canon in D (Canon per 3 violini e basso), Violin I）—
-  J. Pachelbel；ABC 谱与版本信息
+description: 'Pachelbel: Canon in D (violin 1) — J. Pachelbel; score on the page, ABC download and edition notes'
 chapter: 9
 vol_seq: 1
 vol_id: '1'
-vol_title: 古典名曲
+vol_title: 'Classical Favourites'
 order: 9
 work_id: pachelbel-canon
-en_name: Canon in D (Canon per 3 violini e basso), Violin I
-composer: J. Pachelbel
+en_name: 'Canon in D (Canon per 3 violini e basso), Violin I'
+composer: 'J. Pachelbel'
 opus: ''
-key: D
-meter: 4/4
+key: 'D'
+meter: '4/4'
 rhythm: ''
-source: 'Mutopia #2047 (from IMSLP, CC BY 4.0); checked against the 18th-c. Berlin
-  manuscript (IMSLP #346264) and M. Seiffert, Organum III/24 (IMSLP #44549)'
+source: 'Mutopia #2047 (from IMSLP, CC BY 4.0); checked against the 18th-c. Berlin manuscript (IMSLP #346264) and M. Seiffert, Organum III/24 (IMSLP #44549)'
 transcriber: ''
-license: CC BY 4.0（Mutopia 编码，署名；乐谱本身公有领域）
+instrument: Violin
+genre: 'Chamber canon'
+movements: 'Single movement'
+difficulty: 'Elementary to intermediate'
+imslp: 'https://imslp.org/wiki/Canon_and_Gigue_in_D_major,_P.37_(Pachelbel,_Johann)'
+mutopia: 'https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2047'
+license: 'CC BY 4.0 (Mutopia encoding, attribution; the music itself is public domain)'
 format: ABC
 abc: data/abc/pachelbel-canon.abc
+abc_download: 'https://baojie.github.io/violin/wiki/data/abc/pachelbel-canon.abc'
 pn_prefix: "1-009"
 ---
+# Pachelbel: Canon in D (violin 1)
 
+[1-009-001] Canon in D (Canon per 3 violini e basso), Violin I. Composer: J. Pachelbel; Key: D; Time signature: 4/4.
 
-# 帕赫贝尔《D大调卡农》（第一小提琴）
+## About the work
 
-[1-009-001] 英文名：Canon in D (Canon per 3 violini e basso), Violin I；作曲家：J. Pachelbel；调性：D；拍号：4/4。
+Pachelbel's Canon in D is written for three violins and basso continuo; this page gives the first violin part. The source is Mutopia #2047 (CC BY 4.0), checked against the Berlin manuscript and the Seiffert edition. Pachelbel died in 1706; the music is in the public domain.
 
-## 版本与来源
+## Score
 
-- [1-009-002] 来源版本：Mutopia #2047 (from IMSLP, CC BY 4.0); checked against the 18th-c. Berlin manuscript (IMSLP #346264) and M. Seiffert, Organum III/24 (IMSLP #44549)
-- 许可证：CC BY 4.0（Mutopia 编码，署名；乐谱本身公有领域）
-- 原始 ABC 文件：`corpus/raw/pachelbel-canon.abc`
-
-## 乐谱（ABC）
+The staff notation below is drawn from the ABC source on this page; open the source to read or copy it.
 
 ```abc pn=1-009-C001
 % en: Pachelbel: Canon in D (violin 1)
@@ -71,6 +76,18 @@ b4 d'2 a2 b4 a4 | a4 A3 G F4 f3 e | d6 d2 d4 c4 | d2 D2 C2 c2 B2 B,2 A,2 A2 |
 G2 g2 f2 F2 E2 B2 E2 e2 | f2 F2 E2 e2 d2 D2 C2 c2 | B2 b2 a2 A2 G3 e A2 A2 | A4 z4 z8 |]
 ```
 
-## 版权说明
+Download: [pachelbel-canon.abc](https://baojie.github.io/violin/wiki/data/abc/pachelbel-canon.abc) (ABC text, ready to import into a practice app).
 
-[1-009-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+## Edition and source
+
+- [1-009-002] Source edition: Mutopia #2047 (from IMSLP, CC BY 4.0); checked against the 18th-c. Berlin manuscript (IMSLP #346264) and M. Seiffert, Organum III/24 (IMSLP #44549)
+- License: CC BY 4.0 (Mutopia encoding, attribution; the music itself is public domain)
+
+## Original editions
+
+- IMSLP: https://imslp.org/wiki/Canon_and_Gigue_in_D_major,_P.37_(Pachelbel,_Johann)
+- Mutopia: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2047
+
+## Copyright
+
+[1-009-003] The composer and any arranger died more than 70 years ago and the source edition was published before 1931, so the music is in the public domain; the transcription was made from a public-domain edition. Where the source carries a Creative Commons license, the encoding is shared under that license with attribution.

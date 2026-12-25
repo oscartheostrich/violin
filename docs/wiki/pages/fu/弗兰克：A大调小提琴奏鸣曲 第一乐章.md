@@ -1,47 +1,52 @@
 ---
-id: 弗兰克：A大调小提琴奏鸣曲 第一乐章
+id: '弗兰克：A大调小提琴奏鸣曲 第一乐章'
 type: chapter
-label: 弗兰克：A大调小提琴奏鸣曲 第一乐章
+label: 'Franck: Violin Sonata in A major, I'
+zh_name: '弗兰克：A大调小提琴奏鸣曲 第一乐章'
 aliases:
-- Violin Sonata in A major, I. Allegretto ben moderato
+- '弗兰克：A大调小提琴奏鸣曲 第一乐章'
+- 'Violin Sonata in A major, I. Allegretto ben moderato'
 tags:
 - chapter
 - work
 - abc
-description: 弗兰克：A大调小提琴奏鸣曲 第一乐章（Violin Sonata in A major, I. Allegretto ben moderato）—
-  C. Franck；ABC 谱与版本信息
+description: 'Franck: Violin Sonata in A major, I — C. Franck; score on the page, ABC download and edition notes'
 chapter: 5
 vol_seq: 1
 vol_id: '1'
-vol_title: 古典名曲
+vol_title: 'Classical Favourites'
 order: 5
 work_id: franck-sonata-1
-en_name: Violin Sonata in A major, I. Allegretto ben moderato
-composer: C. Franck
+en_name: 'Violin Sonata in A major, I. Allegretto ben moderato'
+composer: 'C. Franck'
 opus: ''
-key: A
-meter: 9/8
+key: 'A'
+meter: '9/8'
 rhythm: ''
 source: ''
 transcriber: ''
-license: 公有领域（Public Domain）
+instrument: Violin
+genre: 'Violin sonata'
+movements: 'Four movements'
+difficulty: 'Advanced'
+imslp: 'https://imslp.org/wiki/Violin_Sonata_(Franck,_C%C3%A9sar)'
+license: 'Public domain'
 format: ABC
 abc: data/abc/franck-sonata-1.abc
+abc_download: 'https://baojie.github.io/violin/wiki/data/abc/franck-sonata-1.abc'
 pn_prefix: "1-005"
 ---
+# Franck: Violin Sonata in A major, I
 
+[1-005-001] Violin Sonata in A major, I. Allegretto ben moderato. Composer: C. Franck; Key: A; Time signature: 9/8.
 
-# 弗兰克：A大调小提琴奏鸣曲 第一乐章
+## About the work
 
-[1-005-001] 英文名：Violin Sonata in A major, I. Allegretto ben moderato；作曲家：C. Franck；调性：A；拍号：9/8。
+Franck wrote his Violin Sonata in A major in 1886; it is one of the landmarks of French Romantic chamber music. This page gives the first movement. Franck died in 1890; the work is in the public domain.
 
-## 版本与来源
+## Score
 
-- [1-005-002] 来源版本：见来源笔记（corpus/raw/notes/）
-- 许可证：公有领域（Public Domain）
-- 原始 ABC 文件：`corpus/raw/franck-sonata-1.abc`
-
-## 乐谱（ABC）
+The staff notation below is drawn from the ABC source on this page; open the source to read or copy it.
 
 ```abc pn=1-005-C001
 % en: Franck: Violin Sonata in A major, I
@@ -97,6 +102,17 @@ Z | Z | z2 (A c2 A- A2 =F) | E3 C3- (C2 C) | (D2 F- F2) (D- D C B,) |
 Z | Z | z2 z z2 =f (a2 f) | (=f2 d') (c'3- c'2 b) | (b3 a3) z2 z |]
 ```
 
-## 版权说明
+Download: [franck-sonata-1.abc](https://baojie.github.io/violin/wiki/data/abc/franck-sonata-1.abc) (ABC text, ready to import into a practice app).
 
-[1-005-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+## Edition and source
+
+- [1-005-002] Source edition: unknown
+- License: Public domain
+
+## Original editions
+
+- IMSLP: https://imslp.org/wiki/Violin_Sonata_(Franck,_C%C3%A9sar)
+
+## Copyright
+
+[1-005-003] The composer and any arranger died more than 70 years ago and the source edition was published before 1931, so the music is in the public domain; the transcription was made from a public-domain edition. Where the source carries a Creative Commons license, the encoding is shared under that license with attribution.

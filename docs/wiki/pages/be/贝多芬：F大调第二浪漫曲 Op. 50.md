@@ -1,48 +1,52 @@
 ---
-id: 贝多芬：F大调第二浪漫曲 Op. 50
+id: '贝多芬：F大调第二浪漫曲 Op. 50'
 type: chapter
-label: 贝多芬：F大调第二浪漫曲 Op. 50
+label: 'Beethoven: Romance No. 2 in F, Op. 50'
+zh_name: '贝多芬：F大调第二浪漫曲 Op. 50'
 aliases:
-- Romance No. 2 in F major, Op. 50 (solo violin)
+- '贝多芬：F大调第二浪漫曲 Op. 50'
+- 'Romance No. 2 in F major, Op. 50 (solo violin)'
 tags:
 - chapter
 - work
 - abc
-description: 贝多芬：F大调第二浪漫曲 Op. 50（Romance No. 2 in F major, Op. 50 (solo violin)）—
-  L. van Beethoven；ABC 谱与版本信息
+description: 'Beethoven: Romance No. 2 in F, Op. 50 — L. van Beethoven; score on the page, ABC download and edition notes'
 chapter: 3
 vol_seq: 1
 vol_id: '1'
-vol_title: 古典名曲
+vol_title: 'Classical Favourites'
 order: 3
 work_id: beethoven-romance-2
-en_name: Romance No. 2 in F major, Op. 50 (solo violin)
-composer: L. van Beethoven
+en_name: 'Romance No. 2 in F major, Op. 50 (solo violin)'
+composer: 'L. van Beethoven'
 opus: ''
-key: F
-meter: C|
+key: 'F'
+meter: 'C|'
 rhythm: ''
-source: 'Beethovens Werke, Breitkopf & Härtel (1862-65), IMSLP #00839; via Mutopia
-  (S. Samelis, public domain); checked against a solo part (IMSLP #19977)'
+source: 'Beethovens Werke, Breitkopf & Härtel (1862-65), IMSLP #00839; via Mutopia (S. Samelis, public domain); checked against a solo part (IMSLP #19977)'
 transcriber: ''
-license: 公有领域（Public Domain）
+instrument: Violin
+genre: 'Romance for violin and orchestra'
+movements: 'Single movement'
+difficulty: 'Intermediate'
+imslp: 'https://imslp.org/wiki/Romance_No.2,_Op.50_(Beethoven,_Ludwig_van)'
+license: 'Public domain'
 format: ABC
 abc: data/abc/beethoven-romance-2.abc
+abc_download: 'https://baojie.github.io/violin/wiki/data/abc/beethoven-romance-2.abc'
 pn_prefix: "1-003"
 ---
+# Beethoven: Romance No. 2 in F, Op. 50
 
+[1-003-001] Romance No. 2 in F major, Op. 50 (solo violin). Composer: L. van Beethoven; Key: F; Time signature: C|.
 
-# 贝多芬：F大调第二浪漫曲 Op. 50
+## About the work
 
-[1-003-001] 英文名：Romance No. 2 in F major, Op. 50 (solo violin)；作曲家：L. van Beethoven；调性：F；拍号：C|。
+Op. 50 is the second of Beethoven's two romances for solo violin and orchestra. The source is the Breitkopf & Härtel complete edition (1862–65, IMSLP #00839), proofread via Mutopia. Beethoven died in 1827; the work is in the public domain.
 
-## 版本与来源
+## Score
 
-- [1-003-002] 来源版本：Beethovens Werke, Breitkopf & Härtel (1862-65), IMSLP #00839; via Mutopia (S. Samelis, public domain); checked against a solo part (IMSLP #19977)
-- 许可证：公有领域（Public Domain）
-- 原始 ABC 文件：`corpus/raw/beethoven-romance-2.abc`
-
-## 乐谱（ABC）
+The staff notation below is drawn from the ABC source on this page; open the source to read or copy it.
 
 ```abc pn=1-003-C001
 % en: Beethoven: Romance No. 2 in F, Op. 50
@@ -83,6 +87,17 @@ d'6 {d'}c' b {c'}b a {b}a g {a}g f {g}f e | f4 z4 z8 | d'4- d' (^c'/ d'/ e'/ d'/
 a' c' d' e' f' g' a' b' (c''6 a'2) | f'4 z4 z8 | z16 ||
 ```
 
-## 版权说明
+Download: [beethoven-romance-2.abc](https://baojie.github.io/violin/wiki/data/abc/beethoven-romance-2.abc) (ABC text, ready to import into a practice app).
 
-[1-003-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+## Edition and source
+
+- [1-003-002] Source edition: Beethovens Werke, Breitkopf & Härtel (1862-65), IMSLP #00839; via Mutopia (S. Samelis, public domain); checked against a solo part (IMSLP #19977)
+- License: Public domain
+
+## Original editions
+
+- IMSLP: https://imslp.org/wiki/Romance_No.2,_Op.50_(Beethoven,_Ludwig_van)
+
+## Copyright
+
+[1-003-003] The composer and any arranger died more than 70 years ago and the source edition was published before 1931, so the music is in the public domain; the transcription was made from a public-domain edition. Where the source carries a Creative Commons license, the encoding is shared under that license with attribution.

@@ -1,49 +1,55 @@
 ---
-id: 巴赫·威廉密《G弦上的咏叹调》
+id: '巴赫·威廉密《G弦上的咏叹调》'
 type: chapter
-label: 巴赫/威廉密《G弦上的咏叹调》
+label: 'Bach–Wilhelmj: Air on the G String'
+zh_name: '巴赫/威廉密《G弦上的咏叹调》'
 aliases:
-- Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)
+- '巴赫/威廉密《G弦上的咏叹调》'
+- '巴赫·威廉密《G弦上的咏叹调》'
+- 'Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)'
 tags:
 - chapter
 - work
 - abc
-description: 巴赫/威廉密《G弦上的咏叹调》（Air on the G String (Air from Orchestral Suite No. 3,
-  BWV 1068, arr. Wilhelmj)）— J. S. Bach, arr. A. Wilhelmj；ABC 谱与版本信息
+description: 'Bach–Wilhelmj: Air on the G String — J. S. Bach, arr. A. Wilhelmj; score on the page, ABC download and edition notes'
 chapter: 1
 vol_seq: 1
 vol_id: '1'
-vol_title: 古典名曲
+vol_title: 'Classical Favourites'
 order: 1
 work_id: bach-air-g-string
-en_name: Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)
-composer: J. S. Bach, arr. A. Wilhelmj
+en_name: 'Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)'
+composer: 'J. S. Bach, arr. A. Wilhelmj'
 opus: ''
-key: C
-meter: 4/4
+key: 'C'
+meter: '4/4'
 rhythm: ''
-source: 'Bach-Gesellschaft violin I line via Mutopia (J. Covey, CC BY-SA 3.0), transposed
-  down a ninth to C as in Wilhelmj (Raabe & Plothow, IMSLP #67269), compared with
-  that score'
+source: 'Bach-Gesellschaft violin I line via Mutopia (J. Covey, CC BY-SA 3.0), transposed down a ninth to C as in Wilhelmj (Raabe & Plothow, IMSLP #67269), compared with that score'
 transcriber: ''
-license: CC BY-SA 3.0/4.0（Mutopia 编码，署名—相同方式共享；乐谱本身公有领域）
+instrument: Violin
+genre: 'Arrangement for violin and piano'
+movements: 'Single movement'
+collection: 'Orchestral Suite No. 3, BWV 1068 (arrangement)'
+difficulty: 'Elementary to intermediate'
+imslp: 'https://imslp.org/wiki/Air_on_the_G_String_(Bach,_Johann_Sebastian)'
+mutopia: 'https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2060'
+license: 'CC BY-SA 3.0/4.0 (Mutopia encoding, attribution and share-alike; the music itself is public domain)'
 format: ABC
 abc: data/abc/bach-air-g-string.abc
+abc_download: 'https://baojie.github.io/violin/wiki/data/abc/bach-air-g-string.abc'
 pn_prefix: "1-001"
 ---
+# Bach–Wilhelmj: Air on the G String
 
+[1-001-001] Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj). Composer: J. S. Bach, arr. A. Wilhelmj; Key: C; Time signature: 4/4.
 
-# 巴赫/威廉密《G弦上的咏叹调》
+## About the work
 
-[1-001-001] 英文名：Air on the G String (Air from Orchestral Suite No. 3, BWV 1068, arr. Wilhelmj)；作曲家：J. S. Bach, arr. A. Wilhelmj；调性：C；拍号：4/4。
+The original is the Air from Bach's Orchestral Suite No. 3, BWV 1068. August Wilhelmj (d. 1908) transposed it to C major so that the melody can be played entirely on the G string, and it became one of the best-known violin pieces. The score here is a Mutopia encoding (CC BY-SA 3.0) checked against the Raabe & Plothow edition of Wilhelmj's arrangement (IMSLP #67269); the music itself is in the public domain.
 
-## 版本与来源
+## Score
 
-- [1-001-002] 来源版本：Bach-Gesellschaft violin I line via Mutopia (J. Covey, CC BY-SA 3.0), transposed down a ninth to C as in Wilhelmj (Raabe & Plothow, IMSLP #67269), compared with that score
-- 许可证：CC BY-SA 3.0/4.0（Mutopia 编码，署名—相同方式共享；乐谱本身公有领域）
-- 原始 ABC 文件：`corpus/raw/bach-air-g-string.abc`
-
-## 乐谱（ABC）
+The staff notation below is drawn from the ABC source on this page; open the source to read or copy it.
 
 ```abc pn=1-001-C001
 % en: Bach/Wilhelmj: Air on the G String
@@ -65,6 +71,18 @@ G,4- G, B, D F F D E2- E2- E F/ G/ | C4- C E G _B A6 C2 | B, D F4 A,2 G,2 D E/ F
 C/ B,/ A,2 B, (C2 !trill!B,) C !fermata!C8 :|
 ```
 
-## 版权说明
+Download: [bach-air-g-string.abc](https://baojie.github.io/violin/wiki/data/abc/bach-air-g-string.abc) (ABC text, ready to import into a practice app).
 
-[1-001-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+## Edition and source
+
+- [1-001-002] Source edition: Bach-Gesellschaft violin I line via Mutopia (J. Covey, CC BY-SA 3.0), transposed down a ninth to C as in Wilhelmj (Raabe & Plothow, IMSLP #67269), compared with that score
+- License: CC BY-SA 3.0/4.0 (Mutopia encoding, attribution and share-alike; the music itself is public domain)
+
+## Original editions
+
+- IMSLP: https://imslp.org/wiki/Air_on_the_G_String_(Bach,_Johann_Sebastian)
+- Mutopia: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2060
+
+## Copyright
+
+[1-001-003] The composer and any arranger died more than 70 years ago and the source edition was published before 1931, so the music is in the public domain; the transcription was made from a public-domain edition. Where the source carries a Creative Commons license, the encoding is shared under that license with attribution.

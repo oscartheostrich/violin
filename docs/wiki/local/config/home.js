@@ -34,7 +34,7 @@ export const HOME_MAX_EXPANDED = 20;
 //
 // Adding a content type does not require touching this set; only a new
 // "non-entity" type does.
-export const SKIP_TYPES = new Set(['chapter', 'list', 'meta', 'overview']);
+export const SKIP_TYPES = new Set(['chapter', 'list', 'meta', 'overview', 'redirect']);
 
 // Page ids for the home page's preface and appendix areas. Fill in as needed;
 // an empty list means the area is not rendered.
@@ -54,7 +54,6 @@ export const PINNED = [];
 // i18n table: BRH21 sets it per wiki (`.en.md` / `.zh.md` variants).
 export const HOME_SECTIONS = [
   { label: 'Composers', type: 'composer', pinnedOnly: false, limit: 12 },
-  { label: 'Works', type: 'work', pinnedOnly: false, limit: 12 },
   { label: 'Collections and Methods', type: 'collection', pinnedOnly: false, limit: 8 },
 ];
 

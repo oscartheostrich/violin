@@ -1,48 +1,54 @@
 ---
-id: 巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特
+id: '巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特'
 type: chapter
-label: 巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特
+label: 'Bach: Gavotte en Rondeau (Partita No. 3, BWV 1006)'
+zh_name: '巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特'
 aliases:
-- Gavotte en Rondeau (Partita No. 3 in E major, BWV 1006)
+- '巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特'
+- 'Gavotte en Rondeau (Partita No. 3 in E major, BWV 1006)'
 tags:
 - chapter
 - work
 - abc
-description: 巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特（Gavotte en Rondeau (Partita No. 3 in E major,
-  BWV 1006)）— J. S. Bach；ABC 谱与版本信息
+description: 'Bach: Gavotte en Rondeau (Partita No. 3, BWV 1006) — J. S. Bach; score on the page, ABC download and edition notes'
 chapter: 2
 vol_seq: 1
 vol_id: '1'
-vol_title: 古典名曲
+vol_title: 'Classical Favourites'
 order: 2
 work_id: bach-gavotte-en-rondeau
-en_name: Gavotte en Rondeau (Partita No. 3 in E major, BWV 1006)
-composer: J. S. Bach
+en_name: 'Gavotte en Rondeau (Partita No. 3 in E major, BWV 1006)'
+composer: 'J. S. Bach'
 opus: ''
-key: E
-meter: C|
+key: 'E'
+meter: 'C|'
 rhythm: ''
-source: 'Bach-Gesellschaft Ausgabe vol. 27.1 (1879), IMSLP #01309; checked against
-  Mutopia #1471 (H. Dezelski, CC BY-SA 3.0)'
+source: 'Bach-Gesellschaft Ausgabe vol. 27.1 (1879), IMSLP #01309; checked against Mutopia #1471 (H. Dezelski, CC BY-SA 3.0)'
 transcriber: ''
-license: CC BY-SA 3.0/4.0（Mutopia 编码，署名—相同方式共享；乐谱本身公有领域）
+instrument: Violin
+genre: 'Solo partita'
+movements: 'Preludio, Loure, Gavotte en Rondeau, Menuet I, Menuet II, Bourrée, Gigue'
+collection: 'Sonatas and Partitas for Solo Violin, BWV 1001–1006'
+difficulty: 'Advanced'
+imslp: 'https://imslp.org/wiki/Partita_No.3,_BWV_1006_(Bach,_Johann_Sebastian)'
+mutopia: 'https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1471'
+license: 'CC BY-SA 3.0/4.0 (Mutopia encoding, attribution and share-alike; the music itself is public domain)'
 format: ABC
 abc: data/abc/bach-gavotte-en-rondeau.abc
+abc_download: 'https://baojie.github.io/violin/wiki/data/abc/bach-gavotte-en-rondeau.abc'
 pn_prefix: "1-002"
 ---
+# Bach: Gavotte en Rondeau (Partita No. 3, BWV 1006)
 
+[1-002-001] Gavotte en Rondeau (Partita No. 3 in E major, BWV 1006). Composer: J. S. Bach; Key: E; Time signature: C|.
 
-# 巴赫：E大调第三无伴奏小提琴组曲 回旋曲式加沃特
+## About the work
 
-[1-002-001] 英文名：Gavotte en Rondeau (Partita No. 3 in E major, BWV 1006)；作曲家：J. S. Bach；调性：E；拍号：C|。
+BWV 1006 is the last of Bach's six works for unaccompanied violin; this page gives its Gavotte en Rondeau. The source is the Bach-Gesellschaft edition, vol. 27.1 (1879, IMSLP #01309), checked against Mutopia #1471. Bach died in 1750, so the music is in the public domain; the encoding is shared under CC BY-SA 3.0.
 
-## 版本与来源
+## Score
 
-- [1-002-002] 来源版本：Bach-Gesellschaft Ausgabe vol. 27.1 (1879), IMSLP #01309; checked against Mutopia #1471 (H. Dezelski, CC BY-SA 3.0)
-- 许可证：CC BY-SA 3.0/4.0（Mutopia 编码，署名—相同方式共享；乐谱本身公有领域）
-- 原始 ABC 文件：`corpus/raw/bach-gavotte-en-rondeau.abc`
-
-## 乐谱（ABC）
+The staff notation below is drawn from the ABC source on this page; open the source to read or copy it.
 
 ```abc pn=1-002-C001
 % en: Bach: Gavotte en Rondeau (Partita No. 3, BWV 1006)
@@ -83,6 +89,18 @@ A c f g [c-g]3 [cf] | [Fcf]4 [GBe]2 g2 | !trill![Ag]2 f e f2 a2 | [Ba]4 (b g) (a
 [Ac]2 f2 [B,F]2 d2 | [Ee]4 |]
 ```
 
-## 版权说明
+Download: [bach-gavotte-en-rondeau.abc](https://baojie.github.io/violin/wiki/data/abc/bach-gavotte-en-rondeau.abc) (ABC text, ready to import into a practice app).
 
-[1-002-003] 本曲作曲家与编曲者去世已满 70 年，底本出版于 1931 年以前，属公有领域；转录稿据公有领域底本整理。若来源标注 Creative Commons，则编码部分按该许可署名共享。
+## Edition and source
+
+- [1-002-002] Source edition: Bach-Gesellschaft Ausgabe vol. 27.1 (1879), IMSLP #01309; checked against Mutopia #1471 (H. Dezelski, CC BY-SA 3.0)
+- License: CC BY-SA 3.0/4.0 (Mutopia encoding, attribution and share-alike; the music itself is public domain)
+
+## Original editions
+
+- IMSLP: https://imslp.org/wiki/Partita_No.3,_BWV_1006_(Bach,_Johann_Sebastian)
+- Mutopia: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1471
+
+## Copyright
+
+[1-002-003] The composer and any arranger died more than 70 years ago and the source edition was published before 1931, so the music is in the public domain; the transcription was made from a public-domain edition. Where the source carries a Creative Commons license, the encoding is shared under that license with attribution.

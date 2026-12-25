@@ -3,7 +3,7 @@ export const wgSiteName = 'Violin Score Library';
 
 // Plugins are opt-out (RFC-stoic-0006): everything listed in plugins.json loads by default.
 // This field is only for local experimental plugins outside that manifest.
-export const wgEnabledPlugins = [];
+export const wgEnabledPlugins = ['abc-score'];
 
 // Explicitly disabled: the three geo-map plugins need dedicated coordinate data (BRH16).
 export const wgDisabledPlugins = ['place-map', 'route-map', 'geomap'];
