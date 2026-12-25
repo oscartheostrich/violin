@@ -1,25 +1,41 @@
 {
   "metric_version": 2,
-  "K": 15.5,
+  "K": 22.6,
   "k_basis": "page_score",
   "page_score_k": 50.0,
   "covered_pn": 0,
   "corpus_pn": 431,
   "page_count": 155,
-  "total_bytes": 322424,
-  "link_hit_rate": 0.9942,
+  "total_bytes": 331846,
+  "link_hit_rate": 1.0,
   "top10_pages": [
     {
       "pid": "_TOC_",
-      "k": 10.3
+      "k": 10.5
     },
     {
       "pid": "古典小提琴作曲家索引",
       "k": 2.7
     },
     {
+      "pid": "沃尔法特",
+      "k": 2.7
+    },
+    {
+      "pid": "沃尔法特op45练习曲集",
+      "k": 2.7
+    },
+    {
       "pid": "小提琴练习曲与教程目录",
       "k": 0.8
+    },
+    {
+      "pid": "开塞",
+      "k": 0.5
+    },
+    {
+      "pid": "开塞op20练习曲集",
+      "k": 0.5
     },
     {
       "pid": "巴赫",
@@ -30,32 +46,16 @@
       "k": 0.2
     },
     {
-      "pid": "维瓦尔第",
+      "pid": "克莱采尔42首练习曲",
       "k": 0.2
-    },
-    {
-      "pid": "贝多芬",
-      "k": 0.1
-    },
-    {
-      "pid": "勃拉姆斯",
-      "k": 0.1
-    },
-    {
-      "pid": "费奥里洛",
-      "k": 0.1
-    },
-    {
-      "pid": "弗兰克",
-      "k": 0.1
     }
   ],
-  "generated": "2026-12-25T01:22:30Z",
+  "generated": "2026-12-25T01:36:24Z",
   "provenance": {
     "sources": [
       "pages.json",
       "docs/wiki/pages/**/*.md"
     ],
-    "source_generated": "2026-12-25T01:22:29Z"
+    "source_generated": "2026-12-25T01:36:23Z"
   }
 }
