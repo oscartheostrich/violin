@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/mo-li-hua.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/mo-li-hua.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/mo-li-hua.abc
 pn_prefix: 3-013
 lang: en
 translations:
@@ -61,7 +61,7 @@ d2 d2 d2 Bd | e2 e2 d4 | B2 AB d2 BA | G2 GA G4 |
 BA GB A3 B | d2 eg d4 | A2 Bd AB GE | D4 E2 G2 | A3 B GA GE | D4 z4 |]
 ```
 
-Download: [mo-li-hua.abc](https://baojie.github.io/violin/wiki/data/abc/mo-li-hua.abc) (ABC text, ready to import into a practice app).
+Download: [mo-li-hua.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/mo-li-hua.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -98,7 +98,7 @@ d2 d2 d2 Bd | e2 e2 d4 | B2 AB d2 BA | G2 GA G4 |
 BA GB A3 B | d2 eg d4 | A2 Bd AB GE | D4 E2 G2 | A3 B GA GE | D4 z4 |]
 ```
 
-下载：[mo-li-hua.abc](https://baojie.github.io/violin/wiki/data/abc/mo-li-hua.abc)（ABC 文本，可直接导入练习 App）。
+下载：[mo-li-hua.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/mo-li-hua.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/kreutzer-02.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/kreutzer-02.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/kreutzer-02.abc
 pn_prefix: 2-006
 lang: en
 translations:
@@ -66,7 +66,7 @@ cg^fg egdg cede ceBe | Aa^ga =faea dfef dfcf | Bb^ab =gbfb eg^fg egdg |
 cE=FG ADEF Ggec BGFD | CFEA GBcf egec BGFD | CEGB (ce)gc' c8 |]
 ```
 
-Download: [kreutzer-02.abc](https://baojie.github.io/violin/wiki/data/abc/kreutzer-02.abc) (ABC text, ready to import into a practice app).
+Download: [kreutzer-02.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/kreutzer-02.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -108,7 +108,7 @@ cg^fg egdg cede ceBe | Aa^ga =faea dfef dfcf | Bb^ab =gbfb eg^fg egdg |
 cE=FG ADEF Ggec BGFD | CFEA GBcf egec BGFD | CEGB (ce)gc' c8 |]
 ```
 
-下载：[kreutzer-02.abc](https://baojie.github.io/violin/wiki/data/abc/kreutzer-02.abc)（ABC 文本，可直接导入练习 App）。
+下载：[kreutzer-02.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/kreutzer-02.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

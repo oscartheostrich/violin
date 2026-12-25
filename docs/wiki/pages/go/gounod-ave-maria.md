@@ -32,7 +32,7 @@ mutopia: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2167
 license: Public domain
 format: ABC
 abc: data/abc/gounod-ave-maria.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/gounod-ave-maria.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/gounod-ave-maria.abc
 pn_prefix: 1-006
 lang: en
 translations:
@@ -84,7 +84,7 @@ d'3 b g4) | a4- a (a b c' | e'4-) (e' c' g e | d4-) d (a b a) |
 G,8- | G,8- | G,2 z2 z4 |]
 ```
 
-Download: [gounod-ave-maria.abc](https://baojie.github.io/violin/wiki/data/abc/gounod-ave-maria.abc) (ABC text, ready to import into a practice app).
+Download: [gounod-ave-maria.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/gounod-ave-maria.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -137,7 +137,7 @@ d'3 b g4) | a4- a (a b c' | e'4-) (e' c' g e | d4-) d (a b a) |
 G,8- | G,8- | G,2 z2 z4 |]
 ```
 
-下载：[gounod-ave-maria.abc](https://baojie.github.io/violin/wiki/data/abc/gounod-ave-maria.abc)（ABC 文本，可直接导入练习 App）。
+下载：[gounod-ave-maria.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/gounod-ave-maria.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

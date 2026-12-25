@@ -32,7 +32,7 @@ imslp: https://imslp.org/wiki/The_Four_Seasons,_Op.8_(Vivaldi,_Antonio)
 license: CC BY-SA 3.0/4.0 (Mutopia encoding, attribution and share-alike; the music itself is public domain)
 format: ABC
 abc: data/abc/vivaldi-spring-1.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/vivaldi-spring-1.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/vivaldi-spring-1.abc
 pn_prefix: 1-012
 lang: en
 translations:
@@ -94,7 +94,7 @@ e3 g a2 b2 c'2 b4 e2 | b2 a g a2 b2 c'2 b4 e2 | c'2 b4 a2 g2 f e !trill!f4 | e4 
 c'2 b4 e2 b2 a g a2 b2 | c'2 b4 e2 c'2 b4 a2 | g2 f e !trill!f4 !fermata!e8 ||
 ```
 
-Download: [vivaldi-spring-1.abc](https://baojie.github.io/violin/wiki/data/abc/vivaldi-spring-1.abc) (ABC text, ready to import into a practice app).
+Download: [vivaldi-spring-1.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/vivaldi-spring-1.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -157,7 +157,7 @@ e3 g a2 b2 c'2 b4 e2 | b2 a g a2 b2 c'2 b4 e2 | c'2 b4 a2 g2 f e !trill!f4 | e4 
 c'2 b4 e2 b2 a g a2 b2 | c'2 b4 e2 c'2 b4 a2 | g2 f e !trill!f4 !fermata!e8 ||
 ```
 
-下载：[vivaldi-spring-1.abc](https://baojie.github.io/violin/wiki/data/abc/vivaldi-spring-1.abc)（ABC 文本，可直接导入练习 App）。
+下载：[vivaldi-spring-1.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/vivaldi-spring-1.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

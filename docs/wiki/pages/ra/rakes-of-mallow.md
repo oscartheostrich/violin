@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/rakes-of-mallow.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/rakes-of-mallow.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/rakes-of-mallow.abc
 pn_prefix: 4-026
 lang: en
 translations:
@@ -64,7 +64,7 @@ K:G
  g2fe  (de)dc |  BABc   dcBd  |  cBAG   FGAc  |  B2G2  G2 z2  |]
 ```
 
-Download: [rakes-of-mallow.abc](https://baojie.github.io/violin/wiki/data/abc/rakes-of-mallow.abc) (ABC text, ready to import into a practice app).
+Download: [rakes-of-mallow.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/rakes-of-mallow.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -105,7 +105,7 @@ K:G
  g2fe  (de)dc |  BABc   dcBd  |  cBAG   FGAc  |  B2G2  G2 z2  |]
 ```
 
-下载：[rakes-of-mallow.abc](https://baojie.github.io/violin/wiki/data/abc/rakes-of-mallow.abc)（ABC 文本，可直接导入练习 App）。
+下载：[rakes-of-mallow.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/rakes-of-mallow.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

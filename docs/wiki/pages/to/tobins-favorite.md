@@ -25,7 +25,7 @@ transcriber: Stephen Foy
 license: Public domain
 format: ABC
 abc: data/abc/tobins-favorite.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/tobins-favorite.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/tobins-favorite.abc
 pn_prefix: 4-033
 lang: en
 translations:
@@ -62,7 +62,7 @@ DFA dcd|ecA efg|(f/g/a)f gec|edc d2:|
 DFA dcd|ecA efg|(f/g/a)f gec|edc d2:|
 ```
 
-Download: [tobins-favorite.abc](https://baojie.github.io/violin/wiki/data/abc/tobins-favorite.abc) (ABC text, ready to import into a practice app).
+Download: [tobins-favorite.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/tobins-favorite.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -102,7 +102,7 @@ DFA dcd|ecA efg|(f/g/a)f gec|edc d2:|
 DFA dcd|ecA efg|(f/g/a)f gec|edc d2:|
 ```
 
-下载：[tobins-favorite.abc](https://baojie.github.io/violin/wiki/data/abc/tobins-favorite.abc)（ABC 文本，可直接导入练习 App）。
+下载：[tobins-favorite.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/tobins-favorite.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

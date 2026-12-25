@@ -25,7 +25,7 @@ transcriber: Trish O'Neil
 license: Public domain
 format: ABC
 abc: data/abc/kiss-the-maid.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/kiss-the-maid.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/kiss-the-maid.abc
 pn_prefix: 4-017
 lang: en
 translations:
@@ -64,7 +64,7 @@ G2(dG) BGdG|G2(dG) cAFA|G2GBA2A^c|de=fd cA^FA||
 B2BGA2Ac|BABc dedc|B2BGA2A^c|de=fd cA^FA :|
 ```
 
-Download: [kiss-the-maid.abc](https://baojie.github.io/violin/wiki/data/abc/kiss-the-maid.abc) (ABC text, ready to import into a practice app).
+Download: [kiss-the-maid.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/kiss-the-maid.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -106,7 +106,7 @@ G2(dG) BGdG|G2(dG) cAFA|G2GBA2A^c|de=fd cA^FA||
 B2BGA2Ac|BABc dedc|B2BGA2A^c|de=fd cA^FA :|
 ```
 
-下载：[kiss-the-maid.abc](https://baojie.github.io/violin/wiki/data/abc/kiss-the-maid.abc)（ABC 文本，可直接导入练习 App）。
+下载：[kiss-the-maid.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/kiss-the-maid.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

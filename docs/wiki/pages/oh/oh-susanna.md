@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/oh-susanna.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/oh-susanna.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/oh-susanna.abc
 pn_prefix: 3-016
 lang: en
 translations:
@@ -61,7 +61,7 @@ Bd d>e | dB (G>A) | BBAG | A2 z G/A/ | Bdde | dB G>A | B/B3/2 A3/2A/ | G2 z2 ||
 |: c2 c2 | e e2 e | ddBG | A2 z G/A/ | Bdde | dBGA | BBAA | G2 z2 :|
 ```
 
-Download: [oh-susanna.abc](https://baojie.github.io/violin/wiki/data/abc/oh-susanna.abc) (ABC text, ready to import into a practice app).
+Download: [oh-susanna.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/oh-susanna.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -98,7 +98,7 @@ Bd d>e | dB (G>A) | BBAG | A2 z G/A/ | Bdde | dB G>A | B/B3/2 A3/2A/ | G2 z2 ||
 |: c2 c2 | e e2 e | ddBG | A2 z G/A/ | Bdde | dBGA | BBAA | G2 z2 :|
 ```
 
-下载：[oh-susanna.abc](https://baojie.github.io/violin/wiki/data/abc/oh-susanna.abc)（ABC 文本，可直接导入练习 App）。
+下载：[oh-susanna.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/oh-susanna.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

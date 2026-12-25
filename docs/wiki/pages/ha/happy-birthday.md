@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/happy-birthday.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/happy-birthday.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/happy-birthday.abc
 pn_prefix: 3-007
 lang: en
 translations:
@@ -59,7 +59,7 @@ K:G
 D>D | E2 D2 G2 | F4 D>D | E2 D2 A2 | G4 D>D | d2 B2 G2 | F2 E2 c>c | B2 G2 A2 | !fermata!G4 |]
 ```
 
-Download: [happy-birthday.abc](https://baojie.github.io/violin/wiki/data/abc/happy-birthday.abc) (ABC text, ready to import into a practice app).
+Download: [happy-birthday.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/happy-birthday.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -94,7 +94,7 @@ K:G
 D>D | E2 D2 G2 | F4 D>D | E2 D2 A2 | G4 D>D | d2 B2 G2 | F2 E2 c>c | B2 G2 A2 | !fermata!G4 |]
 ```
 
-下载：[happy-birthday.abc](https://baojie.github.io/violin/wiki/data/abc/happy-birthday.abc)（ABC 文本，可直接导入练习 App）。
+下载：[happy-birthday.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/happy-birthday.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

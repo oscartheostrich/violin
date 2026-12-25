@@ -25,7 +25,7 @@ transcriber: Nick Terhorst
 license: Public domain
 format: ABC
 abc: data/abc/off-to-california.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/off-to-california.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/off-to-california.abc
 pn_prefix: 4-024
 lang: en
 translations:
@@ -61,7 +61,7 @@ G>FG>B A>GE>D|G>Bd>g e2(3def|g>fg>d e>dB>G|A>BA>F G2:|
 |A>BA>G E2D2|(3GAG B>G A>GE>D|G>Bd>g e2(3def|g>fg>d e>dB>G|A>BA>F G2:|
 ```
 
-Download: [off-to-california.abc](https://baojie.github.io/violin/wiki/data/abc/off-to-california.abc) (ABC text, ready to import into a practice app).
+Download: [off-to-california.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/off-to-california.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -100,7 +100,7 @@ G>FG>B A>GE>D|G>Bd>g e2(3def|g>fg>d e>dB>G|A>BA>F G2:|
 |A>BA>G E2D2|(3GAG B>G A>GE>D|G>Bd>g e2(3def|g>fg>d e>dB>G|A>BA>F G2:|
 ```
 
-下载：[off-to-california.abc](https://baojie.github.io/violin/wiki/data/abc/off-to-california.abc)（ABC 文本，可直接导入练习 App）。
+下载：[off-to-california.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/off-to-california.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

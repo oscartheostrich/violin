@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/cuckoos-nest.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/cuckoos-nest.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/cuckoos-nest.abc
 pn_prefix: 4-007
 lang: en
 translations:
@@ -61,7 +61,7 @@ K:Em
           B2e2  efge  | dBGB d2(cB) | AGFE  DEFA | G2E2 E2    :|
 ```
 
-Download: [cuckoos-nest.abc](https://baojie.github.io/violin/wiki/data/abc/cuckoos-nest.abc) (ABC text, ready to import into a practice app).
+Download: [cuckoos-nest.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/cuckoos-nest.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -99,7 +99,7 @@ K:Em
           B2e2  efge  | dBGB d2(cB) | AGFE  DEFA | G2E2 E2    :|
 ```
 
-下载：[cuckoos-nest.abc](https://baojie.github.io/violin/wiki/data/abc/cuckoos-nest.abc)（ABC 文本，可直接导入练习 App）。
+下载：[cuckoos-nest.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/cuckoos-nest.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

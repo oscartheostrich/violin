@@ -25,7 +25,7 @@ transcriber: John Chambers
 license: Public domain
 format: ABC
 abc: data/abc/minstrel-boy.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/minstrel-boy.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/minstrel-boy.abc
 pn_prefix: 4-021
 lang: en
 translations:
@@ -62,7 +62,7 @@ d \
 | (G3A) (cBAG) | B2d2 g2(fg) | e2d2 (Bcd>B) | A4 G2z ||
 ```
 
-Download: [minstrel-boy.abc](https://baojie.github.io/violin/wiki/data/abc/minstrel-boy.abc) (ABC text, ready to import into a practice app).
+Download: [minstrel-boy.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/minstrel-boy.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -102,7 +102,7 @@ d \
 | (G3A) (cBAG) | B2d2 g2(fg) | e2d2 (Bcd>B) | A4 G2z ||
 ```
 
-下载：[minstrel-boy.abc](https://baojie.github.io/violin/wiki/data/abc/minstrel-boy.abc)（ABC 文本，可直接导入练习 App）。
+下载：[minstrel-boy.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/minstrel-boy.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

@@ -31,7 +31,7 @@ imslp: https://imslp.org/wiki/Eine_kleine_Nachtmusik,_K.525_(Mozart,_Wolfgang_Am
 license: Public domain
 format: ABC
 abc: data/abc/mozart-nachtmusik-1.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/mozart-nachtmusik-1.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/mozart-nachtmusik-1.abc
 pn_prefix: 1-008
 lang: en
 translations:
@@ -106,7 +106,7 @@ g2 d2 g2 b2 d'4 [DAf]4 | [DBg]4 z2 d2 B2 G2 B2 d2 | g2 d2 g2 b2 d'4 [DAf]4 | [DB
 [DBg]4 [G,G]3 [G,G] [G,G]4 z4 |]
 ```
 
-Download: [mozart-nachtmusik-1.abc](https://baojie.github.io/violin/wiki/data/abc/mozart-nachtmusik-1.abc) (ABC text, ready to import into a practice app).
+Download: [mozart-nachtmusik-1.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/mozart-nachtmusik-1.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -183,7 +183,7 @@ g2 d2 g2 b2 d'4 [DAf]4 | [DBg]4 z2 d2 B2 G2 B2 d2 | g2 d2 g2 b2 d'4 [DAf]4 | [DB
 [DBg]4 [G,G]3 [G,G] [G,G]4 z4 |]
 ```
 
-下载：[mozart-nachtmusik-1.abc](https://baojie.github.io/violin/wiki/data/abc/mozart-nachtmusik-1.abc)（ABC 文本，可直接导入练习 App）。
+下载：[mozart-nachtmusik-1.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/mozart-nachtmusik-1.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

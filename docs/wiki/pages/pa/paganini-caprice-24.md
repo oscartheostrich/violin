@@ -33,7 +33,7 @@ mutopia: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2000
 license: CC BY-SA 3.0/4.0 (Mutopia encoding, attribution and share-alike; the music itself is public domain)
 format: ABC
 abc: data/abc/paganini-caprice-24.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/paganini-caprice-24.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/paganini-caprice-24.abc
 pn_prefix: 1-010
 lang: en
 translations:
@@ -114,7 +114,7 @@ f'4 f' d' b a | ^g e d B c e a =g | f d' b a ^g b' =g' e' | {^g'2}(a'4 a2) z2 ||
 !trill!A,8 | [A,E^ca]2) z2 !fermata!z2 |]
 ```
 
-Download: [paganini-caprice-24.abc](https://baojie.github.io/violin/wiki/data/abc/paganini-caprice-24.abc) (ABC text, ready to import into a practice app).
+Download: [paganini-caprice-24.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/paganini-caprice-24.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -197,7 +197,7 @@ f'4 f' d' b a | ^g e d B c e a =g | f d' b a ^g b' =g' e' | {^g'2}(a'4 a2) z2 ||
 !trill!A,8 | [A,E^ca]2) z2 !fermata!z2 |]
 ```
 
-下载：[paganini-caprice-24.abc](https://baojie.github.io/violin/wiki/data/abc/paganini-caprice-24.abc)（ABC 文本，可直接导入练习 App）。
+下载：[paganini-caprice-24.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/paganini-caprice-24.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

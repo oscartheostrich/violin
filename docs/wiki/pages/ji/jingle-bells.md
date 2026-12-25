@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/jingle-bells.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/jingle-bells.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/jingle-bells.abc
 pn_prefix: 3-009
 lang: en
 translations:
@@ -60,7 +60,7 @@ DBAG D2 z D | DBAG E2 z E | EcBA dddd | edcA G3 z ||
 |: BB B2 BB B2 | Bd G>A B2 z2 | cc c>c cBB [1 B/B/ | BAAG (Ad3) :|[2 B/B/ | ddcA G3 |]
 ```
 
-Download: [jingle-bells.abc](https://baojie.github.io/violin/wiki/data/abc/jingle-bells.abc) (ABC text, ready to import into a practice app).
+Download: [jingle-bells.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/jingle-bells.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -97,7 +97,7 @@ DBAG D2 z D | DBAG E2 z E | EcBA dddd | edcA G3 z ||
 |: BB B2 BB B2 | Bd G>A B2 z2 | cc c>c cBB [1 B/B/ | BAAG (Ad3) :|[2 B/B/ | ddcA G3 |]
 ```
 
-下载：[jingle-bells.abc](https://baojie.github.io/violin/wiki/data/abc/jingle-bells.abc)（ABC 文本，可直接导入练习 App）。
+下载：[jingle-bells.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/jingle-bells.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

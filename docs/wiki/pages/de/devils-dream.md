@@ -25,7 +25,7 @@ transcriber: John B. Walsh
 license: Public domain
 format: ABC
 abc: data/abc/devils-dream.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/devils-dream.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/devils-dream.abc
 pn_prefix: 4-008
 lang: en
 translations:
@@ -62,7 +62,7 @@ agae agae|agae fedc|dfed cABA|E2A2A2:|
 ceAe ceAe|ceAe fedc|dfed cABA|E2A2A2:|
 ```
 
-Download: [devils-dream.abc](https://baojie.github.io/violin/wiki/data/abc/devils-dream.abc) (ABC text, ready to import into a practice app).
+Download: [devils-dream.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/devils-dream.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -102,7 +102,7 @@ agae agae|agae fedc|dfed cABA|E2A2A2:|
 ceAe ceAe|ceAe fedc|dfed cABA|E2A2A2:|
 ```
 
-下载：[devils-dream.abc](https://baojie.github.io/violin/wiki/data/abc/devils-dream.abc)（ABC 文本，可直接导入练习 App）。
+下载：[devils-dream.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/devils-dream.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

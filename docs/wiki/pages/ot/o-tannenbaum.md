@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/o-tannenbaum.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/o-tannenbaum.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/o-tannenbaum.abc
 pn_prefix: 3-015
 lang: en
 translations:
@@ -61,7 +61,7 @@ dB e3 d | dc c3 c | cA d3 c | cB !fermata!B2 D2 |
 G>G !fermata!G2 A2 | B>B !fermata!B3 G | AB c2 F2 | A2 !fermata!G2 |]
 ```
 
-Download: [o-tannenbaum.abc](https://baojie.github.io/violin/wiki/data/abc/o-tannenbaum.abc) (ABC text, ready to import into a practice app).
+Download: [o-tannenbaum.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/o-tannenbaum.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -98,7 +98,7 @@ dB e3 d | dc c3 c | cA d3 c | cB !fermata!B2 D2 |
 G>G !fermata!G2 A2 | B>B !fermata!B3 G | AB c2 F2 | A2 !fermata!G2 |]
 ```
 
-下载：[o-tannenbaum.abc](https://baojie.github.io/violin/wiki/data/abc/o-tannenbaum.abc)（ABC 文本，可直接导入练习 App）。
+下载：[o-tannenbaum.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/o-tannenbaum.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

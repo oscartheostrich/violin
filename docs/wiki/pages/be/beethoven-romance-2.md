@@ -31,7 +31,7 @@ imslp: https://imslp.org/wiki/Romance_No.2,_Op.50_(Beethoven,_Ludwig_van)
 license: Public domain
 format: ABC
 abc: data/abc/beethoven-romance-2.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/beethoven-romance-2.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/beethoven-romance-2.abc
 pn_prefix: 1-003
 lang: en
 translations:
@@ -97,7 +97,7 @@ d'6 {d'}c' b {c'}b a {b}a g {a}g f {g}f e | f4 z4 z8 | d'4- d' (^c'/ d'/ e'/ d'/
 a' c' d' e' f' g' a' b' (c''6 a'2) | f'4 z4 z8 | z16 ||
 ```
 
-Download: [beethoven-romance-2.abc](https://baojie.github.io/violin/wiki/data/abc/beethoven-romance-2.abc) (ABC text, ready to import into a practice app).
+Download: [beethoven-romance-2.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/beethoven-romance-2.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -165,7 +165,7 @@ d'6 {d'}c' b {c'}b a {b}a g {a}g f {g}f e | f4 z4 z8 | d'4- d' (^c'/ d'/ e'/ d'/
 a' c' d' e' f' g' a' b' (c''6 a'2) | f'4 z4 z8 | z16 ||
 ```
 
-下载：[beethoven-romance-2.abc](https://baojie.github.io/violin/wiki/data/abc/beethoven-romance-2.abc)（ABC 文本，可直接导入练习 App）。
+下载：[beethoven-romance-2.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/beethoven-romance-2.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

@@ -33,7 +33,7 @@ mutopia: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2060
 license: CC BY-SA 3.0/4.0 (Mutopia encoding, attribution and share-alike; the music itself is public domain)
 format: ABC
 abc: data/abc/bach-air-g-string.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/bach-air-g-string.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/bach-air-g-string.abc
 pn_prefix: 1-001
 lang: en
 translations:
@@ -83,7 +83,7 @@ G,4- G, B, D F F D E2- E2- E F/ G/ | C4- C E G _B A6 C2 | B, D F4 A,2 G,2 D E/ F
 C/ B,/ A,2 B, (C2 !trill!B,) C !fermata!C8 :|
 ```
 
-Download: [bach-air-g-string.abc](https://baojie.github.io/violin/wiki/data/abc/bach-air-g-string.abc) (ABC text, ready to import into a practice app).
+Download: [bach-air-g-string.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/bach-air-g-string.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -133,7 +133,7 @@ G,4- G, B, D F F D E2- E2- E F/ G/ | C4- C E G _B A6 C2 | B, D F4 A,2 G,2 D E/ F
 C/ B,/ A,2 B, (C2 !trill!B,) C !fermata!C8 :|
 ```
 
-下载：[bach-air-g-string.abc](https://baojie.github.io/violin/wiki/data/abc/bach-air-g-string.abc)（ABC 文本，可直接导入练习 App）。
+下载：[bach-air-g-string.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/bach-air-g-string.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

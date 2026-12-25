@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/lightly-row.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/lightly-row.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/lightly-row.abc
 pn_prefix: 3-011
 lang: en
 translations:
@@ -59,7 +59,7 @@ dB B2 | cA A2 | GABc | dd d2 | dB B2 | cA A2 | GBdd | B3 z |
 AAAA | AB c2 | BBBB | Bc d2 | dB B2 | cA A2 | GBdd | B3 z |]
 ```
 
-Download: [lightly-row.abc](https://baojie.github.io/violin/wiki/data/abc/lightly-row.abc) (ABC text, ready to import into a practice app).
+Download: [lightly-row.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/lightly-row.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -95,7 +95,7 @@ dB B2 | cA A2 | GABc | dd d2 | dB B2 | cA A2 | GBdd | B3 z |
 AAAA | AB c2 | BBBB | Bc d2 | dB B2 | cA A2 | GBdd | B3 z |]
 ```
 
-下载：[lightly-row.abc](https://baojie.github.io/violin/wiki/data/abc/lightly-row.abc)（ABC 文本，可直接导入练习 App）。
+下载：[lightly-row.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/lightly-row.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

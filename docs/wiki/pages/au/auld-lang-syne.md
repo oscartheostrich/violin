@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/auld-lang-syne.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/auld-lang-syne.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/auld-lang-syne.abc
 pn_prefix: 3-003
 lang: en
 translations:
@@ -61,7 +61,7 @@ c3 A A2 F2 | G3 F G2 A2 | (F3 D) (D2 C2) | F6 || d2 |
 c3 A A2 F2 | G3 F G2 (AG) | (F3 D) (D2 C2) | F6 |]
 ```
 
-Download: [auld-lang-syne.abc](https://baojie.github.io/violin/wiki/data/abc/auld-lang-syne.abc) (ABC text, ready to import into a practice app).
+Download: [auld-lang-syne.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/auld-lang-syne.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -99,7 +99,7 @@ c3 A A2 F2 | G3 F G2 A2 | (F3 D) (D2 C2) | F6 || d2 |
 c3 A A2 F2 | G3 F G2 (AG) | (F3 D) (D2 C2) | F6 |]
 ```
 
-下载：[auld-lang-syne.abc](https://baojie.github.io/violin/wiki/data/abc/auld-lang-syne.abc)（ABC 文本，可直接导入练习 App）。
+下载：[auld-lang-syne.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/auld-lang-syne.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

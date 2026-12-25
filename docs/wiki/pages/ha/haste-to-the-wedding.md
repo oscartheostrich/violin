@@ -25,7 +25,7 @@ transcriber: Robert Thorpe
 license: Public domain
 format: ABC
 abc: data/abc/haste-to-the-wedding.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/haste-to-the-wedding.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/haste-to-the-wedding.abc
 pn_prefix: 4-016
 lang: en
 translations:
@@ -62,7 +62,7 @@ a|afa afa|bgb bfb|afa agf|efe dfg|
 a3 f3|ede fdB|A2 g f<-ag|ded d2:|
 ```
 
-Download: [haste-to-the-wedding.abc](https://baojie.github.io/violin/wiki/data/abc/haste-to-the-wedding.abc) (ABC text, ready to import into a practice app).
+Download: [haste-to-the-wedding.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/haste-to-the-wedding.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -102,7 +102,7 @@ a|afa afa|bgb bfb|afa agf|efe dfg|
 a3 f3|ede fdB|A2 g f<-ag|ded d2:|
 ```
 
-下载：[haste-to-the-wedding.abc](https://baojie.github.io/violin/wiki/data/abc/haste-to-the-wedding.abc)（ABC 文本，可直接导入练习 App）。
+下载：[haste-to-the-wedding.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/haste-to-the-wedding.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

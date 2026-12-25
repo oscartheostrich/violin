@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/old-macdonald.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/old-macdonald.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/old-macdonald.abc
 pn_prefix: 3-017
 lang: en
 translations:
@@ -60,7 +60,7 @@ GGGD | EE D2 | BBAA | G3 D | GGGD | EE D2 | BBAA | G3 B/A/ |
 GGG G/G/ | GG G2 | G/G/G G/G/G | G/G/G/G/ GG | GGGD | EE D2 | BBAA | G4 |]
 ```
 
-Download: [old-macdonald.abc](https://baojie.github.io/violin/wiki/data/abc/old-macdonald.abc) (ABC text, ready to import into a practice app).
+Download: [old-macdonald.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/old-macdonald.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -96,7 +96,7 @@ GGGD | EE D2 | BBAA | G3 D | GGGD | EE D2 | BBAA | G3 B/A/ |
 GGG G/G/ | GG G2 | G/G/G G/G/G | G/G/G/G/ GG | GGGD | EE D2 | BBAA | G4 |]
 ```
 
-下载：[old-macdonald.abc](https://baojie.github.io/violin/wiki/data/abc/old-macdonald.abc)（ABC 文本，可直接导入练习 App）。
+下载：[old-macdonald.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/old-macdonald.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

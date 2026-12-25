@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/cuckoo-hornpipe.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/cuckoo-hornpipe.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/cuckoo-hornpipe.abc
 pn_prefix: 4-006
 lang: en
 translations:
@@ -61,7 +61,7 @@ DEFG A2d2|edcB A2G2|FAGF CDEG|F2D2D2:|
 FEFD fefd|cAGF E2AG|FEFD CDEG|F2D2D2:|
 ```
 
-Download: [cuckoo-hornpipe.abc](https://baojie.github.io/violin/wiki/data/abc/cuckoo-hornpipe.abc) (ABC text, ready to import into a practice app).
+Download: [cuckoo-hornpipe.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/cuckoo-hornpipe.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -99,7 +99,7 @@ DEFG A2d2|edcB A2G2|FAGF CDEG|F2D2D2:|
 FEFD fefd|cAGF E2AG|FEFD CDEG|F2D2D2:|
 ```
 
-下载：[cuckoo-hornpipe.abc](https://baojie.github.io/violin/wiki/data/abc/cuckoo-hornpipe.abc)（ABC 文本，可直接导入练习 App）。
+下载：[cuckoo-hornpipe.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/cuckoo-hornpipe.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/kayser-20-07.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/kayser-20-07.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/kayser-20-07.abc
 pn_prefix: 2-005
 lang: en
 translations:
@@ -70,7 +70,7 @@ Egec =AFEC | B,B_AF dBAf | Gfe_G FedF | =Edc_E CBAF | cBFe dBgf |
 dbfd cBFD | B,2 z2 [df]2 [df]2 | [db]2 z2 [FAf]2 z2 | [B,Fd]4 [A,F]2 [A,F]2 | [B,DB]2 z2 [A,F]2 z2 | [B,-D-]8 | [B,D]2 z2 [db]2 [db]2 | [B,Fdb]2 z2 z4 |]
 ```
 
-Download: [kayser-20-07.abc](https://baojie.github.io/violin/wiki/data/abc/kayser-20-07.abc) (ABC text, ready to import into a practice app).
+Download: [kayser-20-07.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/kayser-20-07.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -116,7 +116,7 @@ Egec =AFEC | B,B_AF dBAf | Gfe_G FedF | =Edc_E CBAF | cBFe dBgf |
 dbfd cBFD | B,2 z2 [df]2 [df]2 | [db]2 z2 [FAf]2 z2 | [B,Fd]4 [A,F]2 [A,F]2 | [B,DB]2 z2 [A,F]2 z2 | [B,-D-]8 | [B,D]2 z2 [db]2 [db]2 | [B,Fdb]2 z2 z4 |]
 ```
 
-下载：[kayser-20-07.abc](https://baojie.github.io/violin/wiki/data/abc/kayser-20-07.abc)（ABC 文本，可直接导入练习 App）。
+下载：[kayser-20-07.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/kayser-20-07.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

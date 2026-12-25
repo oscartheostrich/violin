@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/kayser-20-01.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/kayser-20-01.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/kayser-20-01.abc
 pn_prefix: 2-001
 lang: en
 translations:
@@ -66,7 +66,7 @@ abag fedc | BAGA Bcde | fgfe dcBA | GFEF GABc | ABcd efga |
 gfed cBAG | ecBA GFED | C6 z2 |]
 ```
 
-Download: [kayser-20-01.abc](https://baojie.github.io/violin/wiki/data/abc/kayser-20-01.abc) (ABC text, ready to import into a practice app).
+Download: [kayser-20-01.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/kayser-20-01.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -108,7 +108,7 @@ abag fedc | BAGA Bcde | fgfe dcBA | GFEF GABc | ABcd efga |
 gfed cBAG | ecBA GFED | C6 z2 |]
 ```
 
-下载：[kayser-20-01.abc](https://baojie.github.io/violin/wiki/data/abc/kayser-20-01.abc)（ABC 文本，可直接导入练习 App）。
+下载：[kayser-20-01.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/kayser-20-01.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

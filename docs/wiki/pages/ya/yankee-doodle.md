@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/yankee-doodle.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/yankee-doodle.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/yankee-doodle.abc
 pn_prefix: 3-022
 lang: en
 translations:
@@ -59,7 +59,7 @@ E | AABc | AcBE | AABc | A2 GE | AABc | dc B>A | GEFG | A2 A z ||
 F>G FD | FG A>E | E>F ED | C>D E z | F>G FD | FGAF | EAGB | A2 A |]
 ```
 
-Download: [yankee-doodle.abc](https://baojie.github.io/violin/wiki/data/abc/yankee-doodle.abc) (ABC text, ready to import into a practice app).
+Download: [yankee-doodle.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/yankee-doodle.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -95,7 +95,7 @@ E | AABc | AcBE | AABc | A2 GE | AABc | dc B>A | GEFG | A2 A z ||
 F>G FD | FG A>E | E>F ED | C>D E z | F>G FD | FGAF | EAGB | A2 A |]
 ```
 
-下载：[yankee-doodle.abc](https://baojie.github.io/violin/wiki/data/abc/yankee-doodle.abc)（ABC 文本，可直接导入练习 App）。
+下载：[yankee-doodle.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/yankee-doodle.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

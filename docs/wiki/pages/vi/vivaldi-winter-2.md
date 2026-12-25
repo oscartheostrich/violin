@@ -32,7 +32,7 @@ imslp: https://imslp.org/wiki/The_Four_Seasons,_Op.8_(Vivaldi,_Antonio)
 license: Public domain
 format: ABC
 abc: data/abc/vivaldi-winter-2.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/vivaldi-winter-2.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/vivaldi-winter-2.abc
 pn_prefix: 1-013
 lang: en
 translations:
@@ -80,7 +80,7 @@ B2fe d2cB c2F2 z2F2 | edcB =A2e2 !trill!e2d2 z2B2 | _agfe d2a2 !trill!a2g2 z2g2 
 e2fg a2bc' d4 z2de | f(dcB) (gab)g f2B2 z2de | f(dcB) (gab)g f2B2 z2fb | g2fe d3e !trill!e8- | e16 | !fermata!e16 |]
 ```
 
-Download: [vivaldi-winter-2.abc](https://baojie.github.io/violin/wiki/data/abc/vivaldi-winter-2.abc) (ABC text, ready to import into a practice app).
+Download: [vivaldi-winter-2.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/vivaldi-winter-2.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -129,7 +129,7 @@ B2fe d2cB c2F2 z2F2 | edcB =A2e2 !trill!e2d2 z2B2 | _agfe d2a2 !trill!a2g2 z2g2 
 e2fg a2bc' d4 z2de | f(dcB) (gab)g f2B2 z2de | f(dcB) (gab)g f2B2 z2fb | g2fe d3e !trill!e8- | e16 | !fermata!e16 |]
 ```
 
-下载：[vivaldi-winter-2.abc](https://baojie.github.io/violin/wiki/data/abc/vivaldi-winter-2.abc)（ABC 文本，可直接导入练习 App）。
+下载：[vivaldi-winter-2.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/vivaldi-winter-2.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

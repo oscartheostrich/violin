@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/wearing-of-the-green.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/wearing-of-the-green.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/wearing-of-the-green.abc
 pn_prefix: 4-034
 lang: en
 translations:
@@ -59,7 +59,7 @@ g>f | eedB ddGA | (B{d}c)(B>A) B2 g>f | eedB ddGB | AGFE D2 GA |
 BBB>A (B<d)d>B | BAA>G A2 Bd | ecHg>f edHB>G | AGG>G G2 ||
 ```
 
-Download: [wearing-of-the-green.abc](https://baojie.github.io/violin/wiki/data/abc/wearing-of-the-green.abc) (ABC text, ready to import into a practice app).
+Download: [wearing-of-the-green.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/wearing-of-the-green.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -95,7 +95,7 @@ g>f | eedB ddGA | (B{d}c)(B>A) B2 g>f | eedB ddGB | AGFE D2 GA |
 BBB>A (B<d)d>B | BAA>G A2 Bd | ecHg>f edHB>G | AGG>G G2 ||
 ```
 
-下载：[wearing-of-the-green.abc](https://baojie.github.io/violin/wiki/data/abc/wearing-of-the-green.abc)（ABC 文本，可直接导入练习 App）。
+下载：[wearing-of-the-green.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/wearing-of-the-green.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

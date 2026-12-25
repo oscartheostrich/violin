@@ -32,7 +32,7 @@ mutopia: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2047
 license: CC BY 4.0 (Mutopia encoding, attribution; the music itself is public domain)
 format: ABC
 abc: data/abc/pachelbel-canon.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/pachelbel-canon.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/pachelbel-canon.abc
 pn_prefix: 1-009
 lang: en
 translations:
@@ -86,7 +86,7 @@ b4 d'2 a2 b4 a4 | a4 A3 G F4 f3 e | d6 d2 d4 c4 | d2 D2 C2 c2 B2 B,2 A,2 A2 |
 G2 g2 f2 F2 E2 B2 E2 e2 | f2 F2 E2 e2 d2 D2 C2 c2 | B2 b2 a2 A2 G3 e A2 A2 | A4 z4 z8 |]
 ```
 
-Download: [pachelbel-canon.abc](https://baojie.github.io/violin/wiki/data/abc/pachelbel-canon.abc) (ABC text, ready to import into a practice app).
+Download: [pachelbel-canon.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/pachelbel-canon.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -143,7 +143,7 @@ b4 d'2 a2 b4 a4 | a4 A3 G F4 f3 e | d6 d2 d4 c4 | d2 D2 C2 c2 B2 B,2 A,2 A2 |
 G2 g2 f2 F2 E2 B2 E2 e2 | f2 F2 E2 e2 d2 D2 C2 c2 | B2 b2 a2 A2 G3 e A2 A2 | A4 z4 z8 |]
 ```
 
-下载：[pachelbel-canon.abc](https://baojie.github.io/violin/wiki/data/abc/pachelbel-canon.abc)（ABC 文本，可直接导入练习 App）。
+下载：[pachelbel-canon.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/pachelbel-canon.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/joy-to-the-world.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/joy-to-the-world.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/joy-to-the-world.abc
 pn_prefix: 3-010
 lang: en
 translations:
@@ -60,7 +60,7 @@ dcBA | A>GF d | dcBA | A>GF F | FFF F/G/ | A3 G/F/ |
 EEE E/F/ | G3 F/E/ | (Dd2) B | A>GF G | F2 E2 | D4 |]
 ```
 
-Download: [joy-to-the-world.abc](https://baojie.github.io/violin/wiki/data/abc/joy-to-the-world.abc) (ABC text, ready to import into a practice app).
+Download: [joy-to-the-world.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/joy-to-the-world.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -97,7 +97,7 @@ dcBA | A>GF d | dcBA | A>GF F | FFF F/G/ | A3 G/F/ |
 EEE E/F/ | G3 F/E/ | (Dd2) B | A>GF G | F2 E2 | D4 |]
 ```
 
-下载：[joy-to-the-world.abc](https://baojie.github.io/violin/wiki/data/abc/joy-to-the-world.abc)（ABC 文本，可直接导入练习 App）。
+下载：[joy-to-the-world.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/joy-to-the-world.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

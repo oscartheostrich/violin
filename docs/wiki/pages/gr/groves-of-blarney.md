@@ -25,7 +25,7 @@ transcriber: Dave Wooldridge
 license: Public domain
 format: ABC
 abc: data/abc/groves-of-blarney.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/groves-of-blarney.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/groves-of-blarney.abc
 pn_prefix: 4-014
 lang: en
 translations:
@@ -63,7 +63,7 @@ B2 g2 {f}(e>d) | (d B3) (G>A) | B2 (c>B) {B}(A>G) | G4 ||
 B2 g2 {f}(e>d) | (d B3) (G>A) | B2 {d}(c>B) {B}(A>G) | G4 ||
 ```
 
-Download: [groves-of-blarney.abc](https://baojie.github.io/violin/wiki/data/abc/groves-of-blarney.abc) (ABC text, ready to import into a practice app).
+Download: [groves-of-blarney.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/groves-of-blarney.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -104,7 +104,7 @@ B2 g2 {f}(e>d) | (d B3) (G>A) | B2 (c>B) {B}(A>G) | G4 ||
 B2 g2 {f}(e>d) | (d B3) (G>A) | B2 {d}(c>B) {B}(A>G) | G4 ||
 ```
 
-下载：[groves-of-blarney.abc](https://baojie.github.io/violin/wiki/data/abc/groves-of-blarney.abc)（ABC 文本，可直接导入练习 App）。
+下载：[groves-of-blarney.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/groves-of-blarney.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

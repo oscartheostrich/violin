@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/drowsy-maggie.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/drowsy-maggie.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/drowsy-maggie.abc
 pn_prefix: 4-009
 lang: en
 translations:
@@ -60,7 +60,7 @@ d2 (fd) c2 (ec) | defg   afge  | d2 (fd) c2 (ec) | (TBAB)c  dAFA |
 d2 (fd) c2 (ec) | defg   afge  | afge    fdec    | (TBAB)c  dAFD |]
 ```
 
-Download: [drowsy-maggie.abc](https://baojie.github.io/violin/wiki/data/abc/drowsy-maggie.abc) (ABC text, ready to import into a practice app).
+Download: [drowsy-maggie.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/drowsy-maggie.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -97,7 +97,7 @@ d2 (fd) c2 (ec) | defg   afge  | d2 (fd) c2 (ec) | (TBAB)c  dAFA |
 d2 (fd) c2 (ec) | defg   afge  | afge    fdec    | (TBAB)c  dAFD |]
 ```
 
-下载：[drowsy-maggie.abc](https://baojie.github.io/violin/wiki/data/abc/drowsy-maggie.abc)（ABC 文本，可直接导入练习 App）。
+下载：[drowsy-maggie.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/drowsy-maggie.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

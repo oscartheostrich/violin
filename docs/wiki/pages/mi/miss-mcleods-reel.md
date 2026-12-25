@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/miss-mcleods-reel.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/miss-mcleods-reel.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/miss-mcleods-reel.abc
 pn_prefix: 4-022
 lang: en
 translations:
@@ -60,7 +60,7 @@ BA | G2 BG DGBG | B2 BA BcBA  | G2 BG DGBG | A2 AG AcBA  |
      g2 gf edeg | BcBA  B2 d2 | efed  cdef | gedB  A2    |]
 ```
 
-Download: [miss-mcleods-reel.abc](https://baojie.github.io/violin/wiki/data/abc/miss-mcleods-reel.abc) (ABC text, ready to import into a practice app).
+Download: [miss-mcleods-reel.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/miss-mcleods-reel.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -97,7 +97,7 @@ BA | G2 BG DGBG | B2 BA BcBA  | G2 BG DGBG | A2 AG AcBA  |
      g2 gf edeg | BcBA  B2 d2 | efed  cdef | gedB  A2    |]
 ```
 
-下载：[miss-mcleods-reel.abc](https://baojie.github.io/violin/wiki/data/abc/miss-mcleods-reel.abc)（ABC 文本，可直接导入练习 App）。
+下载：[miss-mcleods-reel.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/miss-mcleods-reel.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

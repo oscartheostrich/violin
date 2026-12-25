@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/wohlfahrt-45-04.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/wohlfahrt-45-04.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/wohlfahrt-45-04.abc
 pn_prefix: 2-011
 lang: en
 translations:
@@ -65,7 +65,7 @@ b2Bc d2ed | c2AB c2ba | g2Bc d4 | d2Bc d2ga | b2Bc d2gf | e2ag f2ba |
 g2bg d2ef | g2bg d2ef | g2bg d2gd | B2dB G2BG | D2GD B,2DB, | G,2 z2 z4 |]
 ```
 
-Download: [wohlfahrt-45-04.abc](https://baojie.github.io/violin/wiki/data/abc/wohlfahrt-45-04.abc) (ABC text, ready to import into a practice app).
+Download: [wohlfahrt-45-04.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/wohlfahrt-45-04.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -106,7 +106,7 @@ b2Bc d2ed | c2AB c2ba | g2Bc d4 | d2Bc d2ga | b2Bc d2gf | e2ag f2ba |
 g2bg d2ef | g2bg d2ef | g2bg d2gd | B2dB G2BG | D2GD B,2DB, | G,2 z2 z4 |]
 ```
 
-下载：[wohlfahrt-45-04.abc](https://baojie.github.io/violin/wiki/data/abc/wohlfahrt-45-04.abc)（ABC 文本，可直接导入练习 App）。
+下载：[wohlfahrt-45-04.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/wohlfahrt-45-04.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

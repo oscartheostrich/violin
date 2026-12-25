@@ -25,7 +25,7 @@ transcriber: Michael D. Long
 license: Public domain
 format: ABC
 abc: data/abc/sailors-hornpipe.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/sailors-hornpipe.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/sailors-hornpipe.abc
 pn_prefix: 4-028
 lang: en
 translations:
@@ -62,7 +62,7 @@ FAdc d2 (AG)|FAdc d2 A2|BcdB cdec|f2 d2 d2:|
 gfge c2 (ec)|dcdB A2 (^GA)|BcdB cdec|f2 d2 d2:|
 ```
 
-Download: [sailors-hornpipe.abc](https://baojie.github.io/violin/wiki/data/abc/sailors-hornpipe.abc) (ABC text, ready to import into a practice app).
+Download: [sailors-hornpipe.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/sailors-hornpipe.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -102,7 +102,7 @@ FAdc d2 (AG)|FAdc d2 A2|BcdB cdec|f2 d2 d2:|
 gfge c2 (ec)|dcdB A2 (^GA)|BcdB cdec|f2 d2 d2:|
 ```
 
-下载：[sailors-hornpipe.abc](https://baojie.github.io/violin/wiki/data/abc/sailors-hornpipe.abc)（ABC 文本，可直接导入练习 App）。
+下载：[sailors-hornpipe.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/sailors-hornpipe.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

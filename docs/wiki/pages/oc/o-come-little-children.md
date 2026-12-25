@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/o-come-little-children.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/o-come-little-children.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/o-come-little-children.abc
 pn_prefix: 3-014
 lang: en
 translations:
@@ -60,7 +60,7 @@ A | A2 FA | A2 FA | G2 EE | F2 z A | A2 FA | A2 FA | G2 EE | F2 z F |
 E2 EE | G2 GG | F2 FF | B2 z B | A2 AA | d2 AF | G2 EC | D2 z |]
 ```
 
-Download: [o-come-little-children.abc](https://baojie.github.io/violin/wiki/data/abc/o-come-little-children.abc) (ABC text, ready to import into a practice app).
+Download: [o-come-little-children.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/o-come-little-children.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -96,7 +96,7 @@ A | A2 FA | A2 FA | G2 EE | F2 z A | A2 FA | A2 FA | G2 EE | F2 z F |
 E2 EE | G2 GG | F2 FF | B2 z B | A2 AA | d2 AF | G2 EC | D2 z |]
 ```
 
-下载：[o-come-little-children.abc](https://baojie.github.io/violin/wiki/data/abc/o-come-little-children.abc)（ABC 文本，可直接导入练习 App）。
+下载：[o-come-little-children.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/o-come-little-children.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

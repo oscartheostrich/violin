@@ -33,7 +33,7 @@ mutopia: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1471
 license: CC BY-SA 3.0/4.0 (Mutopia encoding, attribution and share-alike; the music itself is public domain)
 format: ABC
 abc: data/abc/bach-gavotte-en-rondeau.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/bach-gavotte-en-rondeau.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/bach-gavotte-en-rondeau.abc
 pn_prefix: 1-002
 lang: en
 translations:
@@ -100,7 +100,7 @@ A c f g [c-g]3 [cf] | [Fcf]4 [GBe]2 g2 | !trill![Ag]2 f e f2 a2 | [Ba]4 (b g) (a
 [Ac]2 f2 [B,F]2 d2 | [Ee]4 |]
 ```
 
-Download: [bach-gavotte-en-rondeau.abc](https://baojie.github.io/violin/wiki/data/abc/bach-gavotte-en-rondeau.abc) (ABC text, ready to import into a practice app).
+Download: [bach-gavotte-en-rondeau.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/bach-gavotte-en-rondeau.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -169,7 +169,7 @@ A c f g [c-g]3 [cf] | [Fcf]4 [GBe]2 g2 | !trill![Ag]2 f e f2 a2 | [Ba]4 (b g) (a
 [Ac]2 f2 [B,F]2 d2 | [Ee]4 |]
 ```
 
-下载：[bach-gavotte-en-rondeau.abc](https://baojie.github.io/violin/wiki/data/abc/bach-gavotte-en-rondeau.abc)（ABC 文本，可直接导入练习 App）。
+下载：[bach-gavotte-en-rondeau.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/bach-gavotte-en-rondeau.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

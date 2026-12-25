@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/swing-low.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/swing-low.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/swing-low.abc
 pn_prefix: 3-021
 lang: en
 translations:
@@ -63,7 +63,7 @@ A2 !fermata!F4 A2 | F3F DC3 | FFFF Ac c2 | c8 |
 c2 !fermata!A4 c2 | F3F DC3 | FFFF AA G2 | F6 |]
 ```
 
-Download: [swing-low.abc](https://baojie.github.io/violin/wiki/data/abc/swing-low.abc) (ABC text, ready to import into a practice app).
+Download: [swing-low.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/swing-low.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -103,7 +103,7 @@ A2 !fermata!F4 A2 | F3F DC3 | FFFF Ac c2 | c8 |
 c2 !fermata!A4 c2 | F3F DC3 | FFFF AA G2 | F6 |]
 ```
 
-下载：[swing-low.abc](https://baojie.github.io/violin/wiki/data/abc/swing-low.abc)（ABC 文本，可直接导入练习 App）。
+下载：[swing-low.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/swing-low.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

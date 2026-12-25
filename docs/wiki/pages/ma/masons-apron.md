@@ -25,7 +25,7 @@ transcriber: Trish O'Neil
 license: Public domain
 format: ABC
 abc: data/abc/masons-apron.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/masons-apron.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/masons-apron.abc
 pn_prefix: 4-020
 lang: en
 translations:
@@ -62,7 +62,7 @@ e2|cAeA fAeA|cAeA fedc|dBfB bBfB|defg afed|
 (3cBA eA fAeA|EFAc dcBA|Bcde fefa|(3AAA cBA2|]
 ```
 
-Download: [masons-apron.abc](https://baojie.github.io/violin/wiki/data/abc/masons-apron.abc) (ABC text, ready to import into a practice app).
+Download: [masons-apron.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/masons-apron.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -102,7 +102,7 @@ e2|cAeA fAeA|cAeA fedc|dBfB bBfB|defg afed|
 (3cBA eA fAeA|EFAc dcBA|Bcde fefa|(3AAA cBA2|]
 ```
 
-下载：[masons-apron.abc](https://baojie.github.io/violin/wiki/data/abc/masons-apron.abc)（ABC 文本，可直接导入练习 App）。
+下载：[masons-apron.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/masons-apron.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

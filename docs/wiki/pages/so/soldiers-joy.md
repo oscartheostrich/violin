@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/soldiers-joy.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/soldiers-joy.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/soldiers-joy.abc
 pn_prefix: 4-029
 lang: en
 translations:
@@ -62,7 +62,7 @@ FG \
 | fdfd fagf | ecAc efge | fafd egec | d2 d2 d2 :|
 ```
 
-Download: [soldiers-joy.abc](https://baojie.github.io/violin/wiki/data/abc/soldiers-joy.abc) (ABC text, ready to import into a practice app).
+Download: [soldiers-joy.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/soldiers-joy.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -101,7 +101,7 @@ FG \
 | fdfd fagf | ecAc efge | fafd egec | d2 d2 d2 :|
 ```
 
-下载：[soldiers-joy.abc](https://baojie.github.io/violin/wiki/data/abc/soldiers-joy.abc)（ABC 文本，可直接导入练习 App）。
+下载：[soldiers-joy.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/soldiers-joy.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

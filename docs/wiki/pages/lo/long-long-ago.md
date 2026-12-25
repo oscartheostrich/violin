@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/long-long-ago.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/long-long-ago.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/long-long-ago.abc
 pn_prefix: 3-012
 lang: en
 translations:
@@ -62,7 +62,7 @@ c2 BA G2 CC | G2 AG F2 z2 | c2 BA G2 CC | G2 AG F2 z2 ||
 F2 FG A2 AB | c2 dc A2 z2 | c2 BA G2 !fermata!A>G | F4 z4 |]
 ```
 
-Download: [long-long-ago.abc](https://baojie.github.io/violin/wiki/data/abc/long-long-ago.abc) (ABC text, ready to import into a practice app).
+Download: [long-long-ago.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/long-long-ago.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -100,7 +100,7 @@ c2 BA G2 CC | G2 AG F2 z2 | c2 BA G2 CC | G2 AG F2 z2 ||
 F2 FG A2 AB | c2 dc A2 z2 | c2 BA G2 !fermata!A>G | F4 z4 |]
 ```
 
-下载：[long-long-ago.abc](https://baojie.github.io/violin/wiki/data/abc/long-long-ago.abc)（ABC 文本，可直接导入练习 App）。
+下载：[long-long-ago.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/long-long-ago.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

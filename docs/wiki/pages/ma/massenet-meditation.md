@@ -31,7 +31,7 @@ imslp: https://imslp.org/wiki/Tha%C3%AFs_(Massenet,_Jules)
 license: Public domain
 format: ABC
 abc: data/abc/massenet-meditation.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/massenet-meditation.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/massenet-meditation.abc
 pn_prefix: 1-007
 lang: en
 translations:
@@ -99,7 +99,7 @@ f'3 d' a f d A | =G2 _B4 C2 | C (3C/D/E/ D4 F2 | A2 d2 f2 a2 | a'8- |
 a'4 D4 | E3 F F4 | F4 E4 | D6 (3CDE | D6 (3CDE | D4 a4 | !fermata!a8 |]
 ```
 
-Download: [massenet-meditation.abc](https://baojie.github.io/violin/wiki/data/abc/massenet-meditation.abc) (ABC text, ready to import into a practice app).
+Download: [massenet-meditation.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/massenet-meditation.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -169,7 +169,7 @@ f'3 d' a f d A | =G2 _B4 C2 | C (3C/D/E/ D4 F2 | A2 d2 f2 a2 | a'8- |
 a'4 D4 | E3 F F4 | F4 E4 | D6 (3CDE | D6 (3CDE | D4 a4 | !fermata!a8 |]
 ```
 
-下载：[massenet-meditation.abc](https://baojie.github.io/violin/wiki/data/abc/massenet-meditation.abc)（ABC 文本，可直接导入练习 App）。
+下载：[massenet-meditation.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/massenet-meditation.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

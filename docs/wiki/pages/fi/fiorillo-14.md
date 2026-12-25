@@ -32,7 +32,7 @@ imslp: https://imslp.org/wiki/36_Etudes_(Fiorillo,_Federigo)
 license: Public domain
 format: ABC
 abc: data/abc/fiorillo-14.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/fiorillo-14.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/fiorillo-14.abc
 pn_prefix: 1-004
 lang: en
 translations:
@@ -80,7 +80,7 @@ C8 E4 G4 | (G2A2) (=E2F2) F8 | (G,2=A,2{G,}=B,2{=A,}C2{=B,}D2) ({C}E2{D}F2D2) | 
 (G,2=A,2{G,}=B,2{=A,}C2{=B,}D2) ({C}E2{D}F2D2) | (F2E2) (A2G2) G4 z4 | (C3c) c6 (B2A2G2) | (G4^F4) (3=F2=E2F2 (3A2G2F2 | (3_E2G2F2 (3E2D2C2 !trill!D8 | {CD}!fermata!C16 |]
 ```
 
-Download: [fiorillo-14.abc](https://baojie.github.io/violin/wiki/data/abc/fiorillo-14.abc) (ABC text, ready to import into a practice app).
+Download: [fiorillo-14.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/fiorillo-14.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -129,7 +129,7 @@ C8 E4 G4 | (G2A2) (=E2F2) F8 | (G,2=A,2{G,}=B,2{=A,}C2{=B,}D2) ({C}E2{D}F2D2) | 
 (G,2=A,2{G,}=B,2{=A,}C2{=B,}D2) ({C}E2{D}F2D2) | (F2E2) (A2G2) G4 z4 | (C3c) c6 (B2A2G2) | (G4^F4) (3=F2=E2F2 (3A2G2F2 | (3_E2G2F2 (3E2D2C2 !trill!D8 | {CD}!fermata!C16 |]
 ```
 
-下载：[fiorillo-14.abc](https://baojie.github.io/violin/wiki/data/abc/fiorillo-14.abc)（ABC 文本，可直接导入练习 App）。
+下载：[fiorillo-14.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/fiorillo-14.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

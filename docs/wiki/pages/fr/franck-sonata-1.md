@@ -31,7 +31,7 @@ imslp: https://imslp.org/wiki/Violin_Sonata_(Franck,_C%C3%A9sar)
 license: Public domain
 format: ABC
 abc: data/abc/franck-sonata-1.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/franck-sonata-1.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/franck-sonata-1.abc
 pn_prefix: 1-005
 lang: en
 translations:
@@ -112,7 +112,7 @@ Z | Z | z2 (A c2 A- A2 =F) | E3 C3- (C2 C) | (D2 F- F2) (D- D C B,) |
 Z | Z | z2 z z2 =f (a2 f) | (=f2 d') (c'3- c'2 b) | (b3 a3) z2 z |]
 ```
 
-Download: [franck-sonata-1.abc](https://baojie.github.io/violin/wiki/data/abc/franck-sonata-1.abc) (ABC text, ready to import into a practice app).
+Download: [franck-sonata-1.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/franck-sonata-1.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -195,7 +195,7 @@ Z | Z | z2 (A c2 A- A2 =F) | E3 C3- (C2 C) | (D2 F- F2) (D- D C B,) |
 Z | Z | z2 z z2 =f (a2 f) | (=f2 d') (c'3- c'2 b) | (b3 a3) z2 z |]
 ```
 
-下载：[franck-sonata-1.abc](https://baojie.github.io/violin/wiki/data/abc/franck-sonata-1.abc)（ABC 文本，可直接导入练习 App）。
+下载：[franck-sonata-1.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/franck-sonata-1.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

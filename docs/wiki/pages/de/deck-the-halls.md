@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/deck-the-halls.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/deck-the-halls.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/deck-the-halls.abc
 pn_prefix: 3-005
 lang: en
 translations:
@@ -61,7 +61,7 @@ G3 A B2 G2 | A3 B c2 G2 | A=B c2 de f2 | e2 d2 c4 |
 c3 B A2 G2 | F2 G2 A2 F2 | GABG A3 G | F2 E2 F4 |]
 ```
 
-Download: [deck-the-halls.abc](https://baojie.github.io/violin/wiki/data/abc/deck-the-halls.abc) (ABC text, ready to import into a practice app).
+Download: [deck-the-halls.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/deck-the-halls.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -98,7 +98,7 @@ G3 A B2 G2 | A3 B c2 G2 | A=B c2 de f2 | e2 d2 c4 |
 c3 B A2 G2 | F2 G2 A2 F2 | GABG A3 G | F2 E2 F4 |]
 ```
 
-下载：[deck-the-halls.abc](https://baojie.github.io/violin/wiki/data/abc/deck-the-halls.abc)（ABC 文本，可直接导入练习 App）。
+下载：[deck-the-halls.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/deck-the-halls.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

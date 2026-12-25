@@ -25,7 +25,7 @@ transcriber: John Chambers
 license: Public domain
 format: ABC
 abc: data/abc/money-musk.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/money-musk.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/money-musk.abc
 pn_prefix: 4-023
 lang: en
 translations:
@@ -62,7 +62,7 @@ e|agae cefg|agba gaef|agae cdeg|fdBd cAAe|
 (ag)(gf) (fe)(ec)|dfec dcBA|GABd cefa|gbega2|]
 ```
 
-Download: [money-musk.abc](https://baojie.github.io/violin/wiki/data/abc/money-musk.abc) (ABC text, ready to import into a practice app).
+Download: [money-musk.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/money-musk.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -102,7 +102,7 @@ e|agae cefg|agba gaef|agae cdeg|fdBd cAAe|
 (ag)(gf) (fe)(ec)|dfec dcBA|GABd cefa|gbega2|]
 ```
 
-下载：[money-musk.abc](https://baojie.github.io/violin/wiki/data/abc/money-musk.abc)（ABC 文本，可直接导入练习 App）。
+下载：[money-musk.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/money-musk.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

@@ -25,7 +25,7 @@ transcriber: Trish O'Neil
 license: Public domain
 format: ABC
 abc: data/abc/star-of-munster.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/star-of-munster.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/star-of-munster.abc
 pn_prefix: 4-031
 lang: en
 translations:
@@ -62,7 +62,7 @@ ed|c2(Ac)B2(GB)|AGE^F GED=F|EAAB cBcd|eaa^f g=fed|
 (ea)ab ageg|agbg age^f|~g2ge~a2ag|b2ba gfed||
 ```
 
-Download: [star-of-munster.abc](https://baojie.github.io/violin/wiki/data/abc/star-of-munster.abc) (ABC text, ready to import into a practice app).
+Download: [star-of-munster.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/star-of-munster.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -102,7 +102,7 @@ ed|c2(Ac)B2(GB)|AGE^F GED=F|EAAB cBcd|eaa^f g=fed|
 (ea)ab ageg|agbg age^f|~g2ge~a2ag|b2ba gfed||
 ```
 
-下载：[star-of-munster.abc](https://baojie.github.io/violin/wiki/data/abc/star-of-munster.abc)（ABC 文本，可直接导入练习 App）。
+下载：[star-of-munster.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/star-of-munster.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

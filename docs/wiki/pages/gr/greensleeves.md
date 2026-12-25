@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/greensleeves.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/greensleeves.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/greensleeves.abc
 pn_prefix: 3-006
 lang: en
 translations:
@@ -59,7 +59,7 @@ E | G2 A B>cB | A2 F D>EF | G2 E E>^DE | F2 ^D B,2 E | G2 A B>cB | A2 F D>EF | G
 d3 d>^cB | A2 F D>EF | G2 E E>^DE | F2 ^D B,3 | d3 d>^cB | A2 F D>EF | G>FE ^D>^C^D | E3 E3 |]
 ```
 
-Download: [greensleeves.abc](https://baojie.github.io/violin/wiki/data/abc/greensleeves.abc) (ABC text, ready to import into a practice app).
+Download: [greensleeves.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/greensleeves.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -95,7 +95,7 @@ E | G2 A B>cB | A2 F D>EF | G2 E E>^DE | F2 ^D B,2 E | G2 A B>cB | A2 F D>EF | G
 d3 d>^cB | A2 F D>EF | G2 E E>^DE | F2 ^D B,3 | d3 d>^cB | A2 F D>EF | G>FE ^D>^C^D | E3 E3 |]
 ```
 
-下载：[greensleeves.abc](https://baojie.github.io/violin/wiki/data/abc/greensleeves.abc)（ABC 文本，可直接导入练习 App）。
+下载：[greensleeves.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/greensleeves.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

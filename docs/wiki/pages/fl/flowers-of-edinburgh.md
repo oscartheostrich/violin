@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/flowers-of-edinburgh.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/flowers-of-edinburgh.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/flowers-of-edinburgh.abc
 pn_prefix: 4-012
 lang: en
 translations:
@@ -61,7 +61,7 @@ K:G
               dBGB d2(Bd) | ((3efg) (fa) g2(ge) | dcBA GFGA | B2G2 G2    :|
 ```
 
-Download: [flowers-of-edinburgh.abc](https://baojie.github.io/violin/wiki/data/abc/flowers-of-edinburgh.abc) (ABC text, ready to import into a practice app).
+Download: [flowers-of-edinburgh.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/flowers-of-edinburgh.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -99,7 +99,7 @@ K:G
               dBGB d2(Bd) | ((3efg) (fa) g2(ge) | dcBA GFGA | B2G2 G2    :|
 ```
 
-下载：[flowers-of-edinburgh.abc](https://baojie.github.io/violin/wiki/data/abc/flowers-of-edinburgh.abc)（ABC 文本，可直接导入练习 App）。
+下载：[flowers-of-edinburgh.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/flowers-of-edinburgh.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

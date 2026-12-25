@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/amazing-grace.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/amazing-grace.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/amazing-grace.abc
 pn_prefix: 3-001
 lang: en
 translations:
@@ -59,7 +59,7 @@ D2 | G4 (BG) | B4 A2 | G4 E2 | D4 D2 | G4 (BG) | B4 A2 | d4 B2 |
 (d3 B) (dB) | G4 D2 | (E3 G) (GE) | D4 D2 | G4 (BG) | B4 A2 | G4 |]
 ```
 
-Download: [amazing-grace.abc](https://baojie.github.io/violin/wiki/data/abc/amazing-grace.abc) (ABC text, ready to import into a practice app).
+Download: [amazing-grace.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/amazing-grace.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -95,7 +95,7 @@ D2 | G4 (BG) | B4 A2 | G4 E2 | D4 D2 | G4 (BG) | B4 A2 | d4 B2 |
 (d3 B) (dB) | G4 D2 | (E3 G) (GE) | D4 D2 | G4 (BG) | B4 A2 | G4 |]
 ```
 
-下载：[amazing-grace.abc](https://baojie.github.io/violin/wiki/data/abc/amazing-grace.abc)（ABC 文本，可直接导入练习 App）。
+下载：[amazing-grace.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/amazing-grace.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

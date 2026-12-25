@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/brahms-lullaby.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/brahms-lullaby.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/brahms-lullaby.abc
 pn_prefix: 3-004
 lang: en
 translations:
@@ -60,7 +60,7 @@ FF | A3 F F2 | A2 z2 (FA) | d2 c3 B | (B2 A2) (EF) | G2 E2 (EF) | G2 z2 (EG) | (
 d4 BG | A4 FD | G2 A2 B2 | A4 DD | d4 BG | A4 FD | (G G/A/) F2 E2 | D4 |]
 ```
 
-Download: [brahms-lullaby.abc](https://baojie.github.io/violin/wiki/data/abc/brahms-lullaby.abc) (ABC text, ready to import into a practice app).
+Download: [brahms-lullaby.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/brahms-lullaby.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -96,7 +96,7 @@ FF | A3 F F2 | A2 z2 (FA) | d2 c3 B | (B2 A2) (EF) | G2 E2 (EF) | G2 z2 (EG) | (
 d4 BG | A4 FD | G2 A2 B2 | A4 DD | d4 BG | A4 FD | (G G/A/) F2 E2 | D4 |]
 ```
 
-下载：[brahms-lullaby.abc](https://baojie.github.io/violin/wiki/data/abc/brahms-lullaby.abc)（ABC 文本，可直接导入练习 App）。
+下载：[brahms-lullaby.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/brahms-lullaby.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

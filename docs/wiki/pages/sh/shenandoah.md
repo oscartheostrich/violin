@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/shenandoah.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/shenandoah.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/shenandoah.abc
 pn_prefix: 3-018
 lang: en
 translations:
@@ -59,7 +59,7 @@ A,2 |: DD D3 EFG | [M:3/4] B A3 dc | B3 ABA | F A3 A2 | [M:4/4] BB B3 FAF | [M:3
 F3 D F>B | A6 | D>E F3 E |[1 E2 !fermata!D2 A,2 :|[2 E2 !fermata!D4 |]
 ```
 
-Download: [shenandoah.abc](https://baojie.github.io/violin/wiki/data/abc/shenandoah.abc) (ABC text, ready to import into a practice app).
+Download: [shenandoah.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/shenandoah.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -95,7 +95,7 @@ A,2 |: DD D3 EFG | [M:3/4] B A3 dc | B3 ABA | F A3 A2 | [M:4/4] BB B3 FAF | [M:3
 F3 D F>B | A6 | D>E F3 E |[1 E2 !fermata!D2 A,2 :|[2 E2 !fermata!D4 |]
 ```
 
-下载：[shenandoah.abc](https://baojie.github.io/violin/wiki/data/abc/shenandoah.abc)（ABC 文本，可直接导入练习 App）。
+下载：[shenandoah.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/shenandoah.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

@@ -25,7 +25,7 @@ transcriber: John Chambers
 license: Public domain
 format: ABC
 abc: data/abc/st-patricks-day.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/st-patricks-day.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/st-patricks-day.abc
 pn_prefix: 4-030
 lang: en
 translations:
@@ -64,7 +64,7 @@ D \
 | GAG GBd | gfe dBG | AGA BGD | E2F G2 ||
 ```
 
-Download: [st-patricks-day.abc](https://baojie.github.io/violin/wiki/data/abc/st-patricks-day.abc) (ABC text, ready to import into a practice app).
+Download: [st-patricks-day.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/st-patricks-day.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -106,7 +106,7 @@ D \
 | GAG GBd | gfe dBG | AGA BGD | E2F G2 ||
 ```
 
-下载：[st-patricks-day.abc](https://baojie.github.io/violin/wiki/data/abc/st-patricks-day.abc)（ABC 文本，可直接导入练习 App）。
+下载：[st-patricks-day.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/st-patricks-day.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

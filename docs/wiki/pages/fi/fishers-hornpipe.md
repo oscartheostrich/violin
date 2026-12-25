@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/fishers-hornpipe.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/fishers-hornpipe.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/fishers-hornpipe.abc
 pn_prefix: 4-011
 lang: en
 translations:
@@ -60,7 +60,7 @@ dAFA GBAG|FADF GBAG|FAdA BGEC|D2 DD D2 :|
 B>G (3.G.G.G BcdB|A>F (3.F.F.F ABcA|BcdA BGEC|D2 DD D2 :|
 ```
 
-Download: [fishers-hornpipe.abc](https://baojie.github.io/violin/wiki/data/abc/fishers-hornpipe.abc) (ABC text, ready to import into a practice app).
+Download: [fishers-hornpipe.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/fishers-hornpipe.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -97,7 +97,7 @@ dAFA GBAG|FADF GBAG|FAdA BGEC|D2 DD D2 :|
 B>G (3.G.G.G BcdB|A>F (3.F.F.F ABcA|BcdA BGEC|D2 DD D2 :|
 ```
 
-下载：[fishers-hornpipe.abc](https://baojie.github.io/violin/wiki/data/abc/fishers-hornpipe.abc)（ABC 文本，可直接导入练习 App）。
+下载：[fishers-hornpipe.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/fishers-hornpipe.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

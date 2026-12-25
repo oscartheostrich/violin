@@ -25,7 +25,7 @@ transcriber: Dan G. Petersen
 license: Public domain
 format: ABC
 abc: data/abc/garryowen.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/garryowen.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/garryowen.abc
 pn_prefix: 4-013
 lang: en
 translations:
@@ -61,7 +61,7 @@ edc BAG|B>cB B2(B/c/)|def gdB|A>BA A2:|
 g2a b2a|gfe edB|def gdB|A>BA A2:|
 ```
 
-Download: [garryowen.abc](https://baojie.github.io/violin/wiki/data/abc/garryowen.abc) (ABC text, ready to import into a practice app).
+Download: [garryowen.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/garryowen.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -100,7 +100,7 @@ edc BAG|B>cB B2(B/c/)|def gdB|A>BA A2:|
 g2a b2a|gfe edB|def gdB|A>BA A2:|
 ```
 
-下载：[garryowen.abc](https://baojie.github.io/violin/wiki/data/abc/garryowen.abc)（ABC 文本，可直接导入练习 App）。
+下载：[garryowen.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/garryowen.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

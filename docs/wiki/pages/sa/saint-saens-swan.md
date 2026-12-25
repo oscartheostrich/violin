@@ -32,7 +32,7 @@ imslp: https://imslp.org/wiki/Le_Carnaval_des_animaux_(Saint-Sa%C3%ABns,_Camille
 license: Public domain
 format: ABC
 abc: data/abc/saint-saens-swan.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/saint-saens-swan.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/saint-saens-swan.abc
 pn_prefix: 1-011
 lang: en
 translations:
@@ -87,7 +87,7 @@ b6 | (b a e) (g f c) | (e d G) (A B G) | B3 (c d B) |
 e3 (e f d) | g6- | g3- g/ z/ z z | z3 !fermata!z3 |]
 ```
 
-Download: [saint-saens-swan.abc](https://baojie.github.io/violin/wiki/data/abc/saint-saens-swan.abc) (ABC text, ready to import into a practice app).
+Download: [saint-saens-swan.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/saint-saens-swan.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -143,7 +143,7 @@ b6 | (b a e) (g f c) | (e d G) (A B G) | B3 (c d B) |
 e3 (e f d) | g6- | g3- g/ z/ z z | z3 !fermata!z3 |]
 ```
 
-下载：[saint-saens-swan.abc](https://baojie.github.io/violin/wiki/data/abc/saint-saens-swan.abc)（ABC 文本，可直接导入练习 App）。
+下载：[saint-saens-swan.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/saint-saens-swan.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

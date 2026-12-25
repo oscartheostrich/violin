@@ -25,7 +25,7 @@ transcriber: Stephen Foy
 license: Public domain
 format: ABC
 abc: data/abc/out-on-the-ocean.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/out-on-the-ocean.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/out-on-the-ocean.abc
 pn_prefix: 4-025
 lang: en
 translations:
@@ -62,7 +62,7 @@ dcB {c}BAG|BdB A2 B|GED G2 A|{c}BGG G2:|
 {A}GFG {B}AGA|BcB B2 A|GED G2 A|{c}BGG G2:|
 ```
 
-Download: [out-on-the-ocean.abc](https://baojie.github.io/violin/wiki/data/abc/out-on-the-ocean.abc) (ABC text, ready to import into a practice app).
+Download: [out-on-the-ocean.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/out-on-the-ocean.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -102,7 +102,7 @@ dcB {c}BAG|BdB A2 B|GED G2 A|{c}BGG G2:|
 {A}GFG {B}AGA|BcB B2 A|GED G2 A|{c}BGG G2:|
 ```
 
-下载：[out-on-the-ocean.abc](https://baojie.github.io/violin/wiki/data/abc/out-on-the-ocean.abc)（ABC 文本，可直接导入练习 App）。
+下载：[out-on-the-ocean.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/out-on-the-ocean.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

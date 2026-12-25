@@ -25,7 +25,7 @@ transcriber: Dan G. Petersen
 license: Public domain
 format: ABC
 abc: data/abc/cliffs-of-moher.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/cliffs-of-moher.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/cliffs-of-moher.abc
 pn_prefix: 4-005
 lang: en
 translations:
@@ -61,7 +61,7 @@ A|ded cAA|ded cAG|(F/G/A).B cAG|(F/G/A).B Tc2A|
 ded cAA|ded cAG|(F/G/A).B cAG|FGG G2:|
 ```
 
-Download: [cliffs-of-moher.abc](https://baojie.github.io/violin/wiki/data/abc/cliffs-of-moher.abc) (ABC text, ready to import into a practice app).
+Download: [cliffs-of-moher.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/cliffs-of-moher.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -100,7 +100,7 @@ A|ded cAA|ded cAG|(F/G/A).B cAG|(F/G/A).B Tc2A|
 ded cAA|ded cAG|(F/G/A).B cAG|FGG G2:|
 ```
 
-下载：[cliffs-of-moher.abc](https://baojie.github.io/violin/wiki/data/abc/cliffs-of-moher.abc)（ABC 文本，可直接导入练习 App）。
+下载：[cliffs-of-moher.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/cliffs-of-moher.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

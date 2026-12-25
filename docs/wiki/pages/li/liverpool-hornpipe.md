@@ -25,7 +25,7 @@ transcriber: Michael Hogan
 license: Public domain
 format: ABC
 abc: data/abc/liverpool-hornpipe.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/liverpool-hornpipe.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/liverpool-hornpipe.abc
 pn_prefix: 4-018
 lang: en
 translations:
@@ -64,7 +64,7 @@ FDFA dfaf | gfec dcBA | dfaf bgec | d2 d2 d2 :|
 FDFA dfaf | gefd dcBA | afdf gece | d2 d2 d2 :||
 ```
 
-Download: [liverpool-hornpipe.abc](https://baojie.github.io/violin/wiki/data/abc/liverpool-hornpipe.abc) (ABC text, ready to import into a practice app).
+Download: [liverpool-hornpipe.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/liverpool-hornpipe.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -106,7 +106,7 @@ FDFA dfaf | gfec dcBA | dfaf bgec | d2 d2 d2 :|
 FDFA dfaf | gefd dcBA | afdf gece | d2 d2 d2 :||
 ```
 
-下载：[liverpool-hornpipe.abc](https://baojie.github.io/violin/wiki/data/abc/liverpool-hornpipe.abc)（ABC 文本，可直接导入练习 App）。
+下载：[liverpool-hornpipe.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/liverpool-hornpipe.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

@@ -25,7 +25,7 @@ transcriber: John Chambers
 license: Public domain
 format: ABC
 abc: data/abc/arkansas-traveller.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/arkansas-traveller.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/arkansas-traveller.abc
 pn_prefix: 4-001
 lang: en
 translations:
@@ -63,7 +63,7 @@ agfa gfeg | fedf edcA | dcdf edeg | fedf e2fg |
 agfa gfeg | fedf edcA | dcdA BdAG | FEDC D4 :|
 ```
 
-Download: [arkansas-traveller.abc](https://baojie.github.io/violin/wiki/data/abc/arkansas-traveller.abc) (ABC text, ready to import into a practice app).
+Download: [arkansas-traveller.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/arkansas-traveller.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -104,7 +104,7 @@ agfa gfeg | fedf edcA | dcdf edeg | fedf e2fg |
 agfa gfeg | fedf edcA | dcdA BdAG | FEDC D4 :|
 ```
 
-下载：[arkansas-traveller.abc](https://baojie.github.io/violin/wiki/data/abc/arkansas-traveller.abc)（ABC 文本，可直接导入练习 App）。
+下载：[arkansas-traveller.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/arkansas-traveller.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

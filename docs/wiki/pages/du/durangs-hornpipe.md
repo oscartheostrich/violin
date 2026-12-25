@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/durangs-hornpipe.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/durangs-hornpipe.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/durangs-hornpipe.abc
 pn_prefix: 4-010
 lang: en
 translations:
@@ -61,7 +61,7 @@ K:D
         A^GAB cBcd | e^def gfge |   fgaf  bgec | d2 d2 d2   :|
 ```
 
-Download: [durangs-hornpipe.abc](https://baojie.github.io/violin/wiki/data/abc/durangs-hornpipe.abc) (ABC text, ready to import into a practice app).
+Download: [durangs-hornpipe.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/durangs-hornpipe.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -99,7 +99,7 @@ K:D
         A^GAB cBcd | e^def gfge |   fgaf  bgec | d2 d2 d2   :|
 ```
 
-下载：[durangs-hornpipe.abc](https://baojie.github.io/violin/wiki/data/abc/durangs-hornpipe.abc)（ABC 文本，可直接导入练习 App）。
+下载：[durangs-hornpipe.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/durangs-hornpipe.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

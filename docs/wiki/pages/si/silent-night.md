@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/silent-night.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/silent-night.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/silent-night.abc
 pn_prefix: 3-019
 lang: en
 translations:
@@ -60,7 +60,7 @@ A2 A c>BA | G>AG E3 | A2 A c>BA | G>AG E2 z |
 d2 d f>dB | c3 e2 z | c>GE G>FD | C6 |]
 ```
 
-Download: [silent-night.abc](https://baojie.github.io/violin/wiki/data/abc/silent-night.abc) (ABC text, ready to import into a practice app).
+Download: [silent-night.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/silent-night.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -97,7 +97,7 @@ A2 A c>BA | G>AG E3 | A2 A c>BA | G>AG E2 z |
 d2 d f>dB | c3 e2 z | c>GE G>FD | C6 |]
 ```
 
-下载：[silent-night.abc](https://baojie.github.io/violin/wiki/data/abc/silent-night.abc)（ABC 文本，可直接导入练习 App）。
+下载：[silent-night.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/silent-night.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

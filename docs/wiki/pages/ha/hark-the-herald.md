@@ -26,7 +26,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/hark-the-herald.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/hark-the-herald.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/hark-the-herald.abc
 pn_prefix: 3-008
 lang: en
 translations:
@@ -63,7 +63,7 @@ e e e d | c B c2 | A B/c/ d>G | G A B2 |
 e>e e d | c B c2 | A B/c/ d>G | G A G2 |]
 ```
 
-Download: [hark-the-herald.abc](https://baojie.github.io/violin/wiki/data/abc/hark-the-herald.abc) (ABC text, ready to import into a practice app).
+Download: [hark-the-herald.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/hark-the-herald.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -102,7 +102,7 @@ e e e d | c B c2 | A B/c/ d>G | G A B2 |
 e>e e d | c B c2 | A B/c/ d>G | G A G2 |]
 ```
 
-下载：[hark-the-herald.abc](https://baojie.github.io/violin/wiki/data/abc/hark-the-herald.abc)（ABC 文本，可直接导入练习 App）。
+下载：[hark-the-herald.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/hark-the-herald.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

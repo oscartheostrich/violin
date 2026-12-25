@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/boys-of-bluehill.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/boys-of-bluehill.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/boys-of-bluehill.abc
 pn_prefix: 4-004
 lang: en
 translations:
@@ -62,7 +62,7 @@ F-A \
 | BAFAD2F-A | BABde2d-e | faaf egfe | d2ddd2 :|
 ```
 
-Download: [boys-of-bluehill.abc](https://baojie.github.io/violin/wiki/data/abc/boys-of-bluehill.abc) (ABC text, ready to import into a practice app).
+Download: [boys-of-bluehill.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/boys-of-bluehill.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -101,7 +101,7 @@ F-A \
 | BAFAD2F-A | BABde2d-e | faaf egfe | d2ddd2 :|
 ```
 
-下载：[boys-of-bluehill.abc](https://baojie.github.io/violin/wiki/data/abc/boys-of-bluehill.abc)（ABC 文本，可直接导入练习 App）。
+下载：[boys-of-bluehill.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/boys-of-bluehill.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

@@ -25,7 +25,7 @@ transcriber: Trish O'Neil
 license: Public domain
 format: ABC
 abc: data/abc/swallowtail.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/swallowtail.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/swallowtail.abc
 pn_prefix: 4-032
 lang: en
 translations:
@@ -62,7 +62,7 @@ eA (3cBA eAcA|cdef =g2fg|af=ge dB^GB|AcBGA2||
 eaag abag|e^def=g2f^g|af=ge dB^GB|AcBGA2||
 ```
 
-Download: [swallowtail.abc](https://baojie.github.io/violin/wiki/data/abc/swallowtail.abc) (ABC text, ready to import into a practice app).
+Download: [swallowtail.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/swallowtail.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -102,7 +102,7 @@ eA (3cBA eAcA|cdef =g2fg|af=ge dB^GB|AcBGA2||
 eaag abag|e^def=g2f^g|af=ge dB^GB|AcBGA2||
 ```
 
-下载：[swallowtail.abc](https://baojie.github.io/violin/wiki/data/abc/swallowtail.abc)（ABC 文本，可直接导入练习 App）。
+下载：[swallowtail.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/swallowtail.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 

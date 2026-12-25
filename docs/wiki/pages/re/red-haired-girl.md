@@ -25,7 +25,7 @@ transcriber: ''
 license: Public domain
 format: ABC
 abc: data/abc/red-haired-girl.abc
-abc_download: https://baojie.github.io/violin/wiki/data/abc/red-haired-girl.abc
+abc_download: https://oscartheostrich.github.io/violin/wiki/data/abc/red-haired-girl.abc
 pn_prefix: 4-027
 lang: en
 translations:
@@ -60,7 +60,7 @@ D2 F-G (AB/2c/2) | d2 (ed/2c/2) A-G | F2 D-E DD | D3 ||
 D2 F-G (AB/2c/2) | d2 (ed/2c/2) A-G | F2 D-E DD | D3 ||
 ```
 
-Download: [red-haired-girl.abc](https://baojie.github.io/violin/wiki/data/abc/red-haired-girl.abc) (ABC text, ready to import into a practice app).
+Download: [red-haired-girl.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/red-haired-girl.abc) (ABC text, ready to import into a practice app).
 
 ## Edition and source
 
@@ -97,7 +97,7 @@ D2 F-G (AB/2c/2) | d2 (ed/2c/2) A-G | F2 D-E DD | D3 ||
 D2 F-G (AB/2c/2) | d2 (ed/2c/2) A-G | F2 D-E DD | D3 ||
 ```
 
-下载：[red-haired-girl.abc](https://baojie.github.io/violin/wiki/data/abc/red-haired-girl.abc)（ABC 文本，可直接导入练习 App）。
+下载：[red-haired-girl.abc](https://oscartheostrich.github.io/violin/wiki/data/abc/red-haired-girl.abc)（ABC 文本，可直接导入练习 App）。
 
 ## 版本与来源
 
