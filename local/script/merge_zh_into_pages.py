@@ -48,6 +48,7 @@ for zpath in sorted(glob.glob('data/i18n/zh/pages/*/*.md')):
         if efm.get(k) != v and v not in ('', None):
             tr[k] = v
     efm.pop('zh_name', None)
+    efm['aliases'] = [a for a in (efm.get('aliases') or []) if not CJK.search(str(a))]
     efm['lang'] = 'en'
     efm['translations'] = {'zh': tr}
     fm_text = yaml.safe_dump(efm, allow_unicode=True, sort_keys=False, width=1000)

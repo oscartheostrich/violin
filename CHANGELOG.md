@@ -8,6 +8,7 @@
 - 初始化小提琴谱库项目结构与生命周期记录
 
 ### Changed
+- 2026-12-24 中英同页：142 页的中文版按 memex content-page-lang 并入同一文件（translations.zh + `<!-- lang: zh -->`），开 page-lang 插件，页头 English / 中文 切换，默认英文；data/i18n/zh 已删。
 - 2026-12-24 整站英文化：界面默认 en、WIKI_LANG=en；155 页正文与配置值改英文，页面 id 不变；中文版暂存 data/i18n/zh/pages，待 memex page-lang 插件发布后用 local/script/merge_zh_into_pages.py 并入同页。
 - 2026-12-24 乐谱页用本地插件 abc-score 直接渲染五线谱，ABC 原文折叠，下载给完整网址。
 

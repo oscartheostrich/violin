@@ -4,9 +4,9 @@
   "k_basis": "page_score",
   "page_score_k": 50.0,
   "covered_pn": 0,
-  "corpus_pn": 431,
+  "corpus_pn": 412,
   "page_count": 155,
-  "total_bytes": 331846,
+  "total_bytes": 568926,
   "link_hit_rate": 1.0,
   "top10_pages": [
     {
@@ -50,12 +50,12 @@
       "k": 0.2
     }
   ],
-  "generated": "2026-12-25T01:36:24Z",
+  "generated": "2026-12-25T01:50:49Z",
   "provenance": {
     "sources": [
       "pages.json",
       "docs/wiki/pages/**/*.md"
     ],
-    "source_generated": "2026-12-25T01:36:23Z"
+    "source_generated": "2026-12-25T01:50:36Z"
   }
 }
