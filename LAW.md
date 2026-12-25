@@ -9,8 +9,8 @@
 
 | 参数 | 值 |
 |------|-----|
-| Wiki 名称 | 小提琴谱库 |
-| WIKI_LANG | zh |
+| Wiki 名称 | Violin Score Library（小提琴谱库） |
+| WIKI_LANG | en（2026-12-24 鲍捷定：整站英文；原为 zh） |
 | 本地端口 | 1685（1685 年巴赫与亨德尔出生——小提琴古典曲库的两大支柱） |
 | GitHub remote | https://github.com/baojie/violin.git |
 | 发布方案 | 方案 General — 普通目录，托管自选 |
@@ -106,6 +106,10 @@ wiki 专属豁免：ABC 乐谱代码块整体视为一个段落，不逐音符�
 ---
 
 ## 五、页面 slug 命名规范
+
+> **2026-12-24 起本站 WIKI_LANG=en**：页面 label、正文一律英文；中文名保存在 frontmatter `zh_name` 与 `aliases`。
+> 已有页面的 slug（id）保持原汉字不变——catalog.json 的 `page_id`、PN、外部链接都依赖它。新建页面的 slug 仍用汉字，与已有页面一致。
+> 实体页行内 PN 引注改用半角 `(VVV-NNN-PPP)`。
 
 **`WIKI_LANG=zh`**：slug **必须使用汉字**。
 

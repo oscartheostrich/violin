@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>小提琴谱库</title>
+<title>Violin Score Library</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cstyle%3E.bg%7Bfill%3A%235b9bd5%7D%40media%20%28prefers-color-scheme%3A%20dark%29%7B.bg%7Bfill%3A%232a2a2a%7D%7D%3C%2Fstyle%3E%3Crect%20class%3D%22bg%22%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%228%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-size%3D%2240%22%20font-family%3D%22system-ui%22%20fill%3D%22%23fff%22%3Ev%3C%2Ftext%3E%3C%2Fsvg%3E">
 
 <!-- CDN base: local js/css 404s fall back here automatically (local dev is handled by serve.js fallback; CDN is only used for static deployment) -->
@@ -93,30 +93,30 @@
 
 <nav class="topnav">
   <div class="topnav-inner">
-    <a href="#" class="brand">violin</a>
+    <a href="#" class="brand">Violin Scores</a>
     <form class="topnav-search" id="topnav-form">
       <input id="topnav-q" name="q" type="search"
-             placeholder="搜索页面名称或别名…" data-i18n-placeholder="search_placeholder"
+             placeholder="Search entries…" data-i18n-placeholder="search_placeholder"
              autocomplete="off" list="topnav-pages">
       <datalist id="topnav-pages"></datalist>
     </form>
     <span id="crumb" class="crumb"></span>
     <span class="spacer"></span>
-    <a href="#Special%3AAllPages" class="topnav-link" data-i18n="all_pages">所有页面</a>
-    <a href="#Special%3AAll"      class="topnav-link" data-i18n="special_pages">特殊页面</a>
-    <a href="#Special%3ARandom"   class="topnav-link" data-i18n="random">随机页面</a>
-    <a href="#Special%3ARecent"   class="topnav-link" data-i18n="recent">最近修订</a>
+    <a href="#Special%3AAllPages" class="topnav-link" data-i18n="all_pages">All Pages</a>
+    <a href="#Special%3AAll"      class="topnav-link" data-i18n="special_pages">Special Pages</a>
+    <a href="#Special%3ARandom"   class="topnav-link" data-i18n="random">Random Page</a>
+    <a href="#Special%3ARecent"   class="topnav-link" data-i18n="recent">Recent Changes</a>
     <div class="settings-wrap">
-      <button id="settings-toggle" class="topnav-link topnav-btn" data-i18n="settings">设置</button>
+      <button id="settings-toggle" class="topnav-link topnav-btn" data-i18n="settings">Settings</button>
       <div id="settings-panel" class="settings-panel" hidden>
         <label class="setting-item">
           <input type="checkbox" id="setting-autolink">
-          <span data-i18n="auto_wikilink">自动链接</span>
+          <span data-i18n="auto_wikilink">Auto-wikilink</span>
         </label>
         <!-- The i18n plugin auto-injects a language selector here -->
       </div>
     </div>
-    <a href="#About" class="topnav-link" data-i18n="about">关于</a>
+    <a href="#About" class="topnav-link" data-i18n="about">About</a>
     <span id="status" class="status"></span>
   </div>
 </nav>
@@ -128,7 +128,7 @@
     <figure class="sidebar-portrait" id="sidebar-portrait" hidden></figure>
   </aside>
   <article id="article">
-    <p class="loading" data-i18n="loading">载入中…</p>
+    <p class="loading" data-i18n="loading">Loading…</p>
   </article>
 </main>
 
@@ -141,7 +141,7 @@
     <span id="src-info"></span>
     <span id="broken-info"></span>
     <span class="footer-license">
-      violin
+      Public-domain violin scores · CC BY-SA encodings credited per page
     </span>
   </small>
 </footer>

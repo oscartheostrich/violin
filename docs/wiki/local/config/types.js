@@ -68,26 +68,26 @@
 // — `type_<slug>` in the i18n table answers first, and the label is only the
 // fallback. See ref/spec/content-i18n.md §9.2.
 export const TYPE_LABELS = {
-  concept: { label: '概念', color: '#4a90d9' },
-  person: { label: '人物', color: '#e8823a' },
-  event: { label: '事件', color: '#e04d5a' },
-  place: { label: '地点', color: '#27a97b' },
-  organization: { label: '组织', color: '#c9a227' },
-  meta: { label: '系统', color: '#27ae60' },   // meta pages (About/TOC)
-  chapter: { label: '章节', color: '#6c7a89' },
-  list: { label: '列表', color: '#7f8c8d' },
+  concept: { label: 'Concept', color: '#4a90d9' },
+  person: { label: 'Person', color: '#e8823a' },
+  event: { label: 'Event', color: '#e04d5a' },
+  place: { label: 'Place', color: '#27a97b' },
+  organization: { label: 'Organization', color: '#c9a227' },
+  meta: { label: 'Meta', color: '#27ae60' },   // meta pages (About/TOC)
+  chapter: { label: 'Score', color: '#6c7a89' },
+  list: { label: 'List', color: '#7f8c8d' },
   // How deity / identity / life / ethnic-group / insight / skill came to be
   // registered: ./_README.md#types-js-new-types
   deity: { label: 'Deity', color: '#5b4b8a' },
-  identity: { label: 'Identity', color: '#a0522d' },  // roles: `父/宾客/罪人/质子/霸王`
-  life: { label: 'Life', color: '#6b8e23' },      // flora and fauna: `松/鹿/犀兕/白鹿/桂`
-  'ethnic-group': { label: 'Ethnic group', color: '#b5651d' },  // peoples: `匈奴/雅利安人/腓尼基人`
+  identity: { label: 'Identity', color: '#a0522d' },  // roles
+  life: { label: 'Life', color: '#6b8e23' },      // flora and fauna
+  'ethnic-group': { label: 'Ethnic group', color: '#b5651d' },  // peoples
   // insight and skill are emitted by the engine's own steps/genes, so the
   // engine must know them (data-page-taxonomy §R2 "the producer registers").
   insight: { label: 'Insight', color: '#8e6fd8' },  // GRW70/GRW99/GRW103/GRW75/ANA2
   skill: { label: 'Method', color: '#d9709a' },    // SKL1/MTD1/SCN4/GRW100
-  work: { label: '作品', color: '#8c5a3c' },
-  composer: { label: '作曲家', color: '#b03a2e' },
-  collection: { label: '曲集', color: '#6c3483' },
-  overview: { label: '综述', color: '#5d6d7e' },
+  work: { label: 'Work', color: '#8c5a3c' },
+  composer: { label: 'Composer', color: '#b03a2e' },
+  collection: { label: 'Collection', color: '#6c3483' },
+  overview: { label: 'Overview', color: '#5d6d7e' },
 };

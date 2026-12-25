@@ -53,9 +53,9 @@ export const PINNED = [];
 // the wiki's own editorial choice, not a type name, so it is not taken from the
 // i18n table: BRH21 sets it per wiki (`.en.md` / `.zh.md` variants).
 export const HOME_SECTIONS = [
-  { label: '作曲家', type: 'composer', pinnedOnly: false, limit: 12 },
-  { label: '名曲与练习曲', type: 'work', pinnedOnly: false, limit: 12 },
-  { label: '曲集与教程', type: 'collection', pinnedOnly: false, limit: 8 },
+  { label: 'Composers', type: 'composer', pinnedOnly: false, limit: 12 },
+  { label: 'Works', type: 'work', pinnedOnly: false, limit: 12 },
+  { label: 'Collections and Methods', type: 'collection', pinnedOnly: false, limit: 8 },
 ];
 
 // ⚠️ DISCLAIMER is no longer rendered by the engine (the footer already
