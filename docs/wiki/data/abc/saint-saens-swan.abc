@@ -1,0 +1,24 @@
+% en: Saint-Saëns: The Swan (violin version)
+% zh: 圣桑《天鹅》（小提琴版）
+X:1
+T:Le Cygne (Le Carnaval des animaux, No. 13), transcription pour violon ou flûte
+C:C. Saint-Saëns
+S:Paris: Durand & Schoenewerk, n.d. [1888], plate D.S. 3891 (IMSLP #27110); checked against the MIDI by M. Packham (IMSLP #183790)
+M:6/4
+L:1/4
+Q:1/4=66
+K:G
+% bar 1
+z6 | (g f B) (e d G) | (A2- A/ B/) c2 z | (E2 F/G/A/B/ c/d/e/f/) |
+% bar 5
+(b3- b/) z/ z z | (g f B) (e d G) | (^A2- A/ =B/) ^c3 | (F3/2 ^G/ ^A/ B/ ^c/ d/ e/ ^f/ ^g/ ^a/) |
+% bar 9
+(d'3- d'/) z/ z z | (d' b g) (e f g) | (d2- d/ e/) f2 z | (c' a =f) (d e f) |
+% bar 13
+(c2- c/ d/) e2 z | (e A B) c2 d/e/ | (^f3 e2) z | (e A B) ^c2 d/e/ |
+% bar 17
+(=f3 ^f3) | (g f B) (e d G) | (A2- A/ B/) c2 z | (E2 F/G/A/B/ c/d/e/f/) |
+% bar 21
+b6 | (b a e) (g f c) | (e d G) (A B G) | B3 (c d B) |
+% bar 25
+e3 (e f d) | g6- | g3- g/ z/ z z | z3 !fermata!z3 |]

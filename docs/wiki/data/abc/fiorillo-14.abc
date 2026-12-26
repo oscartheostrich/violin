@@ -1,0 +1,17 @@
+% en: Fiorillo: Etude No. 14 (Op. 3)
+% zh: 费奥里洛：练习曲第14首
+X:1
+T:Etude No. 14 (36 Caprices, Op. 3)
+C:F. Fiorillo
+M:C
+L:1/16
+Q:1/4=56
+K:Eb
+% bar 1
+C8 E4 G4 | (G2A2) (=E2F2) F8 | (G,2=A,2{G,}=B,2{=A,}C2{=B,}D2) ({C}E2{D}F2D2) | (F2E2) (A2G2) G4 z4 | (C3c) c6 (B2A2G2) |
+% bar 6
+(G4^F4) (=F6G2) | (F2E2D2C2) (=B,3C) (!trill!C3=B,/C/) | (D6E2) (F2A2G2F2) | E8 G4 B4 | (B2F2) F6 (GA G2F2) | E8 G4 B4 |
+% bar 12
+(B2F2)F2F2 (FGAG) (BAGF) | (E6_D2) (!trill!D6CD) | (C3c) (c8 B2A2) | (G2B2) z2 E2 (C3E)(D3F) | (F6D2) (E2F2E2D2) | C8 E4 G4 | (G2A2) (=E2F2) F8 |
+% bar 19
+(G,2=A,2{G,}=B,2{=A,}C2{=B,}D2) ({C}E2{D}F2D2) | (F2E2) (A2G2) G4 z4 | (C3c) c6 (B2A2G2) | (G4^F4) (3=F2=E2F2 (3A2G2F2 | (3_E2G2F2 (3E2D2C2 !trill!D8 | {CD}!fermata!C16 |]

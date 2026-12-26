@@ -1,0 +1,16 @@
+% en: Wohlfahrt: Etude Op. 45 No. 14
+% zh: 沃尔法特：练习曲 Op.45 第14首
+X:1
+T:Etude Op. 45 No. 14 (Allegro non tanto)
+C:F. Wohlfahrt
+S:G. Schirmer, New York, 1905 (ed. G. Blay), Book I, plate 17549; IMSLP PMLP46562
+M:C
+L:1/8
+Q:1/4=100
+K:D
+D2 gd AFDF | A2 dA FDA,D | C2 ge cAEA | c2 ec AEFG | F2 fd Adfa |
+b2 gd Bdgb | a2 fd Adfa | b2 gd Bdgb | a2 ^ga bafd | c2 EF AGFE |
+F2 fa bafd | c2 EF AGFE | F2 DF A=ced | B2 E^G Bdfe | ^c2 F^A cegf |
+d2 =Ac egba | f2 A,D FAdf | g2 A,C EGce | f2 A,D FAdf | g2 A,C EGce |
+f2 DF Adfa | b2 DG Bdgb | a2 DF Adfa | g2 Ac egfe | d2 af dAFA |
+d2 fd AFDF | A2 A,D FAdf | a2 ge cAGE | D4 A,DFA | d4 A,DFA | d2 z2 [DAf]2 z2 | !fermata![Dd]6 z2 |]

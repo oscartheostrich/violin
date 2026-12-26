@@ -1,0 +1,61 @@
+{
+  "metric_version": 2,
+  "K": 22.6,
+  "k_basis": "page_score",
+  "page_score_k": 50.0,
+  "covered_pn": 0,
+  "corpus_pn": 412,
+  "page_count": 295,
+  "total_bytes": 577941,
+  "link_hit_rate": 1.0,
+  "top10_pages": [
+    {
+      "pid": "_TOC_",
+      "k": 10.5
+    },
+    {
+      "pid": "composer-index",
+      "k": 2.7
+    },
+    {
+      "pid": "wohlfahrt-op45",
+      "k": 2.7
+    },
+    {
+      "pid": "wohlfahrt",
+      "k": 2.7
+    },
+    {
+      "pid": "etudes-and-methods",
+      "k": 0.8
+    },
+    {
+      "pid": "kayser-op20",
+      "k": 0.5
+    },
+    {
+      "pid": "kayser",
+      "k": 0.5
+    },
+    {
+      "pid": "bach",
+      "k": 0.3
+    },
+    {
+      "pid": "kreutzer-42-etudes",
+      "k": 0.2
+    },
+    {
+      "pid": "kreutzer",
+      "k": 0.2
+    }
+  ],
+  "generated": "2026-12-25T02:23:07Z",
+  "provenance": {
+    "sources": [
+      "pages.json",
+      "docs/wiki/pages/**/*.md"
+    ],
+    "source_generated": "2026-12-25T02:23:05Z"
+  }
+}
